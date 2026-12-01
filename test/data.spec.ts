@@ -31,12 +31,12 @@ describe('device data', () => {
         }).toEqual({
             amps: 96,
             cabsAndIrLoaders: 78,
-            effects: 136,
+            effects: 144,
             captures: 164,
-            plugins: 73,
+            plugins: 150,
         });
 
-        expect(releasedDeviceBuckets.reduce((total, devices) => total + devices.length, 0)).toBe(547);
+        expect(releasedDeviceBuckets.reduce((total, devices) => total + devices.length, 0)).toBe(632);
     });
 
     it('does not list the same released device twice within a category', () => {
@@ -70,6 +70,60 @@ describe('device data', () => {
         expect(corOsThreeTwoPlugins).toHaveLength(32);
         expect(corOsThreeTwoPlugins.every((device) => device.addedIn === '3.2.0')).toBe(true);
         expect(Data.plugins.every((device) => device.requiresPlugin === true)).toBe(true);
+    });
+
+    it('includes the CorOS 4.1.0 devices and plugin compatibility batch', () => {
+        const corOsFourOneEffects = Data.effects
+            .filter((device) => device.addedIn === '4.1.0')
+            .map((device) => device.name)
+            .sort();
+        const pluginCounts = [
+            'Archetype: John Mayer X',
+            'Archetype: Petrucci X',
+            'Archetype: Misha Mansoor X',
+            'Archetype: Rabea X',
+            'Archetype: Tim Henson X',
+        ].map((pluginName) => Data.plugins.filter((device) => device.real.startsWith(`${pluginName} - `)).length);
+
+        expect(corOsFourOneEffects).toEqual([
+            'Arpeggio Delay',
+            'Crystal Delay',
+            'Douglas Shining Comp (M)',
+            'Glitch',
+            'Multivoicer',
+            'Plugin Parametric-4',
+            'Ring Modulator',
+            'Vintage Digital',
+        ]);
+        expect(pluginCounts).toEqual([18, 16, 16, 12, 15]);
+    });
+
+    it('uses the Douglas names Neural DSP adopted in CorOS 4.1.0', () => {
+        const allNames = [...Data.cabs, ...Data.effects, ...Data.captures].map((device) => device.name);
+
+        expect(allNames.filter((name) => /darkglass|microtubes/i.test(name))).toEqual([]);
+        expect(allNames).toEqual(expect.arrayContaining(['210 Douglas Neo', 'Douglas MT 3K', 'Douglas B7K']));
+    });
+
+    it('gives every native device and capture a CorOS version', () => {
+        const missingVersion = [...Data.amps, ...Data.cabs, ...Data.effects, ...Data.captures]
+            .filter((device) => !device.addedIn)
+            .map((device) => device.name);
+
+        expect(missingVersion).toEqual([]);
+    });
+
+    it('keeps device page slugs unique once same-named captures get their own suffix', () => {
+        const slugify = (value: string) => value.toLowerCase().replace(/[®™]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+        const devices = [...Data.amps, ...Data.cabs, ...Data.effects, ...Data.captures, ...Data.plugins];
+        const baseSlugs = devices.map((device) => slugify(device.name));
+        const slugs = devices.map((device, index) => {
+            const shared = baseSlugs.filter((slug) => slug === baseSlugs[index]).length > 1;
+            return shared && device.deviceType === 'capture' ? `${baseSlugs[index]}-capture` : baseSlugs[index];
+        });
+        const duplicates = slugs.filter((slug, index) => slugs.indexOf(slug) !== index);
+
+        expect(duplicates).toEqual([]);
     });
 
     it('keeps every explicit detailsId in the searchable data connected to a detail record', () => {

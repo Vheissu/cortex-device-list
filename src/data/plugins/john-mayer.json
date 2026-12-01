@@ -1,0 +1,164 @@
+[
+    {
+      "name": "John Mayer Justa Boost",
+      "deviceType": "overdrive",
+      "deviceTypeLabel": "Overdrive",
+      "real": "Archetype: John Mayer X - Justa Boost",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "John Mayer Antelope Filter",
+      "deviceType": "filter",
+      "deviceTypeLabel": "Filter",
+      "real": "Archetype: John Mayer X - Antelope Filter",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "John Mayer Halfman OD",
+      "deviceType": "overdrive",
+      "deviceTypeLabel": "Overdrive",
+      "real": "Archetype: John Mayer X - Halfman OD",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "John Mayer Tealbreaker",
+      "deviceType": "overdrive",
+      "deviceTypeLabel": "Overdrive",
+      "real": "Archetype: John Mayer X - Tealbreaker",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "John Mayer Millipede Delay",
+      "deviceType": "delay",
+      "deviceTypeLabel": "Delay",
+      "real": "Archetype: John Mayer X - Millipede Delay",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "John Mayer Harmonic Tremolo",
+      "deviceType": "modulation",
+      "deviceTypeLabel": "Modulation",
+      "real": "Archetype: John Mayer X - Harmonic Tremolo",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "John Mayer Spring Reverb",
+      "deviceType": "reverb",
+      "deviceTypeLabel": "Reverb",
+      "real": "Archetype: John Mayer X - Spring Reverb",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "John Mayer Smooth Operator",
+      "deviceType": "amp",
+      "deviceTypeLabel": "Amplifier",
+      "real": "Archetype: John Mayer X - Smooth Operator",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "John Mayer Headroom Hero",
+      "deviceType": "amp",
+      "deviceTypeLabel": "Amplifier",
+      "real": "Archetype: John Mayer X - Headroom Hero",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "John Mayer Signature 83",
+      "deviceType": "amp",
+      "deviceTypeLabel": "Amplifier",
+      "real": "Archetype: John Mayer X - Signature 83",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "John Mayer Three-In-One",
+      "deviceType": "amp",
+      "deviceTypeLabel": "Amplifier",
+      "real": "Archetype: John Mayer X - Three-In-One",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "John Mayer Smooth Operator Cab",
+      "deviceType": "cab",
+      "deviceTypeLabel": "Cabinet",
+      "real": "Archetype: John Mayer X - Smooth Operator Cab",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "John Mayer Headroom Hero Cab",
+      "deviceType": "cab",
+      "deviceTypeLabel": "Cabinet",
+      "real": "Archetype: John Mayer X - Headroom Hero Cab",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "John Mayer Signature 83 Cab",
+      "deviceType": "cab",
+      "deviceTypeLabel": "Cabinet",
+      "real": "Archetype: John Mayer X - Signature 83 Cab",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "John Mayer Compressor",
+      "deviceType": "compressor",
+      "deviceTypeLabel": "Compressor",
+      "real": "Archetype: John Mayer X - Compressor",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "John Mayer Dream Delay (ST)",
+      "deviceType": "delay",
+      "deviceTypeLabel": "Delay",
+      "real": "Archetype: John Mayer X - Dream Delay (ST)",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "John Mayer Studio Verb Hall",
+      "deviceType": "reverb",
+      "deviceTypeLabel": "Reverb",
+      "real": "Archetype: John Mayer X - Studio Verb Hall",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "John Mayer Studio Verb Plate",
+      "deviceType": "reverb",
+      "deviceTypeLabel": "Reverb",
+      "real": "Archetype: John Mayer X - Studio Verb Plate",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    }
+]

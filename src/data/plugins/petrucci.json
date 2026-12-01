@@ -1,0 +1,146 @@
+[
+    {
+      "name": "Petrucci Wah",
+      "deviceType": "wah",
+      "deviceTypeLabel": "Wah",
+      "real": "Archetype: Petrucci X - Wah",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "Petrucci Compressor",
+      "deviceType": "compressor",
+      "deviceTypeLabel": "Compressor",
+      "real": "Archetype: Petrucci X - Compressor",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "Petrucci Overdrive",
+      "deviceType": "overdrive",
+      "deviceTypeLabel": "Overdrive",
+      "real": "Archetype: Petrucci X - Overdrive",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "Petrucci Phaser",
+      "deviceType": "modulation",
+      "deviceTypeLabel": "Modulation",
+      "real": "Archetype: Petrucci X - Phaser",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "Petrucci Chorus 1",
+      "deviceType": "modulation",
+      "deviceTypeLabel": "Modulation",
+      "real": "Archetype: Petrucci X - Chorus 1",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "Petrucci Flanger",
+      "deviceType": "modulation",
+      "deviceTypeLabel": "Modulation",
+      "real": "Archetype: Petrucci X - Flanger",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "Petrucci Piezo",
+      "deviceType": "amp",
+      "deviceTypeLabel": "Amplifier",
+      "real": "Archetype: Petrucci X - Piezo",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "Petrucci Clean",
+      "deviceType": "amp",
+      "deviceTypeLabel": "Amplifier",
+      "real": "Archetype: Petrucci X - Clean",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "Petrucci Rhythm",
+      "deviceType": "amp",
+      "deviceTypeLabel": "Amplifier",
+      "real": "Archetype: Petrucci X - Rhythm",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "Petrucci Lead",
+      "deviceType": "amp",
+      "deviceTypeLabel": "Amplifier",
+      "real": "Archetype: Petrucci X - Lead",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "Petrucci Cab",
+      "deviceType": "cab",
+      "deviceTypeLabel": "Cabinet",
+      "real": "Archetype: Petrucci X - Cab",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "Petrucci Volume",
+      "deviceType": "utility",
+      "deviceTypeLabel": "Utility",
+      "real": "Archetype: Petrucci X - Volume",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "Petrucci Chorus 2",
+      "deviceType": "modulation",
+      "deviceTypeLabel": "Modulation",
+      "real": "Archetype: Petrucci X - Chorus 2",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "Petrucci Delay",
+      "deviceType": "delay",
+      "deviceTypeLabel": "Delay",
+      "real": "Archetype: Petrucci X - Delay",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "Petrucci Reverb",
+      "deviceType": "reverb",
+      "deviceTypeLabel": "Reverb",
+      "real": "Archetype: Petrucci X - Reverb",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "Petrucci Reverb Shimmer",
+      "deviceType": "reverb",
+      "deviceTypeLabel": "Reverb",
+      "real": "Archetype: Petrucci X - Reverb Shimmer",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    }
+]

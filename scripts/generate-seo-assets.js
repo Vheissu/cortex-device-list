@@ -7,7 +7,7 @@ const siteUrl = (process.env.SITE_URL || 'https://www.quadcortex.co').replace(/\
 
 const dataDir = path.join(root, 'src', 'data');
 const collections = ['amps', 'cabs', 'effects', 'captures'];
-const pluginFiles = ['gojira', 'plini', 'nameless', 'slo-100', 'cory-wong', 'nolly', 'parallax'];
+const pluginFiles = ['gojira', 'plini', 'nameless', 'slo-100', 'cory-wong', 'nolly', 'parallax', 'john-mayer', 'petrucci', 'misha-mansoor', 'rabea', 'tim-henson'];
 const categories = [
     {
         path: 'amps',
@@ -107,6 +107,20 @@ const devices = collections.flatMap((collection) => readJson(path.join(dataDir, 
 const plugins = pluginFiles.flatMap((plugin) => readJson(path.join(dataDir, 'plugins', `${plugin}.json`)));
 const allDevices = [...devices, ...plugins];
 
+// Some factory captures share a name with an amp model (for example Dumbbell ODS).
+// Keep the amp at the plain slug and give the capture its own page.
+const slugCounts = allDevices.reduce((counts, device) => {
+    const slug = slugify(device.name);
+    counts.set(slug, (counts.get(slug) || 0) + 1);
+    return counts;
+}, new Map());
+
+function deviceSlug(device) {
+    const slug = slugify(device.name);
+    if (slugCounts.get(slug) > 1 && device.deviceType === 'capture') return `${slug}-capture`;
+    return slug;
+}
+
 const urls = [
     {
         loc: `${siteUrl}/`,
@@ -117,7 +131,7 @@ const urls = [
         priority: '0.8',
     })),
     ...allDevices.map((device) => ({
-        loc: `${siteUrl}/devices/${slugify(device.name)}/`,
+        loc: `${siteUrl}/devices/${deviceSlug(device)}/`,
         priority: '0.6',
     })),
 ];
@@ -135,7 +149,7 @@ ${urls.map((url) => `  <url>
 const searchIndex = allDevices.map((device) => {
     const detail = detailMap.get(device.detailsId || device.id);
     const image = device.image ? `/images/${device.image}` : detail?.images?.[0]?.src ? `/images/large-images/${detail.images[0].src}` : undefined;
-    const slug = slugify(device.name);
+    const slug = deviceSlug(device);
 
     return {
         id: device.id,
@@ -262,7 +276,7 @@ searchIndex.forEach((device) => {
         </table>
         <p><a href="${htmlEscape(device.appUrl)}">Open ${htmlEscape(device.name)} in the interactive app</a></p>`;
 
-    writePage(path.join('devices', slugify(device.name)), pageHtml({
+    writePage(path.join('devices', device.url.replace(/^\/devices\/|\/$/g, '')), pageHtml({
         title: device.name,
         description: device.description,
         canonicalPath: device.url,

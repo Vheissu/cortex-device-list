@@ -1,0 +1,110 @@
+[
+    {
+      "name": "Rabea Twin Blade Dual Compressor",
+      "deviceType": "compressor",
+      "deviceTypeLabel": "Compressor",
+      "real": "Archetype: Rabea X - Twin Blade Dual Compressor",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "Rabea Chaos Bed Octaver",
+      "deviceType": "pitch",
+      "deviceTypeLabel": "Pitch",
+      "real": "Archetype: Rabea X - Chaos Bed Octaver",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "Rabea Colossus Fuzz",
+      "deviceType": "overdrive",
+      "deviceTypeLabel": "Overdrive",
+      "real": "Archetype: Rabea X - Colossus Fuzz",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "Rabea Paragon Overdrive",
+      "deviceType": "overdrive",
+      "deviceTypeLabel": "Overdrive",
+      "real": "Archetype: Rabea X - Paragon Overdrive",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "Rabea Clean Amp",
+      "deviceType": "amp",
+      "deviceTypeLabel": "Amplifier",
+      "real": "Archetype: Rabea X - Clean Amp",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "Rabea Crunch Amp",
+      "deviceType": "amp",
+      "deviceTypeLabel": "Amplifier",
+      "real": "Archetype: Rabea X - Crunch Amp",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "Rabea Lead Amp",
+      "deviceType": "amp",
+      "deviceTypeLabel": "Amplifier",
+      "real": "Archetype: Rabea X - Lead Amp",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "Rabea Cab 1",
+      "deviceType": "cab",
+      "deviceTypeLabel": "Cabinet",
+      "real": "Archetype: Rabea X - Cab 1",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "Rabea Cab 2",
+      "deviceType": "cab",
+      "deviceTypeLabel": "Cabinet",
+      "real": "Archetype: Rabea X - Cab 2",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "Rabea Cab 3",
+      "deviceType": "cab",
+      "deviceTypeLabel": "Cabinet",
+      "real": "Archetype: Rabea X - Cab 3",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "Rabea Atlas Delay",
+      "deviceType": "delay",
+      "deviceTypeLabel": "Delay",
+      "real": "Archetype: Rabea X - Atlas Delay",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "Rabea Aeons Reverb",
+      "deviceType": "reverb",
+      "deviceTypeLabel": "Reverb",
+      "real": "Archetype: Rabea X - Aeons Reverb",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    }
+]

@@ -1,0 +1,137 @@
+[
+    {
+      "name": "Tim Henson Boost",
+      "deviceType": "overdrive",
+      "deviceTypeLabel": "Overdrive",
+      "real": "Archetype: Tim Henson X - Boost",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "Tim Henson Compressor",
+      "deviceType": "compressor",
+      "deviceTypeLabel": "Compressor",
+      "real": "Archetype: Tim Henson X - Compressor",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "Tim Henson Overdrive",
+      "deviceType": "overdrive",
+      "deviceTypeLabel": "Overdrive",
+      "real": "Archetype: Tim Henson X - Overdrive",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "Tim Henson Acoustic Amp",
+      "deviceType": "amp",
+      "deviceTypeLabel": "Amplifier",
+      "real": "Archetype: Tim Henson X - Acoustic Amp",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "Tim Henson Crunch Amp Ch1",
+      "deviceType": "amp",
+      "deviceTypeLabel": "Amplifier",
+      "real": "Archetype: Tim Henson X - Crunch Amp Ch1",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "Tim Henson Crunch Amp Ch2",
+      "deviceType": "amp",
+      "deviceTypeLabel": "Amplifier",
+      "real": "Archetype: Tim Henson X - Crunch Amp Ch2",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "Tim Henson Lead Amp",
+      "deviceType": "amp",
+      "deviceTypeLabel": "Amplifier",
+      "real": "Archetype: Tim Henson X - Lead Amp",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "Tim Henson Cab 1",
+      "deviceType": "cab",
+      "deviceTypeLabel": "Cabinet",
+      "real": "Archetype: Tim Henson X - Cab 1",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "Tim Henson Cab 2",
+      "deviceType": "cab",
+      "deviceTypeLabel": "Cabinet",
+      "real": "Archetype: Tim Henson X - Cab 2",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "Tim Henson Chorus",
+      "deviceType": "modulation",
+      "deviceTypeLabel": "Modulation",
+      "real": "Archetype: Tim Henson X - Chorus",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "Tim Henson Diffusion Delay",
+      "deviceType": "delay",
+      "deviceTypeLabel": "Delay",
+      "real": "Archetype: Tim Henson X - Diffusion Delay",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "Tim Henson Vintage Digital Delay",
+      "deviceType": "delay",
+      "deviceTypeLabel": "Delay",
+      "real": "Archetype: Tim Henson X - Vintage Digital Delay",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "Tim Henson Modern Delay",
+      "deviceType": "delay",
+      "deviceTypeLabel": "Delay",
+      "real": "Archetype: Tim Henson X - Modern Delay",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "Tim Henson Reverb",
+      "deviceType": "reverb",
+      "deviceTypeLabel": "Reverb",
+      "real": "Archetype: Tim Henson X - Reverb",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "Tim Henson Reverb Shimmer",
+      "deviceType": "reverb",
+      "deviceTypeLabel": "Reverb",
+      "real": "Archetype: Tim Henson X - Reverb Shimmer",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    }
+]

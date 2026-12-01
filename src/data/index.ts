@@ -11,9 +11,14 @@ import slo100Plugins from './plugins/slo-100.json';
 import coryWongPlugins from './plugins/cory-wong.json';
 import nollyPlugins from './plugins/nolly.json';
 import parallaxPlugins from './plugins/parallax.json';
+import johnMayerPlugins from './plugins/john-mayer.json';
+import petrucciPlugins from './plugins/petrucci.json';
+import mishaMansoorPlugins from './plugins/misha-mansoor.json';
+import rabeaPlugins from './plugins/rabea.json';
+import timHensonPlugins from './plugins/tim-henson.json';
 import { enrichDevices } from './enrichment';
 
-const plugins = [...gojiraPlugins, ...pliniPlugins, ...namelessPlugins, ...slo100Plugins, ...coryWongPlugins, ...nollyPlugins, ...parallaxPlugins];
+const plugins = [...gojiraPlugins, ...pliniPlugins, ...namelessPlugins, ...slo100Plugins, ...coryWongPlugins, ...nollyPlugins, ...parallaxPlugins, ...johnMayerPlugins, ...petrucciPlugins, ...mishaMansoorPlugins, ...rabeaPlugins, ...timHensonPlugins];
 const details = [...baseDetails, ...extraDetails].reduce((items, detail) => {
     const existingIndex = items.findIndex((item) => item.id === detail.id);
 

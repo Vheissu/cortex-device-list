@@ -1,0 +1,146 @@
+[
+    {
+      "name": "Misha Mansoor Laser",
+      "deviceType": "pitch",
+      "deviceTypeLabel": "Pitch",
+      "real": "Archetype: Misha Mansoor X - Laser",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "Misha Mansoor Horizon Devices® Compressor™",
+      "deviceType": "compressor",
+      "deviceTypeLabel": "Compressor",
+      "real": "Archetype: Misha Mansoor X - Horizon Devices® Compressor™",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "Misha Mansoor Tape Echo",
+      "deviceType": "delay",
+      "deviceTypeLabel": "Delay",
+      "real": "Archetype: Misha Mansoor X - Tape Echo",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "Misha Mansoor Dual Octaver",
+      "deviceType": "pitch",
+      "deviceTypeLabel": "Pitch",
+      "real": "Archetype: Misha Mansoor X - Dual Octaver",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "Misha Mansoor Horizon Devices® Precision Drive™",
+      "deviceType": "overdrive",
+      "deviceTypeLabel": "Overdrive",
+      "real": "Archetype: Misha Mansoor X - Horizon Devices® Precision Drive™",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "Misha Mansoor Chaos",
+      "deviceType": "overdrive",
+      "deviceTypeLabel": "Overdrive",
+      "real": "Archetype: Misha Mansoor X - Chaos",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "Misha Mansoor Clean Amp",
+      "deviceType": "amp",
+      "deviceTypeLabel": "Amplifier",
+      "real": "Archetype: Misha Mansoor X - Clean Amp",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "Misha Mansoor Rhythm Amp",
+      "deviceType": "amp",
+      "deviceTypeLabel": "Amplifier",
+      "real": "Archetype: Misha Mansoor X - Rhythm Amp",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "Misha Mansoor Lead Amp",
+      "deviceType": "amp",
+      "deviceTypeLabel": "Amplifier",
+      "real": "Archetype: Misha Mansoor X - Lead Amp",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "Misha Mansoor Cab 1",
+      "deviceType": "cab",
+      "deviceTypeLabel": "Cabinet",
+      "real": "Archetype: Misha Mansoor X - Cab 1",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "Misha Mansoor Cab 2",
+      "deviceType": "cab",
+      "deviceTypeLabel": "Cabinet",
+      "real": "Archetype: Misha Mansoor X - Cab 2",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "Misha Mansoor Cab 3",
+      "deviceType": "cab",
+      "deviceTypeLabel": "Cabinet",
+      "real": "Archetype: Misha Mansoor X - Cab 3",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "Misha Mansoor Modulator",
+      "deviceType": "modulation",
+      "deviceTypeLabel": "Modulation",
+      "real": "Archetype: Misha Mansoor X - Modulator",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "Misha Mansoor Stereo Delay",
+      "deviceType": "delay",
+      "deviceTypeLabel": "Delay",
+      "real": "Archetype: Misha Mansoor X - Stereo Delay",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "Misha Mansoor Reverb",
+      "deviceType": "reverb",
+      "deviceTypeLabel": "Reverb",
+      "real": "Archetype: Misha Mansoor X - Reverb",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    },
+    {
+      "name": "Misha Mansoor Reverb Shimmer",
+      "deviceType": "reverb",
+      "deviceTypeLabel": "Reverb",
+      "real": "Archetype: Misha Mansoor X - Reverb Shimmer",
+      "type": "guitar",
+      "requiresPlugin": true,
+      "addedIn": "4.1.0"
+    }
+]

@@ -5,7 +5,8 @@
     "deviceType": "overdrive",
     "deviceTypeLabel": "Overdrive",
     "type": "guitar",
-    "detailsId": "marshall-bluesbreaker"
+    "detailsId": "marshall-bluesbreaker",
+    "addedIn": "1.0.0"
   },
   {
     "name": "Brit Governor",
@@ -13,7 +14,8 @@
     "deviceType": "overdrive",
     "deviceTypeLabel": "Overdrive",
     "type": "guitar",
-    "detailsId": "marshall-guvnor"
+    "detailsId": "marshall-guvnor",
+    "addedIn": "1.0.0"
   },
   {
     "name": "Chief BD2",
@@ -21,7 +23,8 @@
     "deviceType": "overdrive",
     "deviceTypeLabel": "Overdrive",
     "type": "guitar",
-    "detailsId": "bd-2"
+    "detailsId": "bd-2",
+    "addedIn": "1.0.0"
   },
   {
     "name": "Chief DS1",
@@ -29,7 +32,8 @@
     "deviceType": "overdrive",
     "deviceTypeLabel": "Overdrive",
     "type": "guitar",
-    "detailsId": "ds-1"
+    "detailsId": "ds-1",
+    "addedIn": "1.0.0"
   },
   {
     "name": "Chief MT",
@@ -37,7 +41,8 @@
     "deviceType": "overdrive",
     "deviceTypeLabel": "Overdrive",
     "type": "guitar",
-    "detailsId": "boss-mt-2"
+    "detailsId": "boss-mt-2",
+    "addedIn": "1.0.0"
   },
   {
     "name": "Chief OD1",
@@ -45,7 +50,8 @@
     "deviceType": "overdrive",
     "deviceTypeLabel": "Overdrive",
     "type": "guitar",
-    "detailsId": "boss-od-1"
+    "detailsId": "boss-od-1",
+    "addedIn": "1.0.0"
   },
   {
     "name": "Chief SD1",
@@ -53,7 +59,8 @@
     "deviceType": "overdrive",
     "deviceTypeLabel": "Overdrive",
     "type": "guitar",
-    "detailsId": "boss-sd-1"
+    "detailsId": "boss-sd-1",
+    "addedIn": "1.0.0"
   },
   {
     "name": "Obsessive Drive",
@@ -61,7 +68,8 @@
     "deviceType": "overdrive",
     "deviceTypeLabel": "Overdrive",
     "type": "guitar",
-    "detailsId": "fulltone-ocd"
+    "detailsId": "fulltone-ocd",
+    "addedIn": "1.0.0"
   },
   {
     "name": "Exotic",
@@ -69,7 +77,8 @@
     "deviceType": "overdrive",
     "deviceTypeLabel": "Overdrive",
     "type": "guitar",
-    "detailsId": "xotic-bb-preamp"
+    "detailsId": "xotic-bb-preamp",
+    "addedIn": "1.0.0"
   },
   {
     "name": "Exotic Z Boost",
@@ -77,15 +86,16 @@
     "deviceType": "overdrive",
     "deviceTypeLabel": "Overdrive",
     "type": "guitar",
-    "detailsId": "xotic-rc-booster"
+    "detailsId": "xotic-rc-booster",
+    "addedIn": "1.2.0"
   },
   {
     "name": "Facial Fuzz",
-    "real": "Xotic® RC Booster®",
+    "real": "Dunlop® Fuzzface®",
     "deviceType": "overdrive",
     "deviceTypeLabel": "Overdrive",
     "type": "guitar",
-    "detailsId": "xotic-rc-booster"
+    "addedIn": "1.2.0"
   },
   {
     "name": "Freeman BOD",
@@ -93,15 +103,17 @@
     "deviceType": "overdrive",
     "deviceTypeLabel": "Overdrive",
     "type": "guitar",
-    "detailsId": "friedman-be-od"
+    "detailsId": "friedman-be-od",
+    "addedIn": "1.0.0"
   },
   {
     "name": "Fuzz Pi",
-    "real": "Electro-harmonix® Big Muff Pi®",
+    "real": "Electro-Harmonix® Big Muff Pi®",
     "deviceType": "overdrive",
     "deviceTypeLabel": "Overdrive",
     "type": "guitar",
-    "detailsId": "big-muff-pi"
+    "detailsId": "big-muff-pi",
+    "addedIn": "1.0.0"
   },
   {
     "name": "Green 808",
@@ -109,7 +121,8 @@
     "deviceType": "overdrive",
     "deviceTypeLabel": "Overdrive",
     "type": "guitar",
-    "detailsId": "ts808"
+    "detailsId": "ts808",
+    "addedIn": "1.0.0"
   },
   {
     "name": "Myth Drive",
@@ -117,7 +130,8 @@
     "deviceType": "overdrive",
     "deviceTypeLabel": "Overdrive",
     "type": "guitar",
-    "detailsId": "klon-centaur"
+    "detailsId": "klon-centaur",
+    "addedIn": "1.0.0"
   },
   {
     "name": "No-Bell OD1",
@@ -125,29 +139,33 @@
     "deviceType": "overdrive",
     "deviceTypeLabel": "Overdrive",
     "type": "guitar",
-    "detailsId": "nobels-odr-1"
+    "detailsId": "nobels-odr-1",
+    "addedIn": "1.4.0"
   },
   {
     "name": "OD250",
-    "real": "DOD® 250",
+    "real": "DOD® Overdrive Preamp 250®",
     "deviceType": "overdrive",
     "deviceTypeLabel": "Overdrive",
     "type": "guitar",
-    "detailsId": "dod-250"
+    "detailsId": "dod-250",
+    "addedIn": "1.0.0"
   },
   {
     "name": "Rage Booster",
-    "real": "Range Master®",
+    "real": "Dallas® Rangemaster®",
     "deviceType": "overdrive",
     "deviceTypeLabel": "Overdrive",
-    "type": "guitar"
+    "type": "guitar",
+    "addedIn": "1.0.0"
   },
   {
     "name": "Red Drive",
     "real": "Keeley Electronics® Red Dirt®",
     "deviceType": "overdrive",
     "deviceTypeLabel": "Overdrive",
-    "type": "guitar"
+    "type": "guitar",
+    "addedIn": "1.4.0"
   },
   {
     "name": "Rodent Drive",
@@ -155,102 +173,116 @@
     "deviceType": "overdrive",
     "deviceTypeLabel": "Overdrive",
     "type": "guitar",
-    "detailsId": "proco-rat"
+    "detailsId": "proco-rat",
+    "addedIn": "1.0.0"
   },
   {
     "name": "Thunderpaw",
     "real": "Mr Black® Thunderclaw®",
     "deviceType": "overdrive",
     "deviceTypeLabel": "Overdrive",
-    "type": "guitar"
+    "type": "guitar",
+    "addedIn": "2.0.0"
   },
   {
     "name": "Vemural Ray",
     "real": "Vemuram® Jan Ray®",
     "deviceType": "overdrive",
     "deviceTypeLabel": "Overdrive",
-    "type": "guitar"
+    "type": "guitar",
+    "addedIn": "1.4.0"
   },
   {
     "name": "BDDI",
     "real": "Tech 21® Bass Driver DI®",
     "deviceType": "overdrive",
     "deviceTypeLabel": "Overdrive",
-    "type": "bass"
+    "type": "bass",
+    "addedIn": "1.0.0"
   },
   {
     "name": "Exotic Bass Z Boost",
     "real": "Xotic® RC Bass Booster®",
     "deviceType": "overdrive",
     "deviceTypeLabel": "Overdrive",
-    "type": "bass"
+    "type": "bass",
+    "addedIn": "1.2.0"
   },
   {
-    "name": "Microtubes B3K",
+    "name": "Douglas MT 3K",
     "real": "Darkglass® Microtubes B3K®",
     "deviceType": "overdrive",
     "deviceTypeLabel": "Overdrive",
-    "type": "bass"
+    "type": "bass",
+    "addedIn": "1.0.0"
   },
   {
-    "name": "Microtubes VMT",
+    "name": "Douglas Vintage MT",
     "real": "Darkglass® Vintage Microtubes®",
     "deviceType": "overdrive",
     "deviceTypeLabel": "Overdrive",
-    "type": "bass"
+    "type": "bass",
+    "addedIn": "1.0.0"
   },
   {
     "name": "Soviet Fuzz",
-    "real": "EHX® Russian Big Muff®",
+    "real": "Electro-Harmonix® Russian Big Muff®",
     "deviceType": "overdrive",
     "deviceTypeLabel": "Overdrive",
-    "type": "bass"
+    "type": "bass",
+    "addedIn": "1.0.0"
   },
   {
     "name": "MK3 Silicon Fuzz",
     "real": "JHS® Bender® 1973 London®",
     "deviceType": "overdrive",
     "deviceTypeLabel": "Fuzz",
-    "type": "guitar"
+    "type": "guitar",
+    "addedIn": "2.1.0"
   },
   {
     "name": "Analog Delay",
     "real": "",
     "deviceType": "delay",
     "deviceTypeLabel": "Delay",
-    "type": ""
+    "type": "",
+    "addedIn": "1.3.0"
   },
   {
     "name": "Slapback Delay",
     "real": "",
     "deviceType": "delay",
     "deviceTypeLabel": "Delay",
-    "type": ""
+    "type": "",
+    "addedIn": "1.3.0"
   },
   {
     "name": "Digital Delay",
     "real": "",
     "deviceType": "delay",
     "deviceTypeLabel": "Delay",
-    "type": ""
+    "type": "",
+    "addedIn": "2.1.0"
   },
   {
     "name": "Dual Delay",
     "real": "",
     "deviceType": "delay",
     "deviceTypeLabel": "Delay",
-    "type": ""
+    "type": "",
+    "addedIn": "1.4.0"
   },
   {
     "name": "Simple Ping Pong Delay",
     "real": "",
     "deviceType": "delay",
     "deviceTypeLabel": "Delay",
-    "type": ""
+    "type": "",
+    "addedIn": "1.0.0"
   },
   {
     "name": "Circular Delay",
-    "real": "Lexicon PCM-70",
+    "real": "",
     "deviceType": "delay",
     "deviceTypeLabel": "Delay",
     "type": "",
@@ -261,161 +293,184 @@
     "real": "",
     "deviceType": "delay",
     "deviceTypeLabel": "Delay",
-    "type": ""
+    "type": "",
+    "addedIn": "2.1.0"
   },
   {
     "name": "Tape Delay",
     "real": "",
     "deviceType": "delay",
     "deviceTypeLabel": "Delay",
-    "type": ""
+    "type": "",
+    "addedIn": "2.1.0"
   },
   {
     "name": "Reverse Delay",
     "real": "",
     "deviceType": "delay",
     "deviceTypeLabel": "Delay",
-    "type": ""
+    "type": "",
+    "addedIn": "2.1.0"
   },
   {
     "name": "Dual Reverse Delay",
     "real": "",
     "deviceType": "delay",
     "deviceTypeLabel": "Delay",
-    "type": ""
+    "type": "",
+    "addedIn": "2.1.0"
   },
   {
     "name": "Volume",
     "real": "",
     "deviceType": "utility",
     "deviceTypeLabel": "Utility",
-    "type": ""
+    "type": "",
+    "addedIn": "2.1.0"
   },
   {
     "name": "Ambience",
     "real": "",
     "deviceType": "reverb",
     "deviceTypeLabel": "Reverb",
-    "type": ""
+    "type": "",
+    "addedIn": "1.0.0"
   },
   {
     "name": "Cave",
     "real": "",
     "deviceType": "reverb",
     "deviceTypeLabel": "Reverb",
-    "type": ""
+    "type": "",
+    "addedIn": "1.0.0"
   },
   {
     "name": "Hall",
     "real": "",
     "deviceType": "reverb",
     "deviceTypeLabel": "Reverb",
-    "type": ""
+    "type": "",
+    "addedIn": "1.0.0"
   },
   {
     "name": "Mind Hall",
     "real": "",
     "deviceType": "reverb",
     "deviceTypeLabel": "Reverb",
-    "type": ""
+    "type": "",
+    "addedIn": "1.2.0"
   },
   {
     "name": "Modulated",
     "real": "",
     "deviceType": "reverb",
     "deviceTypeLabel": "Reverb",
-    "type": ""
+    "type": "",
+    "addedIn": "1.0.0"
   },
   {
     "name": "Plate",
     "real": "",
     "deviceType": "reverb",
     "deviceTypeLabel": "Reverb",
-    "type": ""
+    "type": "",
+    "addedIn": "1.2.0"
   },
   {
     "name": "Plate Lush",
     "real": "",
     "deviceType": "reverb",
     "deviceTypeLabel": "Reverb",
-    "type": ""
+    "type": "",
+    "addedIn": "1.2.0"
   },
   {
     "name": "Plate Tight",
     "real": "",
     "deviceType": "reverb",
     "deviceTypeLabel": "Reverb",
-    "type": ""
+    "type": "",
+    "addedIn": "1.2.0"
   },
   {
     "name": "Room",
     "real": "",
     "deviceType": "reverb",
     "deviceTypeLabel": "Reverb",
-    "type": ""
+    "type": "",
+    "addedIn": "1.0.0"
   },
   {
     "name": "Spring (ST)",
     "real": "",
     "deviceType": "reverb",
     "deviceTypeLabel": "Reverb",
-    "type": ""
+    "type": "",
+    "addedIn": "1.0.0"
   },
   {
     "name": "Jewel",
     "real": "Diamond® Compressor®",
     "deviceType": "compressor",
     "deviceTypeLabel": "Compressor",
-    "type": ""
+    "type": "",
+    "addedIn": "1.0.0"
   },
   {
     "name": "Legendary 87 (ST)",
     "real": "Universal Audio® 1176®",
     "deviceType": "compressor",
     "deviceTypeLabel": "Compressor",
-    "type": ""
+    "type": "",
+    "addedIn": "1.4.0"
   },
   {
     "name": "Opto Comp",
     "real": "",
     "deviceType": "compressor",
     "deviceTypeLabel": "Compressor",
-    "type": ""
+    "type": "",
+    "addedIn": "1.0.0"
   },
   {
     "name": "Opto Comp (ST)",
     "real": "",
     "deviceType": "compressor",
     "deviceTypeLabel": "Compressor",
-    "type": ""
+    "type": "",
+    "addedIn": "1.4.0"
   },
   {
     "name": "Solid State Comp",
     "real": "SSL® Bus",
     "deviceType": "compressor",
     "deviceTypeLabel": "Compressor",
-    "type": ""
+    "type": "",
+    "addedIn": "1.0.0"
   },
   {
     "name": "Solid State Comp (ST)",
     "real": "SSL® Bus",
     "deviceType": "compressor",
     "deviceTypeLabel": "Compressor",
-    "type": ""
+    "type": "",
+    "addedIn": "1.4.0"
   },
   {
     "name": "VCA Comp",
     "real": "",
     "deviceType": "compressor",
     "deviceTypeLabel": "Compressor",
-    "type": ""
+    "type": "",
+    "addedIn": "1.0.0"
   },
   {
     "name": "VCA Comp (ST)",
     "real": "",
     "deviceType": "compressor",
     "deviceTypeLabel": "Compressor",
-    "type": ""
+    "type": "",
+    "addedIn": "1.4.0"
   },
   {
     "name": "Chief OC2",
@@ -430,28 +485,32 @@
     "real": "",
     "deviceType": "pitch",
     "deviceTypeLabel": "Pitch",
-    "type": ""
+    "type": "",
+    "addedIn": "1.4.0"
   },
   {
     "name": "Pitch Shifter",
     "real": "",
     "deviceType": "pitch",
     "deviceTypeLabel": "Pitch",
-    "type": ""
+    "type": "",
+    "addedIn": "1.0.0"
   },
   {
     "name": "Poly Octaver",
     "real": "Electro-Harmonix® POG®",
     "deviceType": "pitch",
     "deviceTypeLabel": "Pitch",
-    "type": ""
+    "type": "",
+    "addedIn": "1.0.0"
   },
   {
     "name": "Wham",
     "real": "Digitech® Whammy®",
     "deviceType": "pitch",
     "deviceTypeLabel": "Pitch",
-    "type": ""
+    "type": "",
+    "addedIn": "1.0.0"
   },
   {
     "name": "Pitch Correction",
@@ -463,7 +522,7 @@
   },
   {
     "name": "Subharmonic Synth",
-    "real": "",
+    "real": "Digitech® DOD® Meatbox SubSynth®",
     "deviceType": "pitch",
     "deviceTypeLabel": "Pitch",
     "type": "",
@@ -483,7 +542,8 @@
     "deviceType": "modulation",
     "deviceTypeLabel": "Modulation",
     "type": "",
-    "detailsId": "ce-2w"
+    "detailsId": "ce-2w",
+    "addedIn": "1.3.0"
   },
   {
     "name": "Chief CE2W (M)",
@@ -491,175 +551,200 @@
     "deviceType": "modulation",
     "deviceTypeLabel": "Modulation",
     "type": "",
-    "detailsId": "ce-2w"
+    "detailsId": "ce-2w",
+    "addedIn": "1.4.0"
   },
   {
     "name": "Chief DC2W",
-    "real": "BOSS® Dimension DC-2W®",
+    "real": "BOSS® DC-2W® Dimension",
     "deviceType": "modulation",
     "deviceTypeLabel": "Modulation",
-    "type": ""
+    "type": "",
+    "addedIn": "1.4.0"
   },
   {
     "name": "Chief DC2W (M)",
-    "real": "BOSS® Dimension DC-2W®",
+    "real": "BOSS® DC-2W® Dimension",
     "deviceType": "modulation",
     "deviceTypeLabel": "Modulation",
-    "type": ""
+    "type": "",
+    "addedIn": "1.4.0"
   },
   {
     "name": "Chorus 229T",
     "real": "TC Electronic® TC-2290®",
     "deviceType": "modulation",
     "deviceTypeLabel": "Modulation",
-    "type": ""
+    "type": "",
+    "addedIn": "1.3.0"
   },
   {
     "name": "Chorus Engine",
     "real": "",
     "deviceType": "modulation",
     "deviceTypeLabel": "Modulation",
-    "type": ""
+    "type": "",
+    "addedIn": "1.3.0"
   },
   {
     "name": "Digital Flanger",
     "real": "",
     "deviceType": "modulation",
     "deviceTypeLabel": "Modulation",
-    "type": ""
+    "type": "",
+    "addedIn": "1.1.0"
   },
   {
     "name": "Dream Chorus",
     "real": "TC Electronic® Dreamscape®",
     "deviceType": "modulation",
     "deviceTypeLabel": "Modulation",
-    "type": ""
+    "type": "",
+    "addedIn": "1.3.0"
   },
   {
     "name": "Dream Chorus (M)",
     "real": "TC Electronic® Dreamscape®",
     "deviceType": "modulation",
     "deviceTypeLabel": "Modulation",
-    "type": ""
+    "type": "",
+    "addedIn": "1.3.0"
   },
   {
     "name": "Dual Chorus",
     "real": "",
     "deviceType": "modulation",
     "deviceTypeLabel": "Modulation",
-    "type": ""
+    "type": "",
+    "addedIn": "1.0.0"
   },
   {
     "name": "Flanger Engine",
     "real": "",
     "deviceType": "modulation",
     "deviceTypeLabel": "Modulation",
-    "type": ""
+    "type": "",
+    "addedIn": "1.3.0"
   },
   {
     "name": "Flangerish",
     "real": "",
     "deviceType": "modulation",
     "deviceTypeLabel": "Modulation",
-    "type": ""
+    "type": "",
+    "addedIn": "1.1.0"
   },
   {
     "name": "Harmonic Tremolo",
     "real": "",
     "deviceType": "modulation",
     "deviceTypeLabel": "Modulation",
-    "type": ""
+    "type": "",
+    "addedIn": "3.1.0"
   },
   {
     "name": "MX Flanger",
     "real": "MXR® Flanger M117R®",
     "deviceType": "modulation",
     "deviceTypeLabel": "Modulation",
-    "type": ""
+    "type": "",
+    "addedIn": "1.3.0"
   },
   {
     "name": "MX Phase 95",
     "real": "MXR® Phase 95®",
     "deviceType": "modulation",
     "deviceTypeLabel": "Modulation",
-    "type": ""
+    "type": "",
+    "addedIn": "1.4.0"
   },
   {
     "name": "MX Vibes",
-    "real": "",
+    "real": "MXR® UniVibe®",
     "deviceType": "modulation",
     "deviceTypeLabel": "Modulation",
-    "type": ""
+    "type": "",
+    "addedIn": "1.0.0"
   },
   {
     "name": "Phaser",
     "real": "",
     "deviceType": "modulation",
     "deviceTypeLabel": "Modulation",
-    "type": ""
+    "type": "",
+    "addedIn": "1.0.0"
   },
   {
     "name": "Rotary",
     "real": "",
     "deviceType": "modulation",
     "deviceTypeLabel": "Modulation",
-    "type": ""
+    "type": "",
+    "addedIn": "1.0.0"
   },
   {
     "name": "Tremolo",
     "real": "",
     "deviceType": "modulation",
     "deviceTypeLabel": "Modulation",
-    "type": ""
+    "type": "",
+    "addedIn": "1.0.0"
   },
   {
     "name": "Vibrato",
     "real": "",
     "deviceType": "modulation",
     "deviceTypeLabel": "Modulation",
-    "type": ""
+    "type": "",
+    "addedIn": "1.0.0"
   },
   {
     "name": "Vintage Chorus",
     "real": "",
     "deviceType": "modulation",
     "deviceTypeLabel": "Modulation",
-    "type": ""
+    "type": "",
+    "addedIn": "1.0.0"
   },
   {
     "name": "Freeze",
     "real": "",
     "deviceType": "morph",
     "deviceTypeLabel": "Morph",
-    "type": ""
+    "type": "",
+    "addedIn": "1.3.0"
   },
   {
     "name": "Env. Filter",
     "real": "",
     "deviceType": "filter",
     "deviceTypeLabel": "Filter",
-    "type": ""
+    "type": "",
+    "addedIn": "1.0.0"
   },
   {
     "name": "Foog",
-    "real": "MXR® Flanger M117R®",
+    "real": "Moog® Moogerfooger® MF-101",
     "deviceType": "filter",
     "deviceTypeLabel": "Filter",
-    "type": ""
+    "type": "",
+    "addedIn": "1.0.0"
   },
   {
     "name": "Love Meat",
     "real": "Lovetone® Meatball®",
     "deviceType": "filter",
     "deviceTypeLabel": "Filter",
-    "type": ""
+    "type": "",
+    "addedIn": "1.0.0"
   },
   {
     "name": "Graphic-9",
     "real": "",
     "deviceType": "eq",
     "deviceTypeLabel": "EQ",
-    "type": ""
+    "type": "",
+    "addedIn": "1.0.0"
   },
   {
     "name": "Plugin Graphic-9",
@@ -674,21 +759,24 @@
     "real": "",
     "deviceType": "eq",
     "deviceTypeLabel": "EQ",
-    "type": ""
+    "type": "",
+    "addedIn": "1.0.0"
   },
   {
     "name": "Parametric-3",
     "real": "",
     "deviceType": "eq",
     "deviceTypeLabel": "EQ",
-    "type": ""
+    "type": "",
+    "addedIn": "1.0.0"
   },
   {
     "name": "Parametric-8",
     "real": "",
     "deviceType": "eq",
     "deviceTypeLabel": "EQ",
-    "type": ""
+    "type": "",
+    "addedIn": "1.0.0"
   },
   {
     "name": "Bad Horse",
@@ -696,39 +784,44 @@
     "deviceType": "wah",
     "deviceTypeLabel": "Wah",
     "type": "",
-    "detailsId": "bad-horsie"
+    "detailsId": "bad-horsie",
+    "addedIn": "1.0.0"
   },
   {
     "name": "Bass Wah",
     "real": "",
     "deviceType": "wah",
     "deviceTypeLabel": "Wah",
-    "type": ""
+    "type": "",
+    "addedIn": "1.0.0"
   },
   {
     "name": "Bubba Wah",
     "real": "Dunlop® Budda Budwah®",
     "deviceType": "wah",
     "deviceTypeLabel": "Wah",
-    "type": ""
+    "type": "",
+    "addedIn": "1.0.0"
   },
   {
     "name": "Crying Wah",
     "real": "Dunlop® Cry Baby® GCB-95®",
     "deviceType": "wah",
     "deviceTypeLabel": "Wah",
-    "type": ""
+    "type": "",
+    "addedIn": "1.0.0"
   },
   {
     "name": "Crying Clyde Wah",
-    "real": "Dunlop® Cry Baby® Clyde McCoy",
+    "real": "Dunlop® Cry Baby® Clyde McCoy®",
     "deviceType": "wah",
     "deviceTypeLabel": "Wah",
-    "type": ""
+    "type": "",
+    "addedIn": "1.0.0"
   },
   {
     "name": "Crying Wah From Hell",
-    "real": "Dunlop® Cry Baby® Wah From Hell",
+    "real": "Dunlop® Crybaby from Hell®",
     "deviceType": "wah",
     "deviceTypeLabel": "Wah",
     "type": "",
@@ -739,14 +832,16 @@
     "real": "",
     "deviceType": "looper",
     "deviceTypeLabel": "Looper",
-    "type": ""
+    "type": "",
+    "addedIn": "1.3.0"
   },
   {
     "name": "Adaptive Gate",
     "real": "",
     "deviceType": "utility",
     "deviceTypeLabel": "Utility",
-    "type": ""
+    "type": "",
+    "addedIn": "1.0.0"
   },
   {
     "name": "Plugin Gate",
@@ -769,7 +864,8 @@
     "real": "",
     "deviceType": "utility",
     "deviceTypeLabel": "Utility",
-    "type": ""
+    "type": "",
+    "addedIn": "1.0.0"
   },
   {
     "name": "Plugin Blend",
@@ -784,14 +880,16 @@
     "real": "",
     "deviceType": "utility",
     "deviceTypeLabel": "Utility",
-    "type": ""
+    "type": "",
+    "addedIn": "1.0.0"
   },
   {
     "name": "Utility Gate",
     "real": "",
     "deviceType": "utility",
     "deviceTypeLabel": "Utility",
-    "type": ""
+    "type": "",
+    "addedIn": "1.0.0"
   },
   {
     "name": "81 Creations Drive",
@@ -883,7 +981,7 @@
   },
   {
     "name": "Blossom (ST)",
-    "real": "",
+    "real": "Inspired by Strymon® BigSky® Bloom mode",
     "deviceType": "reverb",
     "deviceTypeLabel": "Reverb",
     "type": "",
@@ -891,7 +989,7 @@
   },
   {
     "name": "Nordic Concert Hall (ST)",
-    "real": "",
+    "real": "Inspired by Valhalla VintageVerb® Concert Hall mode",
     "deviceType": "reverb",
     "deviceTypeLabel": "Reverb",
     "type": "",
@@ -902,11 +1000,12 @@
     "real": "",
     "deviceType": "reverb",
     "deviceTypeLabel": "Reverb",
-    "type": ""
+    "type": "",
+    "addedIn": "1.1.0"
   },
   {
     "name": "Studio Plate 70 (ST)",
-    "real": "",
+    "real": "Lexicon® PCM70® Rich Plate programs",
     "deviceType": "reverb",
     "deviceTypeLabel": "Reverb",
     "type": "",
@@ -917,14 +1016,16 @@
     "real": "",
     "deviceType": "reverb",
     "deviceTypeLabel": "Reverb",
-    "type": ""
+    "type": "",
+    "addedIn": "1.0.0"
   },
   {
     "name": "Chief CS3",
-    "real": "BOSS® CS-3®",
+    "real": "BOSS® CS-3® Compression Sustainer",
     "deviceType": "compressor",
     "deviceTypeLabel": "Compressor",
-    "type": ""
+    "type": "",
+    "addedIn": "1.4.0"
   },
   {
     "name": "Legendary 87 (S/C)",
@@ -976,7 +1077,7 @@
   },
   {
     "name": "Phase Doctor",
-    "real": "",
+    "real": "Inspired by the Little Labs® IBP Phase Alignment Tool®",
     "deviceType": "utility",
     "deviceTypeLabel": "Utility",
     "type": "",
@@ -1003,6 +1104,71 @@
     "real": "Universal Audio® 1176®",
     "deviceType": "compressor",
     "deviceTypeLabel": "Compressor",
-    "type": ""
+    "type": "",
+    "addedIn": "1.0.0"
+  },
+  {
+    "name": "Arpeggio Delay",
+    "real": "",
+    "deviceType": "delay",
+    "deviceTypeLabel": "Delay",
+    "type": "",
+    "addedIn": "4.1.0"
+  },
+  {
+    "name": "Crystal Delay",
+    "real": "",
+    "deviceType": "delay",
+    "deviceTypeLabel": "Delay",
+    "type": "",
+    "addedIn": "4.1.0"
+  },
+  {
+    "name": "Vintage Digital",
+    "real": "Oto Machines® Bam Space Generator",
+    "deviceType": "reverb",
+    "deviceTypeLabel": "Reverb",
+    "type": "",
+    "addedIn": "4.1.0"
+  },
+  {
+    "name": "Douglas Shining Comp (M)",
+    "real": "Darkglass Electronics® Hyper Luminal®",
+    "deviceType": "compressor",
+    "deviceTypeLabel": "Compressor",
+    "type": "",
+    "addedIn": "4.1.0"
+  },
+  {
+    "name": "Multivoicer",
+    "real": "A free version of the Multivoicer from Archetype: Tim Henson X",
+    "deviceType": "pitch",
+    "deviceTypeLabel": "Pitch",
+    "type": "",
+    "addedIn": "4.1.0"
+  },
+  {
+    "name": "Glitch",
+    "real": "A free version of Glitch from Archetype: Misha Mansoor X",
+    "deviceType": "morph",
+    "deviceTypeLabel": "Morph",
+    "type": "",
+    "addedIn": "4.1.0"
+  },
+  {
+    "name": "Ring Modulator",
+    "real": "",
+    "deviceType": "morph",
+    "deviceTypeLabel": "Morph",
+    "type": "",
+    "addedIn": "4.1.0"
+  },
+  {
+    "name": "Plugin Parametric-4",
+    "real": "",
+    "deviceType": "eq",
+    "deviceTypeLabel": "EQ",
+    "type": "",
+    "addedIn": "4.1.0"
   }
 ]

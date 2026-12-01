@@ -6,7 +6,8 @@
     "name": "Bogna Vishnu 20th Clean",
     "real": "Bogner® Shiva® 20th Anniversary",
     "deviceType": "amp",
-    "type": "guitar"
+    "type": "guitar",
+    "addedIn": "1.2.0"
   },
   {
     "id": "amp-2",
@@ -21,7 +22,8 @@
       "cab-26",
       "cab-27",
       "cab-28"
-    ]
+    ],
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-3",
@@ -36,7 +38,8 @@
       "cab-26",
       "cab-27",
       "cab-28"
-    ]
+    ],
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-4",
@@ -51,7 +54,8 @@
       "cab-26",
       "cab-27",
       "cab-28"
-    ]
+    ],
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-5",
@@ -65,7 +69,8 @@
       "cab-26",
       "cab-27",
       "cab-28"
-    ]
+    ],
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-6",
@@ -79,7 +84,8 @@
       "cab-26",
       "cab-27",
       "cab-28"
-    ]
+    ],
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-7",
@@ -93,49 +99,53 @@
       "cab-26",
       "cab-27",
       "cab-28"
-    ]
+    ],
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-8",
     "detailsId": "marshall-plexi",
     "image": "amp-8.jpg",
     "name": "Brit Plexi 50 Bright",
-    "real": "Marshall® Super Lead 50",
+    "real": "Marshall® Lead 50®",
     "deviceType": "amp",
     "type": "guitar",
     "cabs": [
       "cab-26",
       "cab-27",
       "cab-28"
-    ]
+    ],
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-9",
     "detailsId": "marshall-plexi",
     "image": "amp-5.jpg",
     "name": "Brit Plexi 50 Normal",
-    "real": "Marshall® Super Lead 50",
+    "real": "Marshall® Lead 50®",
     "deviceType": "amp",
     "type": "guitar",
     "cabs": [
       "cab-26",
       "cab-27",
       "cab-28"
-    ]
+    ],
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-10",
     "detailsId": "marshall-plexi",
     "image": "amp-5.jpg",
     "name": "Brit Plexi 50 Patch",
-    "real": "Marshall® Super Lead 50",
+    "real": "Marshall® Lead 50®",
     "deviceType": "amp",
     "type": "guitar",
     "cabs": [
       "cab-26",
       "cab-27",
       "cab-28"
-    ]
+    ],
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-11",
@@ -147,7 +157,8 @@
     "type": "guitar",
     "cabs": [
       "cab-46"
-    ]
+    ],
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-12",
@@ -159,7 +170,8 @@
     "type": "guitar",
     "cabs": [
       "cab-46"
-    ]
+    ],
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-13",
@@ -171,7 +183,8 @@
     "type": "guitar",
     "cabs": [
       "cab-46"
-    ]
+    ],
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-14",
@@ -183,7 +196,8 @@
     "type": "guitar",
     "cabs": [
       "cab-29"
-    ]
+    ],
+    "addedIn": "1.3.0"
   },
   {
     "id": "amp-15",
@@ -195,7 +209,8 @@
     "type": "guitar",
     "cabs": [
       "cab-29"
-    ]
+    ],
+    "addedIn": "1.3.0"
   },
   {
     "id": "amp-16",
@@ -211,7 +226,8 @@
       "cab-33",
       "cab-34",
       "cab-35"
-    ]
+    ],
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-17",
@@ -227,7 +243,8 @@
       "cab-33",
       "cab-34",
       "cab-35"
-    ]
+    ],
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-18",
@@ -243,7 +260,8 @@
       "cab-33",
       "cab-34",
       "cab-35"
-    ]
+    ],
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-19",
@@ -259,7 +277,8 @@
       "cab-33",
       "cab-34",
       "cab-35"
-    ]
+    ],
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-20",
@@ -275,7 +294,8 @@
       "cab-33",
       "cab-34",
       "cab-35"
-    ]
+    ],
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-21",
@@ -291,7 +311,8 @@
       "cab-33",
       "cab-34",
       "cab-35"
-    ]
+    ],
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-22",
@@ -307,7 +328,8 @@
       "cab-33",
       "cab-34",
       "cab-35"
-    ]
+    ],
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-23",
@@ -323,7 +345,8 @@
       "cab-33",
       "cab-34",
       "cab-35"
-    ]
+    ],
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-24",
@@ -332,7 +355,8 @@
     "name": "Captain 50",
     "real": "Morgan® SW50®",
     "deviceType": "amp",
-    "type": "guitar"
+    "type": "guitar",
+    "addedIn": "1.2.0"
   },
   {
     "id": "amp-25",
@@ -345,7 +369,8 @@
     "cabs": [
       "cab-9",
       "cab-10"
-    ]
+    ],
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-26",
@@ -358,7 +383,8 @@
     "cabs": [
       "cab-9",
       "cab-10"
-    ]
+    ],
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-27",
@@ -371,7 +397,8 @@
     "cabs": [
       "cab-9",
       "cab-10"
-    ]
+    ],
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-42347987",
@@ -384,7 +411,8 @@
     "cabs": [
       "cab-9",
       "cab-10"
-    ]
+    ],
+    "addedIn": "2.0.0"
   },
   {
     "id": "amp-42357987",
@@ -397,7 +425,8 @@
     "cabs": [
       "cab-9",
       "cab-10"
-    ]
+    ],
+    "addedIn": "2.0.0"
   },
   {
     "id": "amp-421747987",
@@ -410,7 +439,8 @@
     "cabs": [
       "cab-9",
       "cab-10"
-    ]
+    ],
+    "addedIn": "2.0.0"
   },
   {
     "id": "amp-28",
@@ -424,7 +454,8 @@
       "cab-33",
       "cab-34",
       "cab-35"
-    ]
+    ],
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-29",
@@ -438,7 +469,8 @@
       "cab-33",
       "cab-34",
       "cab-35"
-    ]
+    ],
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-30",
@@ -450,7 +482,8 @@
     "type": "guitar",
     "cabs": [
       "cab-36"
-    ]
+    ],
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-31",
@@ -462,7 +495,8 @@
     "type": "guitar",
     "cabs": [
       "cab-36"
-    ]
+    ],
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-32",
@@ -474,7 +508,8 @@
     "type": "guitar",
     "cabs": [
       "cab-36"
-    ]
+    ],
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-33",
@@ -486,7 +521,8 @@
     "type": "guitar",
     "cabs": [
       "cab-36"
-    ]
+    ],
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-34",
@@ -498,7 +534,8 @@
     "type": "guitar",
     "cabs": [
       "cab-36"
-    ]
+    ],
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-35",
@@ -510,55 +547,60 @@
     "type": "guitar",
     "cabs": [
       "cab-36"
-    ]
+    ],
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-36",
     "detailsId": "evh-5150",
     "image": "evh-iii-5150.jpeg",
     "name": "EV101IIIS Blue EL34 100W",
-    "real": "EVH® 5150 III® 100S® EL34",
+    "real": "EVH® 5150 III®S EL34",
     "deviceType": "amp",
     "type": "guitar",
     "cabs": [
       "cab-38"
-    ]
+    ],
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-37",
     "detailsId": "evh-5150",
     "image": "evh-5150-iii-6l6.jpeg",
     "name": "EV101IIIS Blue 6L6 100W",
-    "real": "EVH® 5150® 6L6 Tubes",
+    "real": "EVH® 5150 III® 100S® 6L6",
     "deviceType": "amp",
     "type": "guitar",
     "cabs": [
       "cab-38"
-    ]
+    ],
+    "addedIn": "1.2.0"
   },
   {
     "id": "amp-38",
     "detailsId": "evh-5150",
     "image": "evh-iii-5150.jpeg",
     "name": "EV101IIIS Red EL34 100W",
-    "real": "EVH® 5150 III® 100S® EL34",
+    "real": "EVH® 5150 III®S EL34",
     "deviceType": "amp",
     "type": "guitar",
     "cabs": [
       "cab-38"
-    ]
+    ],
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-39",
     "detailsId": "evh-5150",
     "image": "evh-5150-iii-6l6.jpeg",
     "name": "EV101IIIS Red 6L6 100W",
-    "real": "EVH® 5150® 6L6 Tubes",
+    "real": "EVH® 5150 III® 100S® 6L6",
     "deviceType": "amp",
     "type": "guitar",
     "cabs": [
       "cab-38"
-    ]
+    ],
+    "addedIn": "1.2.0"
   },
   {
     "id": "amp-40",
@@ -567,7 +609,8 @@
     "name": "Freeman 100 Clean",
     "real": "Friedman® HBE100®",
     "deviceType": "amp",
-    "type": "guitar"
+    "type": "guitar",
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-41",
@@ -576,7 +619,8 @@
     "name": "Freeman 100 Lead",
     "real": "Friedman® HBE100®",
     "deviceType": "amp",
-    "type": "guitar"
+    "type": "guitar",
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-42",
@@ -585,7 +629,8 @@
     "name": "Freeman 100 Rhythm",
     "real": "Friedman® HBE100®",
     "deviceType": "amp",
-    "type": "guitar"
+    "type": "guitar",
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-43",
@@ -594,7 +639,8 @@
     "name": "PV-505 Lead",
     "real": "Peavey® 6505®",
     "deviceType": "amp",
-    "type": "guitar"
+    "type": "guitar",
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-44",
@@ -603,7 +649,8 @@
     "name": "PV-505 Rhythm",
     "real": "Peavey® 6505®",
     "deviceType": "amp",
-    "type": "guitar"
+    "type": "guitar",
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-45",
@@ -615,7 +662,8 @@
     "type": "guitar",
     "amps": [
       "cab-11"
-    ]
+    ],
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-46",
@@ -624,7 +672,8 @@
     "name": "Solo 100 Crunch Bright",
     "real": "Soldano® SLO® 100®",
     "deviceType": "amp",
-    "type": "guitar"
+    "type": "guitar",
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-47",
@@ -633,7 +682,8 @@
     "name": "Solo 100 Crunch Normal",
     "real": "Soldano® SLO® 100®",
     "deviceType": "amp",
-    "type": "guitar"
+    "type": "guitar",
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-48",
@@ -642,7 +692,8 @@
     "name": "Solo 100 Lead",
     "real": "Soldano® SLO® 100®",
     "deviceType": "amp",
-    "type": "guitar"
+    "type": "guitar",
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-49",
@@ -655,7 +706,8 @@
     "cabs": [
       "cab-3",
       "cab-4"
-    ]
+    ],
+    "addedIn": "1.3.0"
   },
   {
     "id": "amp-50",
@@ -668,7 +720,8 @@
     "cabs": [
       "cab-3",
       "cab-4"
-    ]
+    ],
+    "addedIn": "1.3.0"
   },
   {
     "id": "amp-51",
@@ -680,7 +733,8 @@
     "type": "guitar",
     "cabs": [
       "cab-14"
-    ]
+    ],
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-52",
@@ -692,14 +746,15 @@
     "type": "guitar",
     "cabs": [
       "cab-13"
-    ]
+    ],
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-53",
     "detailsId": "fender-deluxe-reverb",
     "image": "fender-blackface-deluxe-reverb.jpeg",
     "name": "US DLX 64 Vintage",
-    "real": "Fender® Blackface Deluxe Reverb®",
+    "real": "Fender® Deluxe Reverb ‘64 Vintage®",
     "deviceType": "amp",
     "type": "guitar",
     "cabs": [
@@ -712,7 +767,7 @@
     "detailsId": "fender-deluxe-reverb",
     "image": "fender-blackface-deluxe-reverb.jpeg",
     "name": "US DLX 65 Reissue",
-    "real": "Fender® Blackface Deluxe Reverb®",
+    "real": "Fender® Deluxe Reverb ‘65 Reissue®",
     "deviceType": "amp",
     "type": "guitar",
     "cabs": [
@@ -730,7 +785,8 @@
     "type": "guitar",
     "cabs": [
       "cab-15"
-    ]
+    ],
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-56",
@@ -742,7 +798,8 @@
     "type": "guitar",
     "cabs": [
       "cab-15"
-    ]
+    ],
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-57",
@@ -755,7 +812,8 @@
     "cabs": [
       "cab-1",
       "cab-2"
-    ]
+    ],
+    "addedIn": "1.3.0"
   },
   {
     "id": "amp-58",
@@ -768,7 +826,8 @@
     "cabs": [
       "cab-16",
       "cab-17"
-    ]
+    ],
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-59",
@@ -781,7 +840,8 @@
     "cabs": [
       "cab-16",
       "cab-17"
-    ]
+    ],
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-60",
@@ -793,7 +853,8 @@
     "type": "guitar",
     "cabs": [
       "cab-21"
-    ]
+    ],
+    "addedIn": "1.3.0"
   },
   {
     "id": "amp-61",
@@ -805,7 +866,8 @@
     "type": "guitar",
     "cabs": [
       "cab-21"
-    ]
+    ],
+    "addedIn": "1.3.0"
   },
   {
     "id": "amp-62",
@@ -817,7 +879,8 @@
     "type": "guitar",
     "cabs": [
       "cab-21"
-    ]
+    ],
+    "addedIn": "1.3.0"
   },
   {
     "id": "amp-63",
@@ -829,7 +892,8 @@
     "type": "guitar",
     "cabs": [
       "cab-21"
-    ]
+    ],
+    "addedIn": "1.3.0"
   },
   {
     "id": "amp-64",
@@ -841,7 +905,8 @@
     "type": "guitar",
     "cabs": [
       "cab-41"
-    ]
+    ],
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-65",
@@ -853,7 +918,8 @@
     "type": "guitar",
     "cabs": [
       "cab-41"
-    ]
+    ],
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-66",
@@ -862,7 +928,8 @@
     "name": "Amped Flip-Top 6464",
     "real": "Ampeg® Heritage® B15N®",
     "deviceType": "amp",
-    "type": "bass"
+    "type": "bass",
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-67",
@@ -871,7 +938,8 @@
     "name": "Amped Flip-Top 6466",
     "real": "Ampeg® Heritage® B15N®",
     "deviceType": "amp",
-    "type": "bass"
+    "type": "bass",
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-68",
@@ -880,7 +948,8 @@
     "name": "Amped Flip-Top 6664",
     "real": "Ampeg® Heritage® B15N®",
     "deviceType": "amp",
-    "type": "bass"
+    "type": "bass",
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-69",
@@ -889,7 +958,8 @@
     "name": "Amped Flip-Top 6666",
     "real": "Ampeg® Heritage® B15N®",
     "deviceType": "amp",
-    "type": "bass"
+    "type": "bass",
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-70",
@@ -898,7 +968,8 @@
     "name": "Amped Super Valve",
     "real": "Ampeg® Heritage® SVT-CL®",
     "deviceType": "amp",
-    "type": "bass"
+    "type": "bass",
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-71",
@@ -907,7 +978,8 @@
     "name": "Brit Bass 50 Bright",
     "real": "Marshall® Super Bass® 50",
     "deviceType": "amp",
-    "type": "bass"
+    "type": "bass",
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-72",
@@ -916,7 +988,8 @@
     "name": "Brit Bass 50 Normal",
     "real": "Marshall® Super Bass® 50",
     "deviceType": "amp",
-    "type": "bass"
+    "type": "bass",
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-73",
@@ -925,7 +998,8 @@
     "name": "Brit Bass 50 Patch",
     "real": "Marshall® Super Bass® 50",
     "deviceType": "amp",
-    "type": "bass"
+    "type": "bass",
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-74",
@@ -934,7 +1008,8 @@
     "name": "CA 400+ Ch1",
     "real": "Mesa® Boogie® Bass 400+®",
     "deviceType": "amp",
-    "type": "bass"
+    "type": "bass",
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-75",
@@ -943,7 +1018,8 @@
     "name": "CA 400+ Ch2",
     "real": "Mesa® Boogie® Bass 400+®",
     "deviceType": "amp",
-    "type": "bass"
+    "type": "bass",
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-76",
@@ -952,7 +1028,8 @@
     "name": "G800K",
     "real": "Gallien Krueger® 800RB®",
     "deviceType": "amp",
-    "type": "bass"
+    "type": "bass",
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-77",
@@ -960,7 +1037,8 @@
     "name": "Watt Bass Mod Bright",
     "real": "Hiwatt® DR103® Mod",
     "deviceType": "amp",
-    "type": "bass"
+    "type": "bass",
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-78",
@@ -968,7 +1046,8 @@
     "name": "Watt Bass Mod Normal",
     "real": "Hiwatt® DR103® Mod",
     "deviceType": "amp",
-    "type": "bass"
+    "type": "bass",
+    "addedIn": "1.0.0"
   },
   {
     "id": "amp-79",
@@ -977,7 +1056,8 @@
     "name": "Bogna Uber Clean",
     "real": "Bogner® Uberschall® Rev. Blue",
     "deviceType": "amp",
-    "type": "guitar"
+    "type": "guitar",
+    "addedIn": "1.4.0"
   },
   {
     "id": "amp-80",
@@ -986,7 +1066,8 @@
     "name": "Bogna Uber Lead",
     "real": "Bogner® Uberschall® Rev. Blue",
     "deviceType": "amp",
-    "type": "guitar"
+    "type": "guitar",
+    "addedIn": "1.4.0"
   },
   {
     "id": "amp-81",
@@ -995,7 +1076,8 @@
     "name": "D-Cell Hisbert Ch1",
     "real": "Diezel® Herbert®",
     "deviceType": "amp",
-    "type": "guitar"
+    "type": "guitar",
+    "addedIn": "1.2.0"
   },
   {
     "id": "amp-82",
@@ -1004,7 +1086,8 @@
     "name": "D-Cell Hisbert Ch2",
     "real": "Diezel® Herbert®",
     "deviceType": "amp",
-    "type": "guitar"
+    "type": "guitar",
+    "addedIn": "1.2.0"
   },
   {
     "id": "amp-83",
@@ -1013,7 +1096,8 @@
     "name": "D-Cell Hisbert Ch3",
     "real": "Diezel® Herbert®",
     "deviceType": "amp",
-    "type": "guitar"
+    "type": "guitar",
+    "addedIn": "1.2.0"
   },
   {
     "id": "amp-84",
@@ -1022,7 +1106,8 @@
     "name": "US HP Tweed TWN Bright",
     "real": "Fender® High Power Tweed Twin 5F8-A®",
     "deviceType": "amp",
-    "type": "guitar"
+    "type": "guitar",
+    "addedIn": "1.4.0"
   },
   {
     "id": "amp-85",
@@ -1031,7 +1116,8 @@
     "name": "US HP Tweed TWN Bright Patch",
     "real": "Fender® High Power Tweed Twin 5F8-A®",
     "deviceType": "amp",
-    "type": "guitar"
+    "type": "guitar",
+    "addedIn": "1.4.0"
   },
   {
     "id": "amp-86",
@@ -1040,7 +1126,8 @@
     "name": "US HP Tweed TWN Normal",
     "real": "Fender® High Power Tweed Twin 5F8-A®",
     "deviceType": "amp",
-    "type": "guitar"
+    "type": "guitar",
+    "addedIn": "1.4.0"
   },
   {
     "id": "amp-87",
@@ -1049,7 +1136,8 @@
     "name": "US HP Tweed TWN Normal Patch",
     "real": "Fender® High Power Tweed Twin 5F8-A®",
     "deviceType": "amp",
-    "type": "guitar"
+    "type": "guitar",
+    "addedIn": "1.4.0"
   },
   {
     "id": "amp-88",
@@ -1058,7 +1146,8 @@
     "name": "Victor Squid Ch1",
     "real": "Victory Amps® Kraken® Ch1",
     "deviceType": "amp",
-    "type": "guitar"
+    "type": "guitar",
+    "addedIn": "2.1.0"
   },
   {
     "id": "amp-89",
@@ -1067,7 +1156,8 @@
     "name": "Victor Squid Ch2",
     "real": "Victory Amps® Kraken® Ch2",
     "deviceType": "amp",
-    "type": "guitar"
+    "type": "guitar",
+    "addedIn": "2.1.0"
   },
   {
     "id": "amp-90",
@@ -1080,7 +1170,8 @@
     "cabs": [
       "cab-48",
       "cab-49"
-    ]
+    ],
+    "addedIn": "2.1.0"
   },
   {
     "id": "amp-91",
@@ -1093,7 +1184,8 @@
     "cabs": [
       "cab-48",
       "cab-49"
-    ]
+    ],
+    "addedIn": "2.1.0"
   },
   {
     "id": "amp-92",
@@ -1106,7 +1198,8 @@
     "cabs": [
       "cab-50",
       "cab-51"
-    ]
+    ],
+    "addedIn": "2.1.0"
   },
   {
     "id": "amp-93",

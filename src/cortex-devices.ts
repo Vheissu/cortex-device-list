@@ -5,56 +5,73 @@ import { AllRoute } from './routes/all-route';
 import { AmpsRoute } from './routes/amps-route';
 import { CabsRoute } from './routes/cabs-route';
 import { CapturesRoute } from './routes/captures-route';
+import { CorosRoute } from './routes/coros-route';
 import { EffectsRoute } from './routes/effects-route';
 import { PluginsRoute } from './routes/plugins-route';
 import { IDeviceState, DeviceAction } from './state/device-store';
-import { updateSeo } from './seo';
+import pageContent from './page-content.json';
+
+const { guideLinks, pages, resources } = pageContent;
 
 @route({
-    title: 'Quad Cortex',
     routes: [
         {
             id: 'all',
-            path: ['', 'all'],
+            path: '',
             component: AllRoute,
-            title: 'All',
         },
         {
             id: 'amps',
             path: 'amps',
             component: AmpsRoute,
-            title: 'Amps',
         },
         {
             id: 'cabs',
             path: 'cabs',
             component: CabsRoute,
-            title: 'Cabs',
         },
         {
             id: 'effects',
             path: 'effects',
             component: EffectsRoute,
-            title: 'Effects',
         },
         {
             id: 'captures',
             path: 'captures',
             component: CapturesRoute,
-            title: 'Captures',
         },
         {
             id: 'plugins',
             path: 'plugins',
             component: PluginsRoute,
-            title: 'Plugins',
-        }
+        },
+        {
+            id: 'coros',
+            path: 'coros',
+            component: CorosRoute,
+        },
     ]
 })
 export class CortexDevices {
     private isDarkTheme = false;
     public isNavOpen = false;
     private readonly store = resolve(IStore) as IStore<IDeviceState, DeviceAction>;
+
+    public readonly page = Object.values(pages).find((page) =>
+        page.path === `${window.location.pathname.replace(/\/$/, '')}/`,
+    ) ?? pages.all;
+
+    public readonly tabs = [
+        { ...pages.all, icon: 'bi-grid-3x3-gap' },
+        { ...pages.amps, icon: 'bi-speaker' },
+        { ...pages.cabs, icon: 'bi-box' },
+        { ...pages.effects, icon: 'bi-sliders' },
+        { ...pages.captures, icon: 'bi-record-circle' },
+        { ...pages.plugins, icon: 'bi-puzzle' },
+    ];
+
+    public readonly guideLinks = guideLinks.filter((link) => link.url !== this.page.path);
+    public readonly resources = this.page === pages.all || this.page === pages.captures ? resources : null;
 
     public get state(): IDeviceState {
         return this.store.getState();
@@ -70,21 +87,15 @@ export class CortexDevices {
         }
     }
 
-    private handleRouteChange = (): void => {
-        updateSeo(this.state);
-        this.trackPageView();
-    };
-
     attached() {
         document.addEventListener('keydown', this.handleEscKey);
-        window.addEventListener('hashchange', this.handleRouteChange);
         this.initializeTheme();
-        this.handleRouteChange();
+        document.title = this.page.title;
+        document.getElementById('browse-fallback')?.remove();
     }
 
     detached() {
         document.removeEventListener('keydown', this.handleEscKey);
-        window.removeEventListener('hashchange', this.handleRouteChange);
     }
 
     private initializeTheme() {
@@ -133,18 +144,6 @@ export class CortexDevices {
         }
 
         return `images/${image}`;
-    }
-
-    private trackPageView(): void {
-        const gtag = window['gtag'];
-        if (typeof gtag !== 'function') {
-            return;
-        }
-
-        gtag('config', 'G-JE7LDG06E6', {
-            page_path: `${window.location.pathname}${window.location.hash}`,
-            page_title: document.title,
-        });
     }
 
     modalBackdropClick(event) {

@@ -1,0 +1,99 @@
+{
+  "guides": [
+    {
+      "path": "/presets/",
+      "title": "Quad Cortex Presets and Downloads",
+      "heading": "Quad Cortex presets",
+      "description": "Find factory, community and paid Quad Cortex presets, download them from Cortex Cloud and save them to a setlist on your Quad Cortex.",
+      "intro": "A Quad Cortex preset saves a signal chain on the Grid, including its routing and device settings. You can start with a factory preset, try one from Cortex Cloud or buy a preset built for a particular song or tone.",
+      "sections": [
+        {
+          "heading": "Where to find presets",
+          "paragraphs": [
+            "For the factory sounds, tap the preset name on your Quad Cortex to open the Directory, then choose Factory Presets. For community presets, search Cortex Cloud by song, artist or creator. Try an amp name if you’re after a particular sound.",
+            "Our Cortex Presets store has song patches and artist-inspired tones, including some free presets. Check the listing for any required plugins or files and the setup it was built for. A preset made for a PA can sound different through a guitar cabinet."
+          ],
+          "links": [
+            { "label": "Browse Cortex Cloud", "url": "https://cloud.neuraldsp.com/cloud" },
+            { "label": "Shop Cortex Presets", "url": "https://cortexpresets.com/" }
+          ]
+        },
+        {
+          "heading": "How to download and load a preset",
+          "steps": [
+            "Sign in to Cortex Cloud with the same Neural DSP account as your Quad Cortex. Find the preset and select its download icon. If a seller shares a preset privately, follow their Cortex Cloud instructions first.",
+            "Connect your Quad Cortex to Wi-Fi. Tap the preset name to open the Directory, then go to Presets → Downloads.",
+            "Tap the downloaded preset to try it on the Grid. To keep it, use the save or move control beside its name and pick a slot in a setlist, such as My Presets."
+          ],
+          "links": [
+            { "label": "Neural DSP’s guide to downloads", "url": "https://neuraldsp.com/quad-cortex-updates/quad-cortex-development-update-july-2022" }
+          ]
+        },
+        {
+          "heading": "Presets, captures and device presets",
+          "paragraphs": [
+            "A preset loads the whole rig. A Neural Capture models the sound and response of a piece of gear, such as an amp or overdrive at the settings used to capture it. Add it as a block in a preset. A Virtual Device Preset recalls settings for an individual device, such as a favourite delay setting you want to reuse in several rigs."
+          ],
+          "links": [
+            { "label": "Browse Quad Cortex factory captures", "url": "/captures/" },
+            { "label": "Quad Cortex user manual", "url": "https://neuraldsp.com/manual/quad-cortex" }
+          ]
+        },
+        {
+          "heading": "Selling presets or captures",
+          "paragraphs": [
+            "If you sell presets or captures from your own store, Preset Bridge automates sharing after checkout. It follows the buyer on Cortex Cloud, waits for them to follow back and shares the items with their account."
+          ],
+          "links": [
+            { "label": "Automate delivery with Preset Bridge", "url": "https://presetbridge.com/" }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/four-cable-method/",
+      "title": "Quad Cortex Four-Cable Method (4CM) Setup",
+      "heading": "Quad Cortex four-cable method",
+      "description": "Wire one guitar amp to your Quad Cortex with the four-cable method. Follow the cable order, set up FX Loop 1 and check your levels.",
+      "intro": "Use the four-cable method (4CM) to put overdrive before your amp’s preamp and delay or reverb after it. This mono setup uses one full-size Quad Cortex, one guitar amp with an FX send and return, and four ¼-inch TS instrument cables.",
+      "sections": [
+        {
+          "heading": "Connect the four cables",
+          "paragraphs": [
+            "Switch the amp off before wiring. Keep its speaker or cabinet connected as the amp manufacturer specifies. Use the amp’s FX send for the return cable. A speaker output can damage the Quad Cortex."
+          ],
+          "steps": [
+            "Guitar output → Quad Cortex IN 1.",
+            "Quad Cortex SEND 1 → the amp’s front input.",
+            "Amp FX SEND → Quad Cortex RET 1.",
+            "Quad Cortex OUT 3/L → amp FX RETURN."
+          ],
+          "links": [
+            { "label": "Neural DSP four-cable wiring diagram", "url": "https://downloads.neuraldsp.com/file/quad-cortex/Quad%20Cortex%20User%20Manual%20v3.0.0.pdf#page=64" }
+          ]
+        },
+        {
+          "heading": "Set up FX Loop 1",
+          "steps": [
+            "Start with a blank preset and use one row on the Grid. Select In 1 at the left and Out 3 at the right.",
+            "Add the mono FX Loop 1 block and leave it active. It sends audio to the amp’s input through SEND 1 and brings the preamp signal back through RET 1.",
+            "Put effects such as a gate or overdrive to the left of FX Loop 1. Put delay and reverb to its right. Leave amp and cab blocks out of this preset since you’re using the physical amp and speaker."
+          ],
+          "links": [
+            { "label": "Browse Quad Cortex effects", "url": "/effects/" }
+          ]
+        },
+        {
+          "heading": "Check the signal and levels",
+          "paragraphs": [
+            "Test with just FX Loop 1 active before adding other blocks. If you get silence, check that the amp’s FX loop is enabled, that its send goes to RET 1 and that the Grid routes to Out 3. Check that Out 3 is unmuted in I/O Settings.",
+            "If the signal clips or the amp sounds more driven than it does with the guitar plugged in directly, swipe down to I/O Settings. Check the input and return levels while playing, and adjust the send level to suit the amp’s input. Start with Out 3 low and bring it up gradually."
+          ],
+          "links": [
+            { "label": "Quad Cortex user manual and I/O settings", "url": "https://neuraldsp.com/manual/quad-cortex" }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -30,6 +30,7 @@ module.exports = function (env, { analyze }) {
         },
         output: {
             path: path.resolve(__dirname, 'dist'),
+            publicPath: '/',
             filename: production
                 ? '[name].[contenthash].bundle.js'
                 : '[name].bundle.js',
@@ -111,7 +112,7 @@ module.exports = function (env, { analyze }) {
             ],
         },
         plugins: [
-            new HtmlWebpackPlugin({ template: 'index.html' }),
+            new HtmlWebpackPlugin({ template: 'index.html', minify: false }),
             new Dotenv({
                 path: `./.env${
                     production

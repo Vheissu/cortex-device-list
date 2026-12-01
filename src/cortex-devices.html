@@ -1,7 +1,7 @@
 <div class="app-shell">
     <header class="app-header">
         <div class="header-inner">
-            <a load="all" class="navbar-brand">
+            <a href="/" class="navbar-brand" external>
                 <div class="brand-logo">
                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24">
                         <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
@@ -38,32 +38,31 @@
     </header>
 
     <main class="app-content">
-        <nav class="nav-tabs-modern">
-            <a class="nav-tab" load="all" active.class="active">
-                <i class="bi bi-grid-3x3-gap hidden sm:inline"></i>
-                <span t="nav.all"></span>
-            </a>
-            <a class="nav-tab" load="amps" active.class="active">
-                <i class="bi bi-speaker hidden sm:inline"></i>
-                <span t="nav.amps"></span>
-            </a>
-            <a class="nav-tab" load="cabs" active.class="active">
-                <i class="bi bi-box hidden sm:inline"></i>
-                <span t="nav.cabs"></span>
-            </a>
-            <a class="nav-tab" load="effects" active.class="active">
-                <i class="bi bi-sliders hidden sm:inline"></i>
-                <span t="nav.effects"></span>
-            </a>
-            <a class="nav-tab" load="captures" active.class="active">
-                <i class="bi bi-record-circle hidden sm:inline"></i>
-                <span t="nav.captures"></span>
-            </a>
-            <a class="nav-tab" load="plugins" active.class="active">
-                <i class="bi bi-puzzle hidden sm:inline"></i>
-                <span t="nav.plugins"></span>
+        <nav class="nav-tabs-modern" aria-label="Device categories">
+            <a repeat.for="tab of tabs"
+               class="nav-tab ${page.path === tab.path ? 'active' : ''}"
+               href.bind="tab.path"
+               external
+               aria-current.bind="page.path === tab.path ? 'page' : null">
+                <i class="bi ${tab.icon} hidden sm:inline" aria-hidden="true"></i>
+                <span>${tab.navLabel}</span>
             </a>
         </nav>
+
+        <div class="browse-intro">
+            <div>
+                <h1>${page.heading}</h1>
+                <p>${page.intro}</p>
+                <p if.bind="page.reference"><a href.bind="page.reference.url">${page.reference.label}</a></p>
+                <nav class="browse-guides" aria-label="Tools and guides">
+                    <a repeat.for="link of guideLinks" href.bind="link.url" external>${link.label}</a>
+                </nav>
+            </div>
+            <section if.bind="resources" class="browse-resources" aria-labelledby="preset-resources">
+                <h2 id="preset-resources">${resources.heading}</h2>
+                <p repeat.for="link of resources.links"><a href.bind="link.url">${link.name}</a>. ${link.description}</p>
+            </section>
+        </div>
 
         <au-viewport></au-viewport>
     </main>

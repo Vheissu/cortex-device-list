@@ -300,6 +300,60 @@ main.app-content {
     width: 100%;
 }
 
+.browse-intro {
+    display: grid;
+    gap: 1rem 2rem;
+    margin-block: 1.25rem;
+}
+
+.browse-intro h1 {
+    font-size: clamp(1.375rem, 3vw, 1.75rem);
+    line-height: 1.25;
+    margin-bottom: 0.25rem;
+}
+
+.browse-intro p,
+.browse-guides {
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+}
+
+.browse-intro a {
+    color: var(--text-primary);
+    text-decoration: underline;
+    text-underline-offset: 0.16em;
+}
+
+.browse-guides {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1rem;
+    margin-top: 0.5rem;
+}
+
+.browse-resources {
+    border-top: 1px solid var(--border-color);
+    padding-top: 0.75rem;
+}
+
+.browse-resources h2 {
+    font-size: 0.875rem;
+    margin-bottom: 0.25rem;
+}
+
+@media (min-width: 1024px) {
+    .browse-intro:has(.browse-resources) {
+        grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+    }
+
+    .browse-resources {
+        border-top: 0;
+        border-inline-start: 1px solid var(--border-color);
+        padding-top: 0;
+        padding-inline-start: 1rem;
+    }
+}
+
 @media (min-width: 768px) {
     main.app-content {
         padding: 2rem;

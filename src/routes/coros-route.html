@@ -1,0 +1,48 @@
+<div class="mt-5 grid gap-3 sm:grid-cols-3">
+    <label class="text-sm font-medium">
+        Added in CorOS
+        <select class="form-select mt-1" value.bind="version">
+            <option repeat.for="release of versions" value.bind="release">${release}</option>
+        </select>
+    </label>
+    <label class="text-sm font-medium">
+        Category
+        <select class="form-select mt-1" value.bind="category">
+            <option value="">All categories</option>
+            <option repeat.for="option of categories" value.bind="option.id">${option.label}</option>
+        </select>
+    </label>
+    <label class="text-sm font-medium">
+        Search devices
+        <input class="form-control mt-1" type="search" value.bind="query">
+    </label>
+</div>
+
+<p class="mt-3 text-sm" role="status">${results.length} ${results.length === 1 ? 'device' : 'devices'} found</p>
+
+<div class="table-container" if.bind="results.length">
+    <div class="table-responsive">
+        <table class="table">
+            <thead>
+                <tr>
+                    <th scope="col">Device</th>
+                    <th scope="col" class="hidden sm:table-cell">Based on / plugin</th>
+                    <th scope="col">Category</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr repeat.for="entry of results">
+                    <td>
+                        <button type="button" class="device-name text-left" click.trigger="showDetails(entry.device)">
+                            ${entry.device.name}
+                        </button>
+                        <small class="device-model block sm:hidden" if.bind="entry.device.real">${entry.device.real}</small>
+                    </td>
+                    <td class="hidden sm:table-cell">${entry.device.real}</td>
+                    <td>${entry.category.label}</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+<p class="mt-4" else>No devices match these filters.</p>

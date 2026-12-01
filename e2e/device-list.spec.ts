@@ -15,12 +15,12 @@ test.describe('device list navigation', () => {
         await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
 
         await page.getByRole('link', { name: 'Amps' }).click();
-        await expect(page).toHaveURL(/#\/amps$/);
+        await expect(page).toHaveURL(/\/amps\/$/);
         await expect(page.getByPlaceholder('Device model...')).toBeVisible();
         await expect(page.locator('.table-container').getByRole('button', { name: 'Rols Jazz CH120' })).toBeVisible();
 
         await page.getByRole('link', { name: 'Plugins' }).click();
-        await expect(page).toHaveURL(/#\/plugins$/);
+        await expect(page).toHaveURL(/\/plugins\/$/);
         await expect(page.getByPlaceholder('Search device...')).toBeVisible();
         await expect(page.getByText(/Archetype|Nolly|Gojira/).first()).toBeVisible();
     });
@@ -35,6 +35,7 @@ test.describe('desktop tables', () => {
 
     test('searches the amps table and opens a rich device modal', async ({ page }) => {
         await page.goto('/#/amps');
+        await expect(page).toHaveURL(/\/amps\/$/);
 
         await page.getByPlaceholder('Device model...').fill('Rols Jazz');
 

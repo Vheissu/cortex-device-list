@@ -1,60 +1,31 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
-    <!-- Google tag (gtag.js) -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- analytics:start -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-JE7LDG06E6"></script>
     <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-
-    gtag('config', 'G-JE7LDG06E6');
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-JE7LDG06E6');
     </script>
-    <meta charset="utf-8">
-    <title>Quad Cortex Virtual Devices List</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Search and filter Quad Cortex amps, cabinets, effects, captures and plugin devices, with real model references, descriptions and useful device details.">
-    <meta name="robots" content="index,follow,max-image-preview:large">
+    <!-- analytics:end -->
+    <!-- page-metadata:start -->
+    <title>Quad Cortex Device List</title>
+    <!-- page-metadata:end -->
     <meta name="theme-color" content="#111111">
-    <link rel="canonical" href="https://www.quadcortex.co/">
     <link rel="icon" href="/favicon.ico" sizes="any">
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
     <link rel="apple-touch-icon" href="/favicon.svg">
-    <meta property="og:site_name" content="Quad Cortex Virtual Devices List">
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="Quad Cortex Virtual Devices List">
-    <meta property="og:description" content="Search and filter Quad Cortex amps, cabinets, effects, captures and plugin devices, with real model references, descriptions and useful device details.">
-    <meta property="og:url" content="https://www.quadcortex.co/">
-    <meta property="og:image" content="https://www.quadcortex.co/og-image.png">
-    <meta property="og:image:type" content="image/png">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Quad Cortex Virtual Devices List">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Quad Cortex Virtual Devices List">
-    <meta name="twitter:description" content="Search and filter Quad Cortex amps, cabinets, effects, captures and plugin devices, with real model references, descriptions and useful device details.">
-    <meta name="twitter:image" content="https://www.quadcortex.co/og-image.png">
-    <meta name="twitter:image:alt" content="Quad Cortex Virtual Devices List">
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "WebSite",
-        "name": "Quad Cortex Virtual Devices List",
-        "url": "https://www.quadcortex.co/",
-        "description": "Search and filter Quad Cortex amps, cabinets, effects, captures and plugin devices, with real model references, descriptions and useful device details.",
-        "potentialAction": {
-            "@type": "SearchAction",
-            "target": "https://www.quadcortex.co/#/all?search={search_term_string}",
-            "query-input": "required name=search_term_string"
-        }
-    }
-    </script>
     <base href="/">
 </head>
 
 <body>
-  <cortex-devices></cortex-devices>
+    <!-- browse-fallback -->
+    <cortex-devices></cortex-devices>
 </body>
 
 </html>

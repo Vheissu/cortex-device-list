@@ -1,0 +1,93 @@
+{
+  "siteName": "Quad Cortex Device List",
+  "pages": {
+    "all": {
+      "path": "/",
+      "title": "Quad Cortex Device List | Amps, Cabs, Effects & Captures",
+      "heading": "Quad Cortex Device List",
+      "description": "Search Neural DSP Quad Cortex amps, cab IRs, effects, factory captures and plugin devices. Find the real gear behind each model and check when it was added.",
+      "intro": "Look up the model names on your Neural DSP Quad Cortex and find the amps, cabs and pedals they're based on.",
+      "navLabel": "All"
+    },
+    "amps": {
+      "path": "/amps/",
+      "title": "Quad Cortex Amp List | Guitar and Bass Amp Models",
+      "heading": "Quad Cortex Amp List",
+      "description": "Search Quad Cortex guitar and bass amp models by their on-device names or the real amps they’re based on. Find matching cabs and CorOS versions.",
+      "intro": "Find guitar and bass amp models by their Quad Cortex names or the real amps they're based on. The table also lists matching cabs where available.",
+      "navLabel": "Amps"
+    },
+    "cabs": {
+      "path": "/cabs/",
+      "title": "Quad Cortex Cab List | Cabinet Models and IRs",
+      "heading": "Quad Cortex Cab List",
+      "description": "Browse built-in Quad Cortex guitar and bass cabs, speaker and cabinet references, IR makers and mono or stereo IR loaders.",
+      "intro": "Look up the built-in guitar and bass cab models, find who made each impulse response (IR) and see which IR loaders are available.",
+      "navLabel": "Cabs"
+    },
+    "effects": {
+      "path": "/effects/",
+      "title": "Quad Cortex Effects List | Pedals, Reverb & Delay",
+      "heading": "Quad Cortex Effects List",
+      "description": "Find Quad Cortex effects and their real pedal references, including overdrives, compressors, reverbs, delays, modulation and pitch effects.",
+      "intro": "Find effects by device name, pedal or type. The list covers drives, compressors, delays, reverbs, modulation, pitch and utility blocks.",
+      "navLabel": "Effects"
+    },
+    "captures": {
+      "path": "/captures/",
+      "title": "Quad Cortex Captures | Factory Neural Capture List",
+      "heading": "Quad Cortex Factory Captures",
+      "description": "Browse Quad Cortex factory Neural Capture models, including V1 and V2 amp and pedal captures. Find the source gear and CorOS version.",
+      "intro": "Look up the source gear for factory Neural Capture models, including V1 and V2. A single model can have several captures at different settings.",
+      "navLabel": "Captures",
+      "reference": {
+        "url": "https://neuraldsp.com/getting-started/neural-capture-v2-metadata",
+        "label": "Factory Capture V2 settings and metadata"
+      }
+    },
+    "plugins": {
+      "path": "/plugins/",
+      "title": "Quad Cortex Plugins | Compatible Neural DSP Devices",
+      "heading": "Quad Cortex Plugin Compatibility",
+      "description": "Find the amp, cab and effect blocks from compatible Neural DSP plugins on Quad Cortex. Check which plugin licence each block requires.",
+      "intro": "See which amp, cab and effect blocks come with each supported Neural DSP plugin. You need the corresponding plugin licence to use its blocks on Quad Cortex.",
+      "navLabel": "Plugins",
+      "reference": {
+        "url": "https://neuraldsp.com/pcom",
+        "label": "Neural DSP plugin compatibility and activation"
+      }
+    },
+    "coros": {
+      "path": "/coros/",
+      "title": "CorOS Device Finder | Quad Cortex Firmware Additions",
+      "heading": "CorOS Device Finder",
+      "description": "Find Quad Cortex amps, effects, captures and plugin blocks added in each CorOS update. Filter the device list by firmware version or category.",
+      "intro": "Pick a CorOS version to see which Quad Cortex devices it added. Updates with no new devices don't appear in the list.",
+      "navLabel": "CorOS",
+      "reference": {
+        "url": "https://neuraldsp.com/quad-cortex-updates",
+        "label": "Official CorOS release notes"
+      }
+    }
+  },
+  "guideLinks": [
+    { "url": "/coros/", "label": "CorOS device finder" },
+    { "url": "/presets/", "label": "Quad Cortex presets guide" },
+    { "url": "/four-cable-method/", "label": "4-cable method" }
+  ],
+  "resources": {
+    "heading": "Presets and captures",
+    "links": [
+      {
+        "url": "https://cortexpresets.com/",
+        "name": "Cortex Presets",
+        "description": "Shop Quad Cortex presets, song patches and artist-inspired tones."
+      },
+      {
+        "url": "https://presetbridge.com/",
+        "name": "Preset Bridge",
+        "description": "Automatically share the presets and captures you sell through Cortex Cloud."
+      }
+    ]
+  }
+}

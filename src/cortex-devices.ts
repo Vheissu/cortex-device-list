@@ -1,6 +1,6 @@
 import { route } from '@aurelia/router';
 import { IStore } from '@aurelia/state';
-import { resolve } from 'aurelia';
+import { resolve, watch } from 'aurelia';
 import { AllRoute } from './routes/all-route';
 import { AmpsRoute } from './routes/amps-route';
 import { CabsRoute } from './routes/cabs-route';
@@ -76,14 +76,57 @@ export class CortexDevices {
         this.store.dispatch({ type: 'closeModal' });
     };
 
+    public modalDialog: HTMLElement;
+    public modalCloseButton: HTMLButtonElement;
+    private returnFocus: HTMLElement | null = null;
+    private stripObserver: ResizeObserver | null = null;
+
+    @watch((vm: CortexDevices) => vm.state.showDetailsModal)
+    modalToggled(open: boolean): void {
+        if (open) {
+            this.returnFocus = document.activeElement as HTMLElement;
+            queueMicrotask(() => this.modalCloseButton?.focus());
+        } else {
+            this.returnFocus?.focus();
+            this.returnFocus = null;
+        }
+    }
+
     private handleEscKey = (e: KeyboardEvent) => {
-        if (e.key === 'Escape' && this.state.showDetailsModal) {
+        if (!this.state.showDetailsModal) return;
+
+        if (e.key === 'Escape') {
             this.modalClosed();
+            return;
+        }
+
+        if (e.key === 'Tab' && this.modalDialog) {
+            const focusable = [...this.modalDialog.querySelectorAll<HTMLElement>('a[href], button:not([disabled])')];
+            if (!focusable.length) return;
+            const first = focusable[0];
+            const last = focusable[focusable.length - 1];
+            if (e.shiftKey && document.activeElement === first) {
+                e.preventDefault();
+                last.focus();
+            } else if (!e.shiftKey && document.activeElement === last) {
+                e.preventDefault();
+                first.focus();
+            } else if (!this.modalDialog.contains(document.activeElement)) {
+                e.preventDefault();
+                first.focus();
+            }
         }
     }
 
     attached() {
         document.addEventListener('keydown', this.handleEscKey);
+        const strip = document.querySelector<HTMLElement>('.strip');
+        if (strip && 'ResizeObserver' in window) {
+            this.stripObserver = new ResizeObserver(() => {
+                document.documentElement.style.setProperty('--strip-h', `${strip.offsetHeight}px`);
+            });
+            this.stripObserver.observe(strip);
+        }
         this.initializeTheme();
         document.title = this.page.title;
         document.getElementById('browse-fallback')?.remove();
@@ -91,6 +134,7 @@ export class CortexDevices {
 
     detached() {
         document.removeEventListener('keydown', this.handleEscKey);
+        this.stripObserver?.disconnect();
     }
 
     private initializeTheme() {

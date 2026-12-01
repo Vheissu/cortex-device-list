@@ -68,12 +68,13 @@
 <div class="modal-overlay"
      if.bind="state.showDetailsModal"
      click.trigger="modalBackdropClick($event)">
-    <div class="modal-dialog">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title" ref="modalDialog">
         <div class="modal-content" if.bind="state.currentlySelectedDetail">
             <div class="modal-header">
-                <h5 class="modal-title">${state.currentlySelectedDetail.name}</h5>
+                <h2 class="modal-title" id="modal-title">${state.currentlySelectedDetail.name}</h2>
                 <button type="button"
                         class="modal-close"
+                        ref="modalCloseButton"
                         t="[aria-label]actions.close"
                         click.trigger="modalClosed()">
                     <i class="bi bi-x-lg"></i>
@@ -100,7 +101,7 @@
                             </div>
 
                             <div class="modal-details" if.bind="state.currentlySelectedDetail.meta && state.currentlySelectedDetail.meta.length">
-                                <h6 t="modal.specifications"></h6>
+                                <h3 t="modal.specifications"></h3>
                                 <dl class="specs-grid">
                                     <template repeat.for="item of state.currentlySelectedDetail.meta">
                                         <dt>${item.label}</dt>
@@ -110,7 +111,7 @@
                             </div>
 
                             <div class="modal-genres" if.bind="state.currentlySelectedDetail.genres && state.currentlySelectedDetail.genres.length > 0">
-                                <h6 t="modal.perfectFor"></h6>
+                                <h3 t="modal.perfectFor"></h3>
                                 <div class="flex flex-wrap gap-2">
                                     <span repeat.for="genre of state.currentlySelectedDetail.genres"
                                           class="genre-badge">${genre}</span>
@@ -141,9 +142,6 @@
                         </div>
                     </div>
                 </div>
-            </div>
-            <div class="modal-footer">
-                <button type="button" class="btn btn-secondary btn-sm" click.trigger="modalClosed()" t="actions.close"></button>
             </div>
         </div>
     </div>

@@ -15,11 +15,10 @@
     --ink: #1a1712;
     --ink-soft: #4f4636;
     --rule: #1a1712;
-    --rule-soft: #d9ceaa;
     --stamp: #b3261e;
     --on-stamp: #fbf7e9;
     --row-hover: #f6edc9;
-    --focus: #b3261e;
+    --focus: #1a1712;
 
     --font-body: "Barlow", "Helvetica Neue", Arial, sans-serif;
     --font-label: "Barlow Condensed", "Arial Narrow", sans-serif;
@@ -39,7 +38,6 @@
     --ink: #f1e6c2;
     --ink-soft: #c2b58e;
     --rule: #8d7f58;
-    --rule-soft: #3a3423;
     --stamp: #ef7b6c;
     --on-stamp: #15130e;
     --row-hover: #221e15;
@@ -114,12 +112,12 @@ h1, h2, h3 {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    min-width: 46px;
-    height: 24px;
+    min-width: 52px;
+    height: 26px;
     padding: 0 6px;
     border: var(--border) solid var(--rule);
     background: var(--manila);
-    font: 700 15px/1 var(--font-label);
+    font: 700 17px/1 var(--font-label);
     letter-spacing: 0.06em;
     color: var(--ink);
 }
@@ -132,6 +130,9 @@ h1, h2, h3 {
 }
 
 .strip {
+    position: sticky;
+    top: 0;
+    z-index: 20;
     background: var(--manila);
     border-bottom: 2px solid var(--rule);
 }
@@ -146,7 +147,7 @@ h1, h2, h3 {
     display: flex;
     align-items: center;
     gap: 16px 24px;
-    padding: 18px 0 16px;
+    padding: 14px 0 12px;
     flex-wrap: wrap;
 }
 
@@ -253,9 +254,9 @@ h1, h2, h3 {
 .intro {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 460px);
-    gap: 24px 56px;
+    gap: 20px 56px;
     align-items: start;
-    padding: 28px 0 24px;
+    padding: 24px 0 20px;
 }
 
 .intro h1 {
@@ -517,7 +518,7 @@ h1, h2, h3 {
 /* The chart */
 .table-container {
     border: var(--border) solid var(--rule);
-    background: var(--field);
+    background: var(--chart);
 }
 
 .chart-table {
@@ -528,7 +529,7 @@ h1, h2, h3 {
 
 .chart-table thead th {
     position: sticky;
-    top: 0;
+    top: var(--strip-h, 0px);
     z-index: 2;
     padding: 0;
     background: var(--manila);
@@ -571,8 +572,13 @@ h1, h2, h3 {
 .chart-table td {
     height: 44px;
     padding: 6px 14px;
-    border-bottom: 1px solid var(--rule-soft);
+    border-bottom: 1px solid var(--rule);
     vertical-align: middle;
+}
+
+.chart-table td + td,
+.chart-table th + th {
+    border-left: 1px solid var(--rule);
 }
 
 .chart-table tbody tr:last-child td {
@@ -584,7 +590,7 @@ h1, h2, h3 {
 }
 
 .col-code {
-    width: 76px;
+    width: 84px;
 }
 
 .chart-table td.col-code {
@@ -742,7 +748,6 @@ body.modal-open {
 .modal-content {
     border: 2px solid var(--rule);
     background: var(--chart);
-    box-shadow: 0 18px 40px -12px rgb(0 0 0 / 0.35);
 }
 
 .modal-header {
@@ -781,7 +786,6 @@ body.modal-open {
 
 .modal-grid-image {
     border-bottom: var(--border) solid var(--rule);
-    background: var(--field);
 }
 
 .modal-image-container {
@@ -803,7 +807,7 @@ body.modal-open {
 }
 
 .modal-grid-content > div {
-    padding: 18px 20px 20px;
+    padding: 18px 20px 22px;
 }
 
 .modal-description p {
@@ -817,8 +821,8 @@ body.modal-open {
     margin-top: 18px;
 }
 
-.modal-details h6,
-.modal-genres h6 {
+.modal-details h3,
+.modal-genres h3 {
     margin: 0 0 8px;
     font: 600 14px/1 var(--font-label);
     text-transform: uppercase;
@@ -837,11 +841,11 @@ body.modal-open {
 .specs-grid dd {
     margin: 0;
     padding: 7px 12px;
-    border-bottom: 1px solid var(--rule-soft);
+    border-bottom: 1px solid var(--rule);
 }
 
 .specs-grid dt {
-    border-right: 1px solid var(--rule-soft);
+    border-right: 1px solid var(--rule);
     background: var(--manila);
     font: 600 15px/1.3 var(--font-label);
     text-transform: uppercase;
@@ -937,9 +941,30 @@ body.modal-open {
         font-size: 14.5px;
     }
 
+    .strip {
+        position: static;
+    }
+
     .strip-top {
-        padding: 14px 0 12px;
+        padding: 12px 0 10px;
         gap: 10px 16px;
+    }
+
+    .chart-table thead th {
+        top: 0;
+    }
+
+    .tabs {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        overflow: visible;
+    }
+
+    .tab {
+        margin: 0 calc(var(--border) * -1) calc(var(--border) * -1) 0;
+        padding: 9px 4px 8px;
+        text-align: center;
+        font-size: 15px;
     }
 
     .strip-count {

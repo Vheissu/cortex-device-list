@@ -49,7 +49,7 @@ test.describe('desktop tables', () => {
         await expect(modal.getByText(/solid-state stereo combo/)).toBeVisible();
         await expect(modal.getByRole('link', { name: 'Buy on Amazon' })).toHaveAttribute('href', /amazon\.com\.au/);
 
-        await modal.locator('.modal-footer button').click();
+        await modal.getByRole('button', { name: 'Close' }).click();
         await expect(modal).toBeHidden();
     });
 
@@ -79,7 +79,12 @@ test.describe('desktop tables', () => {
         await page.mouse.wheel(0, 3000);
 
         const header = page.locator('thead th').first();
-        await expect.poll(async () => (await header.boundingBox())?.y).toBe(0);
+        const strip = page.locator('.strip');
+        await expect.poll(async () => {
+            const [h, s] = [await header.boundingBox(), await strip.boundingBox()];
+            return Math.round((h?.y ?? -1) - ((s?.y ?? 0) + (s?.height ?? 0)));
+        }).toBe(0);
+        await expect(strip).toBeInViewport();
     });
 
     test('finds devices by CorOS release', async ({ page }) => {

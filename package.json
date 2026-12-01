@@ -19,8 +19,7 @@
     "@aurelia/i18n": "^2.0.0-rc.0",
     "@aurelia/router": "^2.0.0-rc.0",
     "@aurelia/state": "^2.0.0-rc.0",
-    "aurelia": "^2.0.0-rc.0",
-    "aurelia2-table": "^0.0.37"
+    "aurelia": "^2.0.0-rc.0"
   },
   "devDependencies": {
     "@aurelia/testing": "^2.0.0-rc.0",

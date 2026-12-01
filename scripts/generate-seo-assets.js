@@ -195,20 +195,26 @@ function writePage(relativePath, html) {
     fs.writeFileSync(path.join(dir, 'index.html'), html);
 }
 
-const pageStyles = `    <style>
-        .static-page { font-family: Charter, Georgia, serif; margin: 0; color: #1d1b18; background: #fbfaf7; }
-        .static-page main, #browse-fallback { max-width: 960px; margin: 0 auto; padding: 48px 20px; }
-        .static-page h1, #browse-fallback h1 { font-size: clamp(2rem, 6vw, 4rem); line-height: 1; margin: 0 0 16px; }
-        .static-page p, #browse-fallback p { font-size: 1.0625rem; line-height: 1.6; }
-        .static-page a, #browse-fallback a { color: #6f2f17; text-decoration: underline; }
+const pageStyles = `    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        .static-page { font: 400 16px/1.5 Barlow, "Helvetica Neue", Arial, sans-serif; margin: 0; color: #1a1712; background: #fbf7e9; font-variant-numeric: tabular-nums; }
+        .static-page main, #browse-fallback { max-width: 960px; margin: 0 auto; padding: 40px 20px 56px; }
+        .static-page h1, .static-page h2, #browse-fallback h1 { font-family: "Barlow Condensed", "Arial Narrow", sans-serif; font-weight: 700; text-transform: uppercase; line-height: 1; letter-spacing: 0.01em; }
+        .static-page h1, #browse-fallback h1 { font-size: clamp(2rem, 6vw, 3.25rem); margin: 0 0 16px; }
+        .static-page p, #browse-fallback p { font-size: 1.0625rem; line-height: 1.55; max-width: 68ch; }
+        .static-page a, #browse-fallback a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
         .static-page nav, #browse-fallback nav { margin-bottom: 24px; }
         .static-page nav ol, .static-page nav ul, #browse-fallback nav ul { display: flex; flex-wrap: wrap; gap: 8px 16px; list-style: none; padding: 0; }
-        .browse-table { overflow-x: auto; margin-top: 24px; }
-        .browse-table table { width: 100%; border-collapse: collapse; font-family: system-ui, sans-serif; font-size: 0.95rem; }
-        .browse-table th, .browse-table td { border-bottom: 1px solid #ded8ce; padding: 12px 8px; text-align: left; vertical-align: top; }
-        .static-page img { max-width: min(100%, 320px); height: auto; }
-        .static-page dt { font-weight: 700; }
-        .static-page dd { margin: 0 0 12px; }
+        .browse-table { overflow-x: auto; margin-top: 24px; border: 1.5px solid #1a1712; background: #fffdf5; }
+        .browse-table table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+        .browse-table th { background: #efd98a; font: 600 0.9rem/1 "Barlow Condensed", sans-serif; text-transform: uppercase; letter-spacing: 0.09em; border-bottom: 1.5px solid #1a1712; }
+        .browse-table th, .browse-table td { border-bottom: 1px solid #d9ceaa; padding: 10px 12px; text-align: left; vertical-align: top; }
+        .static-page img { max-width: min(100%, 320px); height: auto; border: 1.5px solid #1a1712; background: #fffdf5; padding: 12px; }
+        .static-page dl { display: grid; grid-template-columns: max-content 1fr; border: 1.5px solid #1a1712; max-width: 560px; }
+        .static-page dt, .static-page dd { margin: 0; padding: 8px 12px; border-bottom: 1px solid #d9ceaa; }
+        .static-page dt { background: #efd98a; font: 600 0.95rem/1.3 "Barlow Condensed", sans-serif; text-transform: uppercase; letter-spacing: 0.05em; }
     </style>`;
 
 function browseTable(devices) {

@@ -1,71 +1,67 @@
 <div class="app-shell">
-    <header class="app-header">
-        <div class="header-inner">
-            <a href="/" class="navbar-brand" external>
-                <div class="brand-logo">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24">
-                        <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
-                        <path d="M2 17l10 5 10-5"></path>
-                        <path d="M2 12l10 5 10-5"></path>
-                    </svg>
-                </div>
-                <div class="brand-text">
-                    <span class="brand-title" t="brand.title"></span>
-                    <span class="brand-subtitle" t="brand.subtitle"></span>
-                </div>
-            </a>
+    <header class="strip">
+        <div class="strip-inner">
+            <div class="strip-top">
+                <a href="/" class="brand" external>
+                    <span class="code-box brand-box" aria-hidden="true">QC</span>
+                    <span class="brand-name">Quad Cortex Device List</span>
+                </a>
+                <span class="strip-count">${state.data.all.length} devices</span>
+                <nav class="utility-nav" aria-label="Site">
+                    <button type="button" class="utility-link" click.trigger="toggleTheme()" aria-pressed.bind="isDarkTheme">
+                        <i class="bi ${isDarkTheme ? 'bi-sun' : 'bi-moon'}" aria-hidden="true"></i>
+                        <span>Theme</span>
+                    </button>
+                    <a class="utility-link" href="https://github.com/Vheissu/cortex-device-list" target="_blank" rel="noopener" external>
+                        <i class="bi bi-github" aria-hidden="true"></i>
+                        <span>GitHub</span>
+                    </a>
+                    <a class="utility-link" href="mailto:dwaynecharrington@gmail.com" external>
+                        <i class="bi bi-envelope" aria-hidden="true"></i>
+                        <span>Contact</span>
+                    </a>
+                </nav>
+            </div>
 
-            <button class="nav-toggle" type="button" click.trigger="isNavOpen = !isNavOpen" aria-label="Toggle navigation">
-                <i class="bi ${isNavOpen ? 'bi-x-lg' : 'bi-list'}" style="font-size: 1.25rem;"></i>
-            </button>
-
-            <nav class="header-nav ${isNavOpen ? 'nav-open' : ''}">
-                <a class="theme-toggle nav-link" href="javascript:void(0);" click.trigger="toggleTheme()">
-                    <i class="bi bi-moon-fill"></i>
-                    <i class="bi bi-sun-fill"></i>
-                    <span t="nav.theme"></span>
-                </a>
-                <a class="nav-link" href="https://github.com/Vheissu" target="_blank" rel="noopener" external>
-                    <i class="bi bi-github"></i>
-                    <span t="nav.github"></span>
-                </a>
-                <a class="nav-link" href="mailto:dwaynecharrington@gmail.com" external>
-                    <i class="bi bi-envelope"></i>
-                    <span t="nav.contact"></span>
-                </a>
+            <nav class="tabs" aria-label="Device categories">
+                <a repeat.for="tab of tabs"
+                   class="tab ${page.path === tab.path ? 'active' : ''}"
+                   href.bind="tab.path"
+                   external
+                   aria-current.bind="page.path === tab.path ? 'page' : null">${tab.navLabel}</a>
             </nav>
         </div>
     </header>
 
     <main class="app-content">
-        <nav class="nav-tabs-modern" aria-label="Device categories">
-            <a repeat.for="tab of tabs"
-               class="nav-tab ${page.path === tab.path ? 'active' : ''}"
-               href.bind="tab.path"
-               external
-               aria-current.bind="page.path === tab.path ? 'page' : null">
-                <i class="bi ${tab.icon} hidden sm:inline" aria-hidden="true"></i>
-                <span>${tab.navLabel}</span>
-            </a>
-        </nav>
-
-        <div class="browse-intro">
-            <div>
+        <section class="intro">
+            <div class="intro-text">
                 <h1>${page.heading}</h1>
-                <p>${page.intro}</p>
-                <p if.bind="page.reference"><a href.bind="page.reference.url">${page.reference.label}</a></p>
-                <nav class="browse-guides" aria-label="Tools and guides">
+                <p class="intro-lede">${page.intro}</p>
+                <p class="intro-reference" if.bind="page.reference">
+                    <a href.bind="page.reference.url" target="_blank" rel="noopener">${page.reference.label}</a>
+                </p>
+                <nav class="guides" aria-label="Guides">
                     <a repeat.for="link of guideLinks" href.bind="link.url" external>${link.label}</a>
                 </nav>
             </div>
-            <section if.bind="resources" class="browse-resources" aria-labelledby="preset-resources">
-                <h2 id="preset-resources">${resources.heading}</h2>
-                <p repeat.for="link of resources.links"><a href.bind="link.url">${link.name}</a>. ${link.description}</p>
-            </section>
-        </div>
+
+            <aside class="promo" aria-labelledby="promo-heading">
+                <h2 id="promo-heading">From the maintainer</h2>
+                <a repeat.for="link of resources.links" class="promo-item" href.bind="link.url" external>
+                    <span class="promo-name">${link.name}</span>
+                    <span class="promo-domain">${link.domain}</span>
+                    <span class="promo-text">${link.description}</span>
+                </a>
+            </aside>
+        </section>
 
         <au-viewport></au-viewport>
     </main>
+
+    <footer class="site-footer">
+        <p>An independent, unofficial reference. Not affiliated with Neural DSP. Product names are trademarks of their owners and are used only to identify the gear each model is based on.</p>
+    </footer>
 </div>
 
 <!-- Detail Modal -->

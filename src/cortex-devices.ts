@@ -53,25 +53,20 @@ const { guideLinks, pages, resources } = pageContent;
     ]
 })
 export class CortexDevices {
-    private isDarkTheme = false;
-    public isNavOpen = false;
+    public isDarkTheme = false;
     private readonly store = resolve(IStore) as IStore<IDeviceState, DeviceAction>;
 
     public readonly page = Object.values(pages).find((page) =>
         page.path === `${window.location.pathname.replace(/\/$/, '')}/`,
     ) ?? pages.all;
 
-    public readonly tabs = [
-        { ...pages.all, icon: 'bi-grid-3x3-gap' },
-        { ...pages.amps, icon: 'bi-speaker' },
-        { ...pages.cabs, icon: 'bi-box' },
-        { ...pages.effects, icon: 'bi-sliders' },
-        { ...pages.captures, icon: 'bi-record-circle' },
-        { ...pages.plugins, icon: 'bi-puzzle' },
-    ];
+    public readonly tabs = [pages.all, pages.amps, pages.cabs, pages.effects, pages.captures, pages.plugins, pages.coros];
 
-    public readonly guideLinks = guideLinks.filter((link) => link.url !== this.page.path);
-    public readonly resources = this.page === pages.all || this.page === pages.captures ? resources : null;
+    public readonly guideLinks = guideLinks.filter((link) => link.url !== this.page.path && link.url !== pages.coros.path);
+    public readonly resources = {
+        ...resources,
+        links: resources.links.map((link) => ({ ...link, domain: link.url.replace(/^https?:\/\//, '').replace(/\/$/, '') })),
+    };
 
     public get state(): IDeviceState {
         return this.store.getState();

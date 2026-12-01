@@ -1,0 +1,112 @@
+<div class="chart">
+    <form class="chart-toolbar" role="search" submit.trigger="false" aria-label="Filter devices">
+        <label class="field field-search">
+            <span class="field-label">Search</span>
+            <span class="search-box">
+                <i class="bi bi-search" aria-hidden="true"></i>
+                <input type="search"
+                       ref="searchInput"
+                       value.bind="query"
+                       placeholder="Device name or real gear"
+                       autocomplete="off"
+                       spellcheck="false">
+                <kbd class="search-key" aria-hidden="true">/</kbd>
+            </span>
+        </label>
+
+        <label class="field" repeat.for="select of selects">
+            <span class="field-label">${select.label}</span>
+            <select value.bind="selected[select.id]">
+                <option value="">${select.allLabel}</option>
+                <option repeat.for="option of select.options" value.bind="option.value">${option.label}</option>
+            </select>
+        </label>
+
+        <label class="field">
+            <span class="field-label">CorOS version</span>
+            <select value.bind="version">
+                <option value="">All versions</option>
+                <option repeat.for="release of versions" value.bind="release">${release}</option>
+            </select>
+        </label>
+
+        <fieldset class="field mode-switch" if.bind="versionModes" disabled.bind="!version">
+            <legend class="field-label">Show</legend>
+            <span class="segmented">
+                <label class="${versionMode === 'exact' ? 'on' : ''}">
+                    <input type="radio" name="version-mode" model.bind="'exact'" checked.bind="versionMode">
+                    Added in
+                </label>
+                <label class="${versionMode === 'upTo' ? 'on' : ''}">
+                    <input type="radio" name="version-mode" model.bind="'upTo'" checked.bind="versionMode">
+                    Available on
+                </label>
+            </span>
+        </fieldset>
+
+        <p class="chart-count" role="status" aria-live="polite">
+            <strong>${results.length}</strong> of ${rows.length}
+            <button type="button" class="link-button" if.bind="isFiltered" click.trigger="clearFilters()">Clear filters</button>
+        </p>
+    </form>
+
+    <div class="table-container">
+        <table class="chart-table variant-${variant}">
+            <thead>
+                <tr>
+                    <th scope="col" class="col-code" aria-sort.bind="ariaSort('code')">
+                        <button type="button" class="sort" click.trigger="sortBy('code')">
+                            Code <i class="bi ${sortKey === 'code' ? (sortDir === 1 ? 'bi-arrow-up' : 'bi-arrow-down') : 'bi-arrow-down-up'}" aria-hidden="true"></i>
+                        </button>
+                    </th>
+                    <th scope="col" class="col-name" aria-sort.bind="ariaSort('name')">
+                        <button type="button" class="sort" click.trigger="sortBy('name')">
+                            Name <i class="bi ${sortKey === 'name' ? (sortDir === 1 ? 'bi-arrow-up' : 'bi-arrow-down') : 'bi-arrow-down-up'}" aria-hidden="true"></i>
+                        </button>
+                    </th>
+                    <th scope="col" class="col-real" aria-sort.bind="ariaSort('real')">
+                        <button type="button" class="sort" click.trigger="sortBy('real')">
+                            Based on <i class="bi ${sortKey === 'real' ? (sortDir === 1 ? 'bi-arrow-up' : 'bi-arrow-down') : 'bi-arrow-down-up'}" aria-hidden="true"></i>
+                        </button>
+                    </th>
+                    <th scope="col" class="col-extra" if.bind="extraLabel" aria-sort.bind="ariaSort('extra')">
+                        <button type="button" class="sort" click.trigger="sortBy('extra')">
+                            ${extraLabel} <i class="bi ${sortKey === 'extra' ? (sortDir === 1 ? 'bi-arrow-up' : 'bi-arrow-down') : 'bi-arrow-down-up'}" aria-hidden="true"></i>
+                        </button>
+                    </th>
+                    <th scope="col" class="col-version" aria-sort.bind="ariaSort('version')">
+                        <button type="button" class="sort" click.trigger="sortBy('version')">
+                            CorOS <i class="bi ${sortKey === 'version' ? (sortDir === 1 ? 'bi-arrow-up' : 'bi-arrow-down') : 'bi-arrow-down-up'}" aria-hidden="true"></i>
+                        </button>
+                    </th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr repeat.for="row of results" class="row-${row.category}">
+                    <td class="col-code"><span class="code-box">${code(row)}</span></td>
+                    <td class="col-name">
+                        <button type="button" class="device-name" click.trigger="showDetails(row)">${row.name}</button>
+                        <a if.bind="row.amazon"
+                           class="amazon-link"
+                           href.bind="row.amazon"
+                           target="_blank"
+                           rel="noopener sponsored"
+                           title="Buy the real one on Amazon"
+                           aria-label="Buy ${row.real || row.name} on Amazon">
+                            <i class="bi bi-amazon" aria-hidden="true"></i>
+                        </a>
+                        <span class="device-real-inline" if.bind="row.real">${row.real}</span>
+                    </td>
+                    <td class="col-real">${row.real}</td>
+                    <td class="col-extra" if.bind="extraLabel">${row.extra}</td>
+                    <td class="col-version ${row.addedIn === latestVersion ? 'is-latest' : ''}">${row.addedIn}</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="chart-empty" if.bind="!results.length">
+            <p>No devices match these filters.</p>
+            <button type="button" class="button" click.trigger="clearFilters()">Clear filters</button>
+        </div>
+    </div>
+</div>

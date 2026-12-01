@@ -4,8 +4,6 @@ import { RouterConfiguration } from '@aurelia/router';
 import { StateDefaultConfiguration } from '@aurelia/state';
 import { CortexDevices } from './cortex-devices';
 
-import { AureliaTableConfiguration } from 'aurelia2-table';
-
 import './styles.css';
 import en from './locales/en/translation.json';
 import pageContent from './page-content.json';
@@ -19,7 +17,6 @@ if (legacyRoute) {
 } else {
     Aurelia
         .register(
-            AureliaTableConfiguration,
             RouterConfiguration.customize({
                 useHref: false,
                 historyStrategy: 'none',

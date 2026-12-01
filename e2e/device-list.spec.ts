@@ -47,7 +47,9 @@ test.describe('desktop tables', () => {
         const modal = page.locator('.modal-content');
         await expect(modal.getByRole('heading', { name: 'Roland® JC-120 Jazz Chorus' })).toBeVisible();
         await expect(modal.getByText(/solid-state stereo combo/)).toBeVisible();
-        await expect(modal.getByRole('link', { name: 'Buy on Amazon' })).toHaveAttribute('href', /amazon\.com\.au/);
+        await expect(modal.getByRole('heading', { name: 'Playing tip' })).toBeVisible();
+        await expect(modal.getByRole('link', { name: /on Amazon AU/ })).toHaveAttribute('href', /amazon\.com\.au\/dp\/B010TWNTZG\?tag=figurated-22/);
+        await expect.poll(() => modal.locator('img').evaluate((image: HTMLImageElement) => image.naturalWidth)).toBeGreaterThan(0);
 
         await modal.getByRole('button', { name: 'Close' }).click();
         await expect(modal).toBeHidden();
@@ -57,15 +59,15 @@ test.describe('desktop tables', () => {
         await page.goto('/');
 
         const table = page.locator('.table-container');
-        await page.getByLabel('Type').selectOption('effect');
+        await page.getByRole('combobox', { name: /^Type\b/ }).selectOption('effect');
         await expect(table.getByText('Brit Blues').first()).toBeVisible();
         await expect(table.getByText('Rols Jazz CH120')).toHaveCount(0);
 
-        await page.getByLabel('Type').selectOption('amp');
+        await page.getByRole('combobox', { name: /^Type\b/ }).selectOption('amp');
         await expect(table.getByText('Rols Jazz CH120').first()).toBeVisible();
         await expect(table.getByText('Brit Blues')).toHaveCount(0);
 
-        await page.getByLabel('Type').selectOption('');
+        await page.getByRole('combobox', { name: /^Type\b/ }).selectOption('');
         await page.getByLabel('CorOS version').selectOption('4.1.0');
         await expect(page.getByRole('status')).toContainText('85 of 632');
         await expect(table.getByRole('button', { name: 'Multivoicer' })).toBeVisible();

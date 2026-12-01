@@ -1,0 +1,1100 @@
+{
+  "Marshall® BluesBreaker®": {
+    "imageCaption": "Marshall Bluesbreaker vintage reissue",
+    "imageCredit": "Marshall",
+    "imageSource": "https://www.marshall.com/gb/en/product/bluesbreaker-vintage-reissue-pedal",
+    "recommendation": "Keep the gain low into a clean combo for chords that break up when you dig in. Raise the output a little if you want the amp to do more of the work.",
+    "productLink": "https://www.marshall.com/gb/en/product/bluesbreaker-vintage-reissue-pedal",
+    "image": "hardware/effects/marshall-bluesbreaker.webp"
+  },
+  "Marshall® Guv'nor®": {
+    "imageCaption": "Marshall The Guv’nor vintage reissue",
+    "imageCredit": "Marshall",
+    "imageSource": "https://www.marshall.com/us/en/product/guvnor-vintage-reissue-pedal",
+    "recommendation": "Run it into a clean amp for British crunch. Start with the EQ near noon and trim bass until your low-string palm mutes stay clear.",
+    "productLink": "https://www.marshall.com/us/en/product/guvnor-vintage-reissue-pedal",
+    "image": "hardware/effects/marshall-guvnor.webp"
+  },
+  "BOSS® BD-2®": {
+    "imageCaption": "BOSS BD-2 Blues Driver",
+    "imageCredit": "BOSS",
+    "imageSource": "https://www.boss.info/au/products/bd-2/",
+    "recommendation": "Set the gain below noon and try rolling back your guitar volume. Bring it up for grit on single notes and turn down Tone if the high end gets fizzy.",
+    "productLink": "https://www.boss.info/au/products/bd-2/",
+    "asin": "B0002CZV6E",
+    "amazonProduct": "BOSS BD-2 Blues Driver",
+    "image": "large-images/bd-2.jpg"
+  },
+  "BOSS® DS-1®": {
+    "imageCaption": "BOSS DS-1 Distortion",
+    "imageCredit": "BOSS",
+    "imageSource": "https://www.boss.info/au/products/ds-1/",
+    "recommendation": "Start with Tone below noon into a bright amp. Leave some headroom on the amp to hear the pedal’s clipping on power chords.",
+    "productLink": "https://www.boss.info/au/products/ds-1/",
+    "asin": "B0002KYY14",
+    "amazonProduct": "BOSS DS-1 Distortion",
+    "image": "large-images/ds-1.jpg"
+  },
+  "BOSS® MT-2®": {
+    "imageCaption": "BOSS MT-2 Metal Zone",
+    "imageCredit": "BOSS",
+    "imageSource": "https://www.boss.info/au/products/mt-2/",
+    "recommendation": "Set the mids flat at first. If a riff sounds nasal, boost the mid gain briefly, sweep the frequency to find the offending band, then cut that band a little.",
+    "productLink": "https://www.boss.info/au/products/mt-2/",
+    "asin": "B0002CZVA0",
+    "amazonProduct": "BOSS MT-2 Metal Zone",
+    "image": "hardware/effects/boss-mt-2.webp"
+  },
+  "BOSS® OD-1®": {
+    "imageCaption": "BOSS OD-1 OverDrive",
+    "imageCredit": "Johan Rosén / Wikimedia Commons / CC BY-SA 4.0 (resized)",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:BOSS_OD-1_Overdrive.jpg",
+    "recommendation": "For a focused lead sound, place it ahead of an amp that’s already starting to break up. Adjust the output before adding drive.",
+    "productLink": "https://www.boss.info/us/promos/40th_anniversary_compact_pedals/",
+    "imageLicense": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "image": "hardware/effects/boss-od-1.webp"
+  },
+  "BOSS® SD-1®": {
+    "imageCaption": "BOSS SD-1 Super OverDrive",
+    "imageCredit": "BOSS",
+    "imageSource": "https://www.boss.info/au/products/sd-1/",
+    "recommendation": "Set Drive low and Level high before a high-gain amp. The leaner bottom end helps palm-muted notes keep their shape.",
+    "productLink": "https://www.boss.info/au/products/sd-1/",
+    "asin": "B0013NDBS6",
+    "amazonProduct": "BOSS SD-1 Super OverDrive",
+    "image": "hardware/effects/boss-sd-1.webp"
+  },
+  "Fulltone® OCD®": {
+    "imageCaption": "Fulltone OCD V2",
+    "imageCredit": "Fulltone",
+    "imageSource": "https://fulltoneusa.com/products/ocd-v2",
+    "recommendation": "Use low drive over a slightly dirty amp for chords with plenty of pick attack. Bring up the drive for single-note lines and check the level against bypass.",
+    "productLink": "https://fulltoneusa.com/products/ocd-v2",
+    "image": "hardware/effects/fulltone-ocd.webp"
+  },
+  "Xotic® BB Preamp®": {
+    "imageCaption": "Xotic BB Preamp V1.5",
+    "imageCredit": "Xotic",
+    "imageSource": "https://xotic.us/effects/bb-preamp/",
+    "recommendation": "Try it as a lead drive with the two EQ controls centred. A small bass cut is useful when stacking it into a darker amp.",
+    "productLink": "https://xotic.us/effects/bb-preamp/",
+    "image": "hardware/effects/xotic-bb-preamp.webp"
+  },
+  "Xotic® RC Booster®": {
+    "imageCaption": "Xotic RC Booster Classic",
+    "imageCredit": "Xotic",
+    "imageSource": "https://www.xotic.us/effects/rcb-cl/",
+    "recommendation": "Keep gain near minimum and nudge Volume above unity for a clean lift. Use Bass and Treble to match how the patch feels when bypassed.",
+    "productLink": "https://www.xotic.us/effects/rcb-cl/",
+    "image": "hardware/effects/xotic-rc-booster.webp",
+    "asin": "B0BM4WB4QG",
+    "amazonProduct": "Xotic RC Booster Classic 20th Anniversary"
+  },
+  "Dunlop® Fuzzface®": {
+    "imageCaption": "Dunlop JDF2 Fuzz Face",
+    "imageCredit": "Dunlop",
+    "imageSource": "https://www.jimdunlop.com/fuzz-face-distortion/",
+    "recommendation": "Put it first in the signal chain, then try backing off the guitar volume for softer, cleaner attack. A slightly dirty amp can smooth out the top end.",
+    "productLink": "https://www.jimdunlop.com/fuzz-face-distortion/",
+    "image": "hardware/effects/dunlop-fuzz-face.webp"
+  },
+  "Friedman® BE-OD®": {
+    "imageCaption": "Friedman BE-OD",
+    "imageCredit": "Friedman",
+    "imageSource": "https://friedmanamplification.com/shop/pedals/be-od/",
+    "recommendation": "Dial in a clean amp as the base sound, then add the BE-OD. Increase Tight when low-tuned riffs need a firmer attack.",
+    "productLink": "https://friedmanamplification.com/shop/pedals/be-od/",
+    "image": "hardware/effects/friedman-be-od.webp",
+    "asin": "B01KI7TPVO",
+    "amazonProduct": "Friedman BE-OD"
+  },
+  "Electro-Harmonix® Big Muff Pi®": {
+    "imageCaption": "Electro-Harmonix Big Muff Pi",
+    "imageCredit": "Electro-Harmonix",
+    "imageSource": "https://www.ehx.com/products/big-muff-pi/",
+    "recommendation": "Use Sustain for held lead notes. If the fuzz sinks behind bass and drums, try a little midrange boost after it.",
+    "productLink": "https://www.ehx.com/products/big-muff-pi/",
+    "asin": "B000BQTCDO",
+    "amazonProduct": "Electro-Harmonix Big Muff Pi",
+    "image": "hardware/effects/ehx-big-muff-pi.webp"
+  },
+  "Ibanez® TS808®": {
+    "imageCaption": "Ibanez TS808 Tube Screamer",
+    "imageCredit": "Ibanez",
+    "imageSource": "https://www.ibanez.com/na/products/detail/ts808_99.html",
+    "recommendation": "Set Overdrive low and turn up Level into a dirty amp. The mid emphasis tightens the low strings and helps lead notes sit over a rhythm guitar.",
+    "productLink": "https://www.ibanez.com/na/products/detail/ts808_99.html",
+    "image": "hardware/effects/ibanez-ts808.webp",
+    "asin": "B000T4SI1K",
+    "amazonProduct": "Ibanez TS808 Original Tube Screamer"
+  },
+  "Klon® Centaur®": {
+    "imageCaption": "Klon Centaur",
+    "imageCredit": "ArtBrom / Wikimedia Commons / CC BY-SA 2.0 (resized)",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Klon_Centaur.jpg",
+    "recommendation": "Start with Gain near minimum and set Output for a small lift. As you turn up Gain, listen for the more pronounced mids and adjust Treble to suit the amp.",
+    "imageLicense": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "image": "hardware/effects/klon-centaur.webp"
+  },
+  "Nobels® ODR-1®": {
+    "imageCaption": "Nobels ODR-1 BC reissue",
+    "imageCredit": "Nobels",
+    "imageSource": "https://nobels.de/odr1-bc/?lang=en",
+    "recommendation": "For open country or rock rhythm, use low drive into a clean amp. Turn up Spectrum gradually and listen to what happens to both the low end and the pick attack.",
+    "productLink": "https://nobels.de/odr1-bc/?lang=en",
+    "image": "hardware/effects/nobels-odr-1.webp"
+  },
+  "DOD® Overdrive Preamp 250®": {
+    "imageCaption": "DOD Overdrive Preamp 250",
+    "imageCredit": "DigiTech",
+    "imageSource": "https://digitech.com/dp/overdrive-preamp-250/",
+    "recommendation": "Find the right amount of edge with Gain, then use Level to push your amp. It’s a good fit for single-note lines that need to keep a sharp attack.",
+    "productLink": "https://digitech.com/dp/overdrive-preamp-250/",
+    "asin": "B00GTYDBVG",
+    "amazonProduct": "DOD Overdrive Preamp 250 reissue",
+    "image": "hardware/effects/dod-250.webp"
+  },
+  "Dallas® Rangemaster®": {
+    "imageCaption": "Dallas Rangemaster Treble Booster",
+    "imageCredit": "Vintage Guitar",
+    "imageSource": "https://www.vintageguitar.com/20424/the-dallas-rangemaster/amp/",
+    "recommendation": "Push a dark, slightly driven British amp with it. The upper-mid lift works particularly well with a neck pickup that sounds woolly on its own.",
+    "image": "hardware/effects/dallas-rangemaster.webp"
+  },
+  "Keeley Electronics® Red Dirt®": {
+    "imageCaption": "Keeley Red Dirt Overdrive",
+    "imageCredit": "Keeley Electronics",
+    "imageSource": "https://robertkeeley.com/product/red-dirt/",
+    "recommendation": "Set the drive low and use the level to lift a clean amp just into breakup. Raise the drive for sustained notes and match volume by ear.",
+    "productLink": "https://robertkeeley.com/product/red-dirt/",
+    "image": "hardware/effects/keeley-red-dirt.webp"
+  },
+  "ProCo® Rat®": {
+    "imageCaption": "Pro Co RAT2",
+    "imageCredit": "Moridaira Musical Instruments",
+    "imageSource": "https://moridaira.jp/rat-distortion/rat2/",
+    "recommendation": "On a RAT, turning Filter clockwise rolls off treble. Start near noon and turn right if the top end gets scratchy. A higher Distortion setting brings out its fuzzier side.",
+    "productLink": "https://moridaira.jp/rat-distortion/rat2/",
+    "image": "hardware/effects/proco-rat.webp",
+    "asin": "B0002MSQVQ",
+    "amazonProduct": "Pro Co RAT2"
+  },
+  "Mr Black® Thunderclaw®": {
+    "imageCaption": "Mr. Black ThunderClaw",
+    "imageCredit": "Mr. Black",
+    "imageSource": "https://www.mrblackpedals.com/products/thunderclaw",
+    "recommendation": "Try medium gain for gritty rhythm parts. Adjust Bass while playing the lowest strings, then set Treble against the cymbals or a backing track.",
+    "productLink": "https://www.mrblackpedals.com/products/thunderclaw",
+    "image": "hardware/effects/mr-black-thunderclaw.webp"
+  },
+  "Vemuram® Jan Ray®": {
+    "imageCaption": "Vemuram Jan Ray",
+    "imageCredit": "Vemuram",
+    "imageSource": "https://vemuram.com/product.html?No=8",
+    "recommendation": "Pair it with a clean American-style combo for a little early breakup. Use a light touch of gain and set the bass with your neck pickup.",
+    "productLink": "https://vemuram.com/product.html?No=8",
+    "image": "hardware/effects/vemuram-jan-ray.webp"
+  },
+  "Tech 21® Bass Driver DI®": {
+    "imageCaption": "Tech 21 SansAmp Bass Driver DI",
+    "imageCredit": "Tech 21",
+    "imageSource": "https://www.tech21nyc.com/products/sansamp-2/bassdriver-di/",
+    "recommendation": "Blend the driven tone into the clean bass until notes still have weight underneath the grit. Use a light touch on Presence if there’s string noise.",
+    "productLink": "https://www.tech21nyc.com/products/sansamp-2/bassdriver-di/",
+    "asin": "B01G7QXYOE",
+    "amazonProduct": "Tech 21 SansAmp Bass Driver DI V2",
+    "image": "hardware/effects/tech-21-bass-driver.webp"
+  },
+  "Xotic® RC Bass Booster®": {
+    "imageCaption": "Xotic Bass RC Booster V2",
+    "imageCredit": "Xotic",
+    "imageSource": "https://xotic.us/effects/brcv2/",
+    "recommendation": "Use it early in the chain for a small level lift and to even out the sound when changing basses. Keep gain low if you want a clean signal for compression.",
+    "productLink": "https://xotic.us/effects/brcv2/",
+    "image": "hardware/effects/xotic-bass-rc.webp"
+  },
+  "Darkglass® Microtubes B3K®": {
+    "imageCaption": "Darkglass Microtubes B3K V2",
+    "imageCredit": "Darkglass Electronics",
+    "imageSource": "https://www.darkglass.com/products/microtubes-b3k",
+    "recommendation": "Start with Drive below noon and blend in the dirt while playing with the drums. Bring up the clean fraction if the bass loses its fundamental.",
+    "productLink": "https://www.darkglass.com/products/microtubes-b3k",
+    "image": "hardware/effects/darkglass-b3k.webp",
+    "asin": "B00PFZ4PQK",
+    "amazonProduct": "Darkglass Microtubes B3K 2.0"
+  },
+  "Darkglass® Vintage Microtubes®": {
+    "imageCaption": "Darkglass Vintage Microtubes",
+    "imageCredit": "Darkglass Electronics",
+    "imageSource": "https://www.darkglass.com/products/vintage-microtubes",
+    "recommendation": "Use a modest amount of drive for a rounded rock bass tone. Set the blend with the full band playing so the bottom end stays put.",
+    "productLink": "https://www.darkglass.com/products/vintage-microtubes",
+    "image": "hardware/effects/darkglass-vintage-microtubes.webp"
+  },
+  "Electro-Harmonix® Russian Big Muff®": {
+    "imageCaption": "Electro-Harmonix Green Russian Big Muff reissue",
+    "imageCredit": "Electro-Harmonix",
+    "imageSource": "https://www.ehx.com/products/green-russian-big-muff-pi/",
+    "recommendation": "Its weight suits bass and low-tuned guitar. Try a parallel clean path if the fuzz swallows the attack of the bass line.",
+    "productLink": "https://www.ehx.com/products/green-russian-big-muff-pi/",
+    "asin": "B0751CRJ7X",
+    "amazonProduct": "Electro-Harmonix Green Russian Big Muff Pi reissue",
+    "image": "hardware/effects/ehx-green-russian.webp"
+  },
+  "JHS® Bender® 1973 London®": {
+    "imageCaption": "JHS Bender 1973 London",
+    "imageCredit": "JHS Pedals",
+    "imageSource": "https://jhspedals.info/collections/discontinued-rare/products/bender",
+    "recommendation": "Use a lightly driven amp and adjust Attack while playing a single-note riff. Raise Attack for more compression and check that the fuzz still clears up when you pick lightly.",
+    "productLink": "https://jhspedals.info/collections/discontinued-rare/products/bender",
+    "image": "hardware/effects/jhs-bender.webp"
+  },
+  "Diamond® Compressor®": {
+    "imageCaption": "Diamond CPR-1 Compressor",
+    "imageCredit": "Found Sound",
+    "imageSource": "https://reverb.com/item/104853523-diamond-cpr-1-compressor",
+    "recommendation": "Place it early for clean parts that need more sustain. Start with gentle compression, then tilt the EQ slightly brighter if the pick attack gets lost.",
+    "productLink": "https://www.diamondpedals.com/pages/legacy",
+    "image": "hardware/effects/diamond-compressor.webp"
+  },
+  "Universal Audio® 1176®": {
+    "imageCaption": "Universal Audio 1176LN Limiting Amplifier",
+    "imageCredit": "Universal Audio",
+    "imageSource": "https://www.uaudio.com/products/1176ln",
+    "recommendation": "Start with a 4:1 ratio for a clean guitar or bass track. Ease off the attack speed if the pick or finger attack disappears.",
+    "productLink": "https://www.uaudio.com/products/1176ln",
+    "image": "hardware/effects/ua-1176.webp"
+  },
+  "SSL® Bus": {
+    "imageCaption": "Solid State Logic G-Series stereo bus compressor (500 Series module)",
+    "imageCredit": "Solid State Logic",
+    "imageSource": "https://www.solidstatelogic.com/products/stereo-bus-compressor-module",
+    "recommendation": "Use it late in the chain to bring a parallel preset together. Start at 2:1 and lower the threshold until the louder moments move the meter by a dB or two.",
+    "productLink": "https://www.solidstatelogic.com/products/stereo-bus-compressor-module",
+    "image": "hardware/effects/ssl-bus-comp.webp"
+  },
+  "BOSS® OC-2®": {
+    "imageCaption": "BOSS OC-2 Octave",
+    "imageCredit": "Roland",
+    "imageSource": "https://www.boss.info/global/products/oc-2/support/",
+    "recommendation": "Play clean single notes and put the octave before your drive blocks. Try the upper strings if very low notes make the tracking jump.",
+    "productLink": "https://www.boss.info/global/products/oc-2/support/",
+    "image": "hardware/effects/boss-oc-2.webp"
+  },
+  "Electro-Harmonix® POG®": {
+    "imageCaption": "Electro-Harmonix POG Polyphonic Octave Generator",
+    "imageCredit": "Electro-Harmonix",
+    "imageSource": "https://www.ehx.com/products/pog/",
+    "recommendation": "Blend in the upper octave for a 12-string texture. Add the lower octave for organ-like chords and back off the dry signal to soften the guitar attack.",
+    "productLink": "https://www.ehx.com/products/pog/",
+    "image": "hardware/effects/ehx-pog.webp"
+  },
+  "Digitech® Whammy®": {
+    "imageCaption": "DigiTech Whammy",
+    "imageCredit": "DigiTech",
+    "imageSource": "https://digitech.com/dp/whammy/",
+    "recommendation": "Assign an expression pedal and place the block ahead of the drive. An octave-up sweep is a good starting point for lead lines.",
+    "productLink": "https://digitech.com/dp/whammy/",
+    "asin": "B007ZXWQ8E",
+    "amazonProduct": "DigiTech Whammy (5th generation)",
+    "image": "hardware/effects/digitech-whammy.webp"
+  },
+  "Digitech® DOD® Meatbox SubSynth®": {
+    "imageCaption": "DigiTech DOD Meatbox SubSynth",
+    "imageCredit": "DigiTech",
+    "imageSource": "https://digitech.com/dp/meatbox/",
+    "recommendation": "Mix the sub and dry signals carefully, especially on bass. Set the level while listening through speakers that can actually reproduce the low octave.",
+    "productLink": "https://digitech.com/dp/meatbox/",
+    "image": "hardware/effects/dod-meatbox.webp"
+  },
+  "BOSS® CE-2W®": {
+    "imageCaption": "BOSS CE-2W Waza Craft Chorus",
+    "imageCredit": "BOSS",
+    "imageSource": "https://www.boss.info/au/products/ce-2w/",
+    "recommendation": "Try a slow rate and shallow depth over clean arpeggios. Use the stereo version after the cab when you have two outputs.",
+    "productLink": "https://www.boss.info/au/products/ce-2w/",
+    "asin": "B01M8F1C2Y",
+    "amazonProduct": "BOSS CE-2W Waza Craft Chorus",
+    "image": "hardware/effects/boss-ce-2w.webp"
+  },
+  "BOSS® DC-2W® Dimension": {
+    "imageCaption": "BOSS DC-2W Dimension C",
+    "imageCredit": "BOSS",
+    "imageSource": "https://www.boss.info/au/products/dc-2w/",
+    "recommendation": "Try the lighter modes for clean stereo rhythm. Check the preset in mono if you’ll use a single amp or venue feed.",
+    "productLink": "https://www.boss.info/au/products/dc-2w/",
+    "asin": "B07J5GBPLQ",
+    "amazonProduct": "BOSS DC-2W Waza Craft Dimension C",
+    "image": "hardware/effects/boss-dc-2w.webp"
+  },
+  "TC Electronic® TC-2290®": {
+    "imageCaption": "TC Electronic TC 2290 Dynamic Digital Delay",
+    "imageCredit": "TC 2290 Resource",
+    "imageSource": "https://www.tc2290.com/",
+    "recommendation": "Place it after the cabinet and keep the modulation rate slow for a wide clean tone. Raise the depth until you can hear it, then back off a touch.",
+    "image": "hardware/effects/tc-2290.webp"
+  },
+  "TC Electronic® Dreamscape®": {
+    "imageCaption": "TC Electronic The Dreamscape",
+    "imageCredit": "Tonebox",
+    "imageSource": "https://www.tonebox.com/pedal/tc-electronic-dreamscape",
+    "recommendation": "Keep the blend light for rhythm and turn it up for slower clean chords. Use the stereo block after distortion if you want the chorus to stay clear.",
+    "image": "hardware/effects/tc-dreamscape.webp"
+  },
+  "MXR® Flanger M117R®": {
+    "imageCaption": "MXR M117R Flanger",
+    "imageCredit": "Dunlop",
+    "imageSource": "https://www.jimdunlop.com/mxr-flanger/",
+    "recommendation": "Use a slow sweep and keep regeneration modest for rhythm parts. Turn it up when you want the sweep to sound like a jet taking off.",
+    "productLink": "https://www.jimdunlop.com/mxr-flanger/",
+    "image": "hardware/effects/mxr-m117r.webp"
+  },
+  "MXR® Phase 95®": {
+    "imageCaption": "MXR Phase 95",
+    "imageCredit": "Dunlop",
+    "imageSource": "https://www.jimdunlop.com/mxr-phase-95/",
+    "recommendation": "Put it before the amp at a slow rate for classic rock rhythm. Switch from the smoother two-stage voice to four stages for a stronger sweep.",
+    "productLink": "https://www.jimdunlop.com/mxr-phase-95/",
+    "image": "hardware/effects/mxr-phase-95.webp",
+    "asin": "B01LZ7UR8K",
+    "amazonProduct": "MXR Phase 95 Mini"
+  },
+  "MXR® UniVibe®": {
+    "imageCaption": "MXR Uni-Vibe Chorus/Vibrato",
+    "imageCredit": "Dunlop",
+    "imageSource": "https://www.jimdunlop.com/mxr-uni-vibe-chorus-vibrato/",
+    "recommendation": "Use a slow swirl in front of a breaking-up amp. Try the vibrato mode with a clean amp when you want pitch movement on its own.",
+    "productLink": "https://www.jimdunlop.com/mxr-uni-vibe-chorus-vibrato/",
+    "asin": "B00I3TP9JM",
+    "amazonProduct": "MXR M68 Uni-Vibe Chorus/Vibrato",
+    "image": "hardware/effects/mxr-univibe.webp"
+  },
+  "Moog® Moogerfooger® MF-101": {
+    "imageCaption": "Moog Moogerfooger MF-101 Lowpass Filter",
+    "imageCredit": "Vintage Synth Explorer",
+    "imageSource": "https://vintagesynth.com/moog/mf-101-lowpass-filter",
+    "recommendation": "Set the cutoff low and raise the envelope amount while you play. Dial back the resonance first if the filter starts to dominate the note.",
+    "productLink": "https://www.moogmusic.com/downloads/?product=Moogerfooger",
+    "image": "hardware/effects/moog-mf101.webp"
+  },
+  "Lovetone® Meatball®": {
+    "imageCaption": "Lovetone Meatball",
+    "imageCredit": "Tonebox",
+    "imageSource": "https://www.tonebox.com/pedal/lovetone-meatball",
+    "recommendation": "Set sensitivity with the pickup and attack you’ll use on the song. Try a lower range for bass so the sweep has room to open up.",
+    "image": "hardware/effects/lovetone-meatball.webp"
+  },
+  "Morley® Bad Horsie®": {
+    "imageCaption": "Morley Bad Horsie Wah",
+    "imageCredit": "Morley",
+    "imageSource": "https://www.morleyproducts.com/bad-horsie/",
+    "recommendation": "Put the wah before distortion for the familiar vocal sweep. Use an expression pedal and set the toe range while holding a bright chord.",
+    "productLink": "https://www.morleyproducts.com/bad-horsie/",
+    "asin": "B07X56J9ML",
+    "amazonProduct": "Morley 20/20 Bad Horsie Wah",
+    "image": "hardware/effects/morley-bad-horsie.webp"
+  },
+  "Dunlop® Budda Budwah®": {
+    "imageCaption": "Budda Budwah",
+    "imageCredit": "Christopher's Gear Emporium",
+    "imageSource": "https://reverb.com/item/92026595-budda-bud-wah-wah-pedal-1994-powder-coat-chrome",
+    "recommendation": "Try a slow sweep over a gritty lead sound. A parked position halfway up also works as a focused midrange filter for a riff.",
+    "image": "hardware/effects/budda-budwah.webp"
+  },
+  "Dunlop® Cry Baby® GCB-95®": {
+    "imageCaption": "Dunlop GCB95 Original Cry Baby",
+    "imageCredit": "Dunlop",
+    "imageSource": "https://www.jimdunlop.com/cry-baby-standard-wah/",
+    "recommendation": "Place it before your drive for funk rhythm or a rocking lead sweep. Keep the expression pedal off the toe stop if the top gets piercing.",
+    "productLink": "https://www.jimdunlop.com/cry-baby-standard-wah/",
+    "image": "hardware/effects/dunlop-gcb95.webp",
+    "asin": "B0002CZVK0",
+    "amazonProduct": "Dunlop GCB95 Original Cry Baby"
+  },
+  "Dunlop® Cry Baby® Clyde McCoy®": {
+    "imageCaption": "Dunlop CM95 Clyde McCoy Cry Baby",
+    "imageCredit": "Dunlop",
+    "imageSource": "https://www.jimdunlop.com/clyde-mccoy-cry-baby-wah/",
+    "recommendation": "Pair it with a lightly driven vintage-style amp and move the expression pedal through sustained notes to hear where the vowel starts to open up.",
+    "productLink": "https://www.jimdunlop.com/clyde-mccoy-cry-baby-wah/",
+    "asin": "B00I3TOSPS",
+    "amazonProduct": "Dunlop CM95 Clyde McCoy Cry Baby",
+    "image": "hardware/effects/dunlop-clyde-mccoy.webp"
+  },
+  "Dunlop® Crybaby from Hell®": {
+    "imageCaption": "Dunlop Dimebag Cry Baby From Hell",
+    "imageCredit": "Dunlop",
+    "imageSource": "https://www.jimdunlop.com/dimebag-cry-baby-from-hell-wah/",
+    "recommendation": "Try it before a tight high-gain amp. Sweep a high note first and choose the frequency range that keeps the top from turning shrill.",
+    "productLink": "https://www.jimdunlop.com/dimebag-cry-baby-from-hell-wah/",
+    "asin": "B07VW3HWLS",
+    "amazonProduct": "Dunlop DB01B Dimebag Cry Baby From Hell",
+    "image": "hardware/effects/dunlop-crybaby-from-hell.webp"
+  },
+  "1981 Inventions® DRV®": {
+    "imageCaption": "1981 Inventions DRV",
+    "imageCredit": "1981 Inventions",
+    "imageSource": "https://1981inventions.com/collections/drv",
+    "recommendation": "Start at low Drive for chords with clear note separation. Add drive for leads and back down the top end with the filter if the amp is bright.",
+    "productLink": "https://1981inventions.com/collections/drv",
+    "image": "hardware/effects/1981-drv.webp"
+  },
+  "Aguilar® Octamizer®": {
+    "imageCaption": "Aguilar Octamizer",
+    "imageCredit": "Aguilar",
+    "imageSource": "https://aguilaramp.com/products/octamizer-analog-bass-octave-pedal",
+    "recommendation": "Play single notes, place it before distortion and blend the octave in underneath the dry signal. Try a little more clean signal when the line gets busy.",
+    "productLink": "https://aguilaramp.com/products/octamizer-analog-bass-octave-pedal",
+    "image": "hardware/effects/aguilar-octamizer.webp"
+  },
+  "Eventide® Micropitch Delay®": {
+    "imageCaption": "Eventide MicroPitch Delay",
+    "imageCredit": "Eventide",
+    "imageSource": "https://www.eventideaudio.com/pedals/micropitch/",
+    "recommendation": "For a wide doubled lead, set the pitch offsets and delay times small on both sides. Keep Mix low and check the result through one speaker.",
+    "productLink": "https://www.eventideaudio.com/pedals/micropitch/",
+    "image": "hardware/effects/eventide-micropitch.webp",
+    "asin": "B08YRHYDPC",
+    "amazonProduct": "Eventide MicroPitch Delay"
+  },
+  "EarthQuaker Devices® Data Corrupter®": {
+    "imageCaption": "EarthQuaker Devices Data Corrupter",
+    "imageCredit": "EarthQuaker Devices",
+    "imageSource": "https://www.earthquakerdevices.com/data-corrupter",
+    "recommendation": "Feed it clean single notes for steadier tracking. Start with the sub voice low and add it when you want more of the square-wave synth sound.",
+    "productLink": "https://www.earthquakerdevices.com/data-corrupter",
+    "asin": "B07528P2V3",
+    "amazonProduct": "EarthQuaker Devices Data Corrupter",
+    "image": "hardware/effects/eqd-data-corrupter.webp"
+  },
+  "Inspired by Strymon® BigSky® Bloom mode": {
+    "imageCaption": "Strymon BigSky, source of the Bloom reverb inspiration",
+    "imageCredit": "Strymon",
+    "imageSource": "https://www.strymon.net/product/bigsky/",
+    "recommendation": "Raise the decay for a slow swell behind chords and keep the wet level low enough to hear the first pick attack. It works well after a volume block.",
+    "productLink": "https://www.strymon.net/product/bigsky/",
+    "asin": "B07RS5CS6V",
+    "amazonProduct": "Strymon BigSky Reverb",
+    "image": "hardware/effects/strymon-bigsky.webp"
+  },
+  "Lexicon® PCM70® Rich Plate programs": {
+    "imageCaption": "Lexicon PCM 70, source of the Rich Plate inspiration",
+    "imageCredit": "GB Audio",
+    "imageSource": "https://www.gbaudio.co.uk/data/pcm70.htm",
+    "recommendation": "Give the dry note a short head start with pre-delay. Add decay for leads, or keep the tail short on picked rhythm parts.",
+    "productLink": "https://lexiconpro.com/en-US/products/pcm70",
+    "image": "hardware/effects/lexicon-pcm70.webp"
+  },
+  "BOSS® CS-3® Compression Sustainer": {
+    "imageCaption": "BOSS CS-3 Compression Sustainer",
+    "imageCredit": "BOSS",
+    "imageSource": "https://www.boss.info/au/products/cs-3/",
+    "recommendation": "Use it early in the chain on clean rhythm or lead. Start with low Sustain and bring it up until notes hang on without blunting the initial attack.",
+    "productLink": "https://www.boss.info/au/products/cs-3/",
+    "asin": "B0002CZV7I",
+    "amazonProduct": "BOSS CS-3 Compression Sustainer",
+    "image": "hardware/effects/boss-cs-3.webp"
+  },
+  "Inspired by the Little Labs® IBP Phase Alignment Tool®": {
+    "imageCaption": "Little Labs IBP Analog Phase Alignment Tool",
+    "imageCredit": "Private Party",
+    "imageSource": "https://reverb.com/item/104060004-little-labs-ibp-analog-phase-alignment-tool-2010s-black",
+    "recommendation": "Use it on one leg of a parallel chain. Sum the two legs to mono and adjust phase until the low end fills in and the attack feels solid.",
+    "productLink": "https://www.littlelabs.com/s/ibp_man.pdf",
+    "image": "hardware/effects/little-labs-ibp.webp"
+  },
+  "Oto Machines® Bam Space Generator": {
+    "imageCaption": "OTO Machines BAM Space Generator",
+    "imageCredit": "OTO Machines",
+    "imageSource": "https://www.otomachines.com/product/bam/",
+    "recommendation": "For old digital rack ambience, set a moderate decay and trim the highs of the reverb. A low mix keeps fast picked phrases intelligible.",
+    "productLink": "https://www.otomachines.com/product/bam/",
+    "image": "hardware/effects/oto-bam.webp"
+  },
+  "Darkglass Electronics® Hyper Luminal®": {
+    "imageCaption": "Darkglass Hyper Luminal Hybrid Compressor",
+    "imageCredit": "Darkglass Electronics",
+    "imageSource": "https://www.darkglass.com/products/hyl",
+    "recommendation": "Try it early on a bass patch and set compression using your loudest notes. Blend back the dry signal until the initial pluck returns.",
+    "productLink": "https://www.darkglass.com/products/hyl",
+    "asin": "B07GVNPR4P",
+    "amazonProduct": "Darkglass Hyper Luminal",
+    "image": "hardware/effects/darkglass-hyper-luminal.webp"
+  },
+  "Fortin Nameless Suite X - Zuul": {
+    "imageCaption": "Fortin ZUUL noise gate",
+    "imageCredit": "Fortin",
+    "imageSource": "https://fortinamps.com/products/fortin-zuul-blackout",
+    "recommendation": "Set the threshold while holding a note and playing short stops. Bring it down until sustained notes decay naturally while pauses stay quiet.",
+    "referenceLink": "https://neuraldsp.com/news/introducing-fortin-nameless-suite-x",
+    "image": "hardware/effects/fortin-zuul.webp"
+  },
+  "Fortin Nameless Suite X - Hexdrive": {
+    "imageCaption": "Fortin HEXDRIVE overdrive",
+    "imageCredit": "Fortin",
+    "imageSource": "https://fortinamps.com/collections/pedals",
+    "recommendation": "Start with Drive low and turn up Level to hit the amp harder. Use Tone to bring back bite after adjusting the gain.",
+    "referenceLink": "https://neuraldsp.com/news/introducing-fortin-nameless-suite-x",
+    "image": "hardware/effects/fortin-hexdrive.webp"
+  },
+  "Fortin Nameless Suite X - Grind": {
+    "imageCaption": "Fortin GRIND boost",
+    "imageCredit": "Fortin",
+    "imageSource": "https://fortinamps.com/collections/pedals",
+    "recommendation": "Put it before a high-gain amp and bring up the level while playing palm-muted eighth notes. It can give a dark, low-tuned riff a more defined attack.",
+    "referenceLink": "https://neuraldsp.com/news/introducing-fortin-nameless-suite-x",
+    "image": "hardware/effects/fortin-grind.webp"
+  },
+  "Fortin Nameless Suite X - Guitar Amplifier": {
+    "imageCaption": "Fortin Meshuggah Signature, a hardware reference for the Nameless amp",
+    "imageCredit": "Fortin",
+    "imageSource": "https://fortinamps.com/products/fortin-meshuggah-sig-amp",
+    "recommendation": "Use the amp’s two gain controls to tune the picking response on low strings. Start with modest gain and try the GRIND in front if you need more bite.",
+    "referenceLink": "https://neuraldsp.com/articles/best-metal-amps",
+    "image": "hardware/effects/fortin-meshuggah.webp"
+  },
+  "Archetype: Misha Mansoor X - Horizon Devices® Precision Drive™": {
+    "imageCaption": "Horizon Devices Precision Drive",
+    "imageCredit": "Horizon Devices",
+    "imageSource": "https://horizondevices.com/products/precision-drive",
+    "recommendation": "Set Drive low into a high-gain amp, then adjust Attack for the tuning. Raise the gate only until the noise clears between chugs.",
+    "referenceLink": "https://neuraldsp.com/plugins/archetype-misha-mansoor",
+    "image": "hardware/effects/horizon-precision-drive.webp"
+  },
+  "Archetype: Misha Mansoor X - Horizon Devices® Compressor™": {
+    "imageCaption": "Horizon Devices Clarity Compressor",
+    "imageCredit": "Horizon Devices",
+    "imageSource": "https://horizondevices.com/products/clarity-compressor",
+    "recommendation": "Dial it in on your loudest clean part. Bring in the dry signal if the attack starts to flatten and set the release for how quickly you play.",
+    "referenceLink": "https://neuraldsp.com/plugins/archetype-misha-mansoor",
+    "image": "hardware/effects/horizon-clarity-compressor.webp"
+  },
+  "Soldano SLO-100 X - Guitar Amplifier": {
+    "imageCaption": "Soldano SLO-100 Super Lead Overdrive",
+    "imageCredit": "Soldano",
+    "imageSource": "https://www.soldano.com/products/classic/amplifiers/slo-100-classic/",
+    "recommendation": "Use the Normal channel for driven rhythm. On the Overdrive channel, keep the gain low enough to hear pick attack and pair it with the matching cab to start.",
+    "referenceLink": "https://neuraldsp.com/plugins/soldano-slo-100",
+    "image": "soldano-slo-100.jpeg"
+  },
+  "Archetype: John Mayer X - Justa Boost": {
+    "imageCaption": "Keeley Katana Clean Boost, source of the Justa Boost model",
+    "imageCredit": "Tonebox",
+    "imageSource": "https://www.tonebox.com/pedal/keeley-katana-clean-boost",
+    "recommendation": "Use it first in the chain with a small boost for single coils. Try the driven mode if the amp needs a little extra edge when you dig in.",
+    "referenceLink": "https://neuraldsp.com/news/introducing-archetype-john-mayer-x",
+    "image": "hardware/effects/keeley-katana.webp"
+  },
+  "Archetype: John Mayer X - Antelope Filter": {
+    "imageCaption": "Electro-Harmonix Q-Tron Plus, source of the Antelope Filter model",
+    "imageCredit": "Electro-Harmonix",
+    "imageSource": "https://www.ehx.com/products/q-tron-plus/",
+    "recommendation": "Place it near the start of the chain and set sensitivity with the pickup you’ll use. A lighter touch should leave enough room for harder notes to open the filter.",
+    "referenceLink": "https://neuraldsp.com/news/introducing-archetype-john-mayer-x",
+    "image": "hardware/effects/ehx-q-tron-plus.webp"
+  },
+  "Archetype: John Mayer X - Halfman OD": {
+    "imageCaption": "Klon Centaur, source of the Halfman OD model",
+    "imageCredit": "ArtBrom / Wikimedia Commons / CC BY-SA 2.0 (resized)",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Klon_Centaur.jpg",
+    "recommendation": "For a small lift into one of Mayer’s clean amps, keep gain low and turn up output. Raise gain for sustain on held notes, then match the level to the dry patch.",
+    "referenceLink": "https://neuraldsp.com/news/introducing-archetype-john-mayer-x",
+    "imageLicense": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "image": "hardware/effects/klon-centaur.webp"
+  },
+  "Archetype: John Mayer X - Tealbreaker": {
+    "imageCaption": "Ibanez TS10 Tube Screamer Classic, one of the Tealbreaker’s two inspirations",
+    "imageCredit": "Tonebox",
+    "imageSource": "https://www.tonebox.com/pedal/ibanez-ts10-tube-screamer-classic",
+    "recommendation": "Choose TS mode for a tighter low end and a focused lead. The Marshall Bluesbreaker-inspired BB mode has a more open voice for chords and gentle breakup.",
+    "referenceLink": "https://neuraldsp.com/news/introducing-archetype-john-mayer-x",
+    "image": "hardware/effects/ibanez-ts10.webp"
+  },
+  "Archetype: John Mayer X - Millipede Delay": {
+    "imageCaption": "Way Huge Smalls Aqua-Puss, a compact reissue of the Aqua-Puss delay",
+    "imageCredit": "Dunlop",
+    "imageSource": "https://www.jimdunlop.com/way-huge-smalls-aqua-puss-analog-delay/",
+    "recommendation": "Use a single repeat at a short delay time. Keep the mix low so a solo sounds thicker and the echo sits behind the picked note.",
+    "referenceLink": "https://neuraldsp.com/news/introducing-archetype-john-mayer-x",
+    "asin": "B07BWQP4ZK",
+    "amazonProduct": "Way Huge Smalls Aqua-Puss reissue",
+    "image": "hardware/effects/way-huge-aqua-puss.webp"
+  },
+  "Archetype: John Mayer X - Harmonic Tremolo": {
+    "imageCaption": "Victoria Reverberato, source of the harmonic tremolo circuit",
+    "imageCredit": "Victoria Amplifier",
+    "imageSource": "https://victoriaamp.com/product/victoria-reverberato/",
+    "recommendation": "Choose a slow rate and enough depth to hear the movement under held chords. Set the spring block separately so the reverb tail stays audible.",
+    "referenceLink": "https://neuraldsp.com/news/introducing-archetype-john-mayer-x",
+    "image": "hardware/effects/victoria-reverberato.webp"
+  },
+  "Archetype: John Mayer X - Compressor": {
+    "imageCaption": "Empirical Labs Distressor rack compressors, inspiration for the studio compressor",
+    "imageCredit": "Empirical Labs",
+    "imageSource": "https://www.empiricallabs.com/distressor/",
+    "recommendation": "Place it after the amp and cab to control the finished guitar tone. Raise Amount until hard picks just settle down, then compare the output to bypass.",
+    "referenceLink": "https://neuraldsp.com/news/introducing-archetype-john-mayer-x",
+    "image": "hardware/effects/empirical-labs-distressor.webp"
+  },
+  "Archetype: John Mayer X - Smooth Operator": {
+    "imageCaption": "Vintage 1964 Fender Vibroverb combo",
+    "imageCredit": "mawkel’s Gear Outlet / Reverb",
+    "imageSource": "https://reverb.com/item/49558817-vintage-1964-fender-vibroverb-amp",
+    "recommendation": "Pair the 1964 Vibroverb model with its 15-inch cab for a big, open clean sound. Push it until a hard pick starts to bring out a little compression.",
+    "referenceLink": "https://neuraldsp.com/news/introducing-archetype-john-mayer-x",
+    "image": "hardware/effects/fender-vibroverb.webp"
+  },
+  "Archetype: John Mayer X - Headroom Hero": {
+    "imageCaption": "Dumble Steel String Singer #002",
+    "imageCredit": "D-Tone Amps",
+    "imageSource": "https://www.d-toneamps.com/dumble-steel-string-singer.html",
+    "recommendation": "Start here when the note needs to stay clean under a boost. Keep the amp’s low end in check around bass guitar and use the drive pedal to add a little grit.",
+    "referenceLink": "https://neuraldsp.com/news/introducing-archetype-john-mayer-x",
+    "image": "hardware/effects/dumble-sss-002.webp"
+  },
+  "Archetype: John Mayer X - Signature 83": {
+    "imageCaption": "Production Two-Rock John Mayer Signature, preceded by the #83 prototype modelled here",
+    "imageCredit": "Two-Rock Amplifiers",
+    "imageSource": "https://www.two-rock.com/legacy/",
+    "recommendation": "Try it with a little overdrive for a lead sound that stays full on the high strings. The matching cabinet is a good first choice if you want a rounded top end.",
+    "referenceLink": "https://neuraldsp.com/news/introducing-archetype-john-mayer-x",
+    "image": "hardware/effects/two-rock-mayer.webp"
+  },
+  "Archetype: John Mayer X - Three-In-One": {
+    "imageCaption": "Dumble Steel String Singer #002, one of three amps in the blend",
+    "imageCredit": "D-Tone Amps",
+    "imageSource": "https://www.d-toneamps.com/dumble-steel-string-singer.html",
+    "recommendation": "The blend already mixes the Fender Vibroverb, Dumble Steel String Singer and Two-Rock Signature across their own cabs. Start with the block as supplied, then shape the combined tone with EQ if needed.",
+    "referenceLink": "https://neuraldsp.com/news/introducing-archetype-john-mayer-x",
+    "image": "hardware/effects/dumble-sss-002.webp"
+  },
+  "Archetype: John Mayer X - Smooth Operator Cab": {
+    "imageCaption": "1964 Fender Vibroverb combo. The model’s 1×15 IR uses a CTS speaker.",
+    "imageCredit": "mawkel’s Gear Outlet / Reverb",
+    "imageSource": "https://reverb.com/item/49558817-vintage-1964-fender-vibroverb-amp",
+    "recommendation": "Start here with the Smooth Operator model. Move the mic across the cone before changing amp EQ if the low mids are too heavy.",
+    "referenceLink": "https://neuraldsp.com/news/introducing-archetype-john-mayer-x",
+    "image": "hardware/effects/fender-vibroverb.webp"
+  },
+  "Archetype: John Mayer X - Headroom Hero Cab": {
+    "imageCaption": "Current Electro-Voice EVM12L Classic speaker. Mayer’s Dumble cab uses a vintage EVM12L.",
+    "imageCredit": "GoKnight",
+    "imageSource": "https://goknight.com/electro-voice-ev-evm12l8ohmclassic-2-inch-200-watt-guitar-speaker-8-ohm/",
+    "recommendation": "Pair it with the Headroom Hero when you want clear picking over a wide clean sound. Bring up Room Send a little for ambience and check the low end with the track playing.",
+    "referenceLink": "https://neuraldsp.com/news/introducing-archetype-john-mayer-x",
+    "image": "hardware/cabs/electro-voice-evm12l.webp"
+  },
+  "Archetype: John Mayer X - Signature 83 Cab": {
+    "imageCaption": "Current Celestion G12M Greenback speaker, the driver family used in the Signature 83 cabinet",
+    "imageCredit": "Celestion",
+    "imageSource": "https://celestion.com/product/g12m-greenback/",
+    "recommendation": "Use this IR with the Signature 83 first. Compare it against the Dumble EVM12L cab at the same level to hear how each treats the upper mids.",
+    "referenceLink": "https://neuraldsp.com/news/introducing-archetype-john-mayer-x",
+    "image": "hardware/cabs/celestion-greenback.webp"
+  },
+  "Archetype: Rabea X - Twin Blade Dual Compressor": {
+    "imageCaption": "Origin Effects Cali76 Stacked Edition, inspiration for the Twin Blade",
+    "imageCredit": "Tonebox",
+    "imageSource": "https://www.tonebox.com/pedal/origin-effects-cali76-stacked-edition",
+    "recommendation": "Try the stacked compressor on clean parts that move between soft picked notes and hard accents. Set each stage lightly and blend back the dry signal to keep the pick attack.",
+    "referenceLink": "https://www.musicradar.com/news/rabea-massaad-guitar-interview-neural-dsp",
+    "image": "hardware/effects/origin-stacked.webp"
+  },
+  "Archetype: Rabea X - Colossus Fuzz": {
+    "imageCaption": "Mr. Black ThunderClaw, inspiration for the Colossus Fuzz’s modern voice",
+    "imageCredit": "Mr. Black",
+    "imageSource": "https://www.mrblackpedals.com/products/thunderclaw",
+    "recommendation": "Choose the modern mode for rougher high-gain riffing. Try the vintage mode for a rounder Tone Bender-style sound and trim the lows before stacking it into the amp.",
+    "referenceLink": "https://www.musicradar.com/news/rabea-massaad-guitar-interview-neural-dsp",
+    "image": "hardware/effects/mr-black-thunderclaw.webp"
+  },
+  "Archetype: Rabea X - Aeons Reverb": {
+    "imageCaption": "Strymon NightSky, inspiration for the Aeons freeze feature",
+    "imageCredit": "Strymon",
+    "imageSource": "https://www.strymon.net/product/nightsky/",
+    "recommendation": "Play a chord and freeze its tail, then change the frozen pitch or play a line over it. Keep the wet level below the dry note if you want both to sit in a mix.",
+    "referenceLink": "https://www.musicradar.com/news/rabea-massaad-guitar-interview-neural-dsp",
+    "asin": "B08JSQH7XW",
+    "amazonProduct": "Strymon NightSky Reverb",
+    "image": "hardware/effects/strymon-nightsky.webp"
+  },
+  "Archetype: Rabea X - Crunch Amp": {
+    "imageCaption": "Victory VX The Kraken, one of Rabea’s amp inspirations",
+    "imageCredit": "Victory Amplification",
+    "imageSource": "https://www.victoryamps.com/product/vx-the-kraken/",
+    "recommendation": "Set the gain at the point where strong chords break up, then use the guitar volume to back off for a verse.",
+    "referenceLink": "https://www.musicradar.com/news/rabea-massaad-guitar-interview-neural-dsp",
+    "image": "hardware/effects/rabea-kraken.webp"
+  },
+  "Archetype: Rabea X - Lead Amp": {
+    "imageCaption": "Victory VX The Kraken, the high-gain reference Rabea used when developing the lead sound",
+    "imageCredit": "Victory Amplification",
+    "imageSource": "https://www.victoryamps.com/product/vx-the-kraken/",
+    "recommendation": "Start with Tight at noon for the Kraken-like feel. Raise it for a firmer low-string attack or turn it down when you want more low end to reach the gain stage.",
+    "referenceLink": "https://www.musicradar.com/news/rabea-massaad-guitar-interview-neural-dsp",
+    "image": "hardware/effects/rabea-kraken.webp"
+  },
+  "Archetype: Rabea X - Cab 3": {
+    "imageCaption": "Current Celestion Vintage 30 speaker, an option in Rabea’s lead cab",
+    "imageCredit": "Celestion",
+    "imageSource": "https://celestion.com/product/vintage-30/",
+    "recommendation": "Try the Vintage 30 option when the lead needs more midrange attack. Move the mic away from the cone centre if the extra bite makes the top end harsh.",
+    "referenceLink": "https://neuraldsp.com/plugins/archetype-rabea",
+    "image": "hardware/cabs/celestion-vintage-30.webp"
+  },
+  "Archetype: Misha Mansoor X - Cab 1": {
+    "imageCaption": "Eminence GA-series speaker reference for Misha’s clean 1×12",
+    "imageCredit": "Eminence",
+    "imageSource": "https://eminence.com/products/ga_sc64",
+    "recommendation": "Start with the clean amp and this 1×12 for bright chords. Move the mic towards the cone edge to take the sting out of higher notes.",
+    "referenceLink": "https://neuraldsp.com/plugins/archetype-misha-mansoor",
+    "image": "hardware/cabs/eminence-ga-sc64.webp"
+  },
+  "Archetype: Misha Mansoor X - Cab 2": {
+    "imageCaption": "Celestion Vintage 30 speaker, the driver used in the rhythm 4×12",
+    "imageCredit": "Celestion",
+    "imageSource": "https://celestion.com/product/vintage-30/",
+    "recommendation": "Pair it with the Rhythm amp for a focused palm mute. Try a dynamic mic just off centre before reaching for a high cut.",
+    "referenceLink": "https://neuraldsp.com/plugins/archetype-misha-mansoor",
+    "image": "hardware/cabs/celestion-vintage-30.webp"
+  },
+  "Archetype: Misha Mansoor X - Cab 3": {
+    "imageCaption": "Celestion G12M Greenback speaker, the driver used in the lead 4×12",
+    "imageCredit": "Celestion",
+    "imageSource": "https://celestion.com/product/g12m-greenback/",
+    "recommendation": "Use it to round out the overdrive on a lead patch. If the notes sink behind the rhythm guitars, try a brighter mic position before boosting treble at the amp.",
+    "referenceLink": "https://neuraldsp.com/plugins/archetype-misha-mansoor",
+    "image": "hardware/cabs/celestion-greenback.webp"
+  },
+  "Archetype: Nolly X - Cabinet 2": {
+    "imageCaption": "1974 Celestion G12H Creamback, the speaker family used for Cab 2’s vintage option",
+    "imageCredit": "The Music Locker / Reverb",
+    "imageSource": "https://reverb.com/item/87729444-vintage-1974-celestion-creamback-g12h-30w-16ohm-75hz-t1217-12-speaker-98700-cone",
+    "recommendation": "Try the Vintage 30-loaded Zilla sound with Nolly Crunch, then swap to the mid-1970s H speaker at the same level. Move the mic towards the cone edge if bright pickups get too sharp.",
+    "referenceLink": "https://neuraldsp.com/news/introducing-archetype-nolly-x",
+    "image": "hardware/effects/nolly-celestion-g12h-1974.webp"
+  },
+  "Archetype: Nolly X - Cabinet 3": {
+    "image": "hardware/cabs/mesa-rectifier-412-standard-slant.webp",
+    "imageCaption": "MESA/Boogie Rectifier Standard slant 4×12, shown as a reference for Nolly’s Mesa 4×12.",
+    "imageCredit": "MESA/Boogie",
+    "imageSource": "https://www.gibson.com/products/mesa-boogie-4x12-rectifier-standard-slant-cabinet-black-bronco",
+    "recommendation": "Pair the Mesa 4×12 with Nolly Rhythm. Compare the original cab with the angled Vintage 30 option while the drums play and listen for the attack of the low strings.",
+    "referenceLink": "https://www.youtube.com/watch?v=bpod5JnymrA&t=335s"
+  },
+  "Archetype: Nolly X - Cabinet 4": {
+    "imageCaption": "Zilla oversized 4×12, a family reference for Nolly’s custom Zilla cabinet.",
+    "imageCredit": "Zilla Cabs",
+    "imageSource": "https://www.zillacabs.com/oversized-4x12",
+    "recommendation": "Compare the original Zilla 4×12 with the Vintage 30-loaded 2×12 option under the Lead amp. Keep the levels even and listen to how much room each leaves for the rhythm guitars.",
+    "referenceLink": "https://www.youtube.com/watch?v=jwuuS4kUVkA&t=288s",
+    "image": "hardware/cabs/zilla-oversized-412.webp"
+  },
+  "Archetype: Cory Wong X - Amp 2": {
+    "image": "hardware/cabs/roland-jc120.webp",
+    "imageCaption": "Roland JC-120, one of the Clean Machine’s influences",
+    "imageCredit": "Roland",
+    "imageSource": "https://www.roland.com/au/products/jc-120/",
+    "referenceLink": "https://www.vintageguitar.com/37428/cory-wong/",
+    "recommendation": "Wong blended the JC-120’s quick response with a Fender tube amp sound. Start with low gain for muted sixteenth notes and set the level while picking as hard as you will in the song."
+  },
+  "Archetype: Cory Wong X - Amp 3": {
+    "image": "hardware/amps/dumble.webp",
+    "imageCaption": "Dumble Overdrive Special reissue, shown as a Dumble reference",
+    "imageCredit": "Dumble Preservation Society",
+    "imageSource": "https://dumble.com/products/asset-pack-102633373698-example-product-3",
+    "referenceLink": "https://www.vintageguitar.com/37428/cory-wong/",
+    "recommendation": "Wong built this hybrid around a clean Dumble sound. Raise the gain until the accents roughen up, then match the output level to your clean scene."
+  },
+  "Archetype: Cory Wong X - Reverb": {
+    "image": "hardware/effects/strymon-bigsky.webp",
+    "imageCaption": "Strymon BigSky, a reverb influence Wong cites",
+    "imageCredit": "Strymon",
+    "imageSource": "https://www.strymon.net/product/bigsky/",
+    "referenceLink": "https://www.youtube.com/watch?v=EK9bLxFgAK0&t=473s",
+    "recommendation": "Wong drew on the BigSky and software reverbs for The Wash. Try a long decay at low mix after the cab so clean chords stay distinct as the tail builds."
+  },
+  "Archetype: Tim Henson X - Lead Amp": {
+    "image": "amp-2.jpg",
+    "imageCaption": "Marshall JCM800 2203, pictured as a JCM800 reference",
+    "imageCredit": "Marshall Amplification",
+    "referenceLink": "https://www.youtube.com/watch?v=qwfusuyCgIo&t=842s",
+    "recommendation": "Henson based the pink lead amp on a Marshall JCM800. Start with moderate gain for lead notes that stay clear when they overlap, then hear how a modest boost changes the attack."
+  },
+  "Archetype: Nolly X - Amp 3": {
+    "image": "hardware/amps/peavey-5150-block-letter.webp",
+    "imageCaption": "Peavey block-letter 5150, one reference point for Nolly’s 5150-style rhythm amp.",
+    "imageCredit": "SJB Music",
+    "imageSource": "https://reverb.com/item/104009712-peavey-5150-block-letter-all-original-very-clean-2-owners-only",
+    "recommendation": "Start with Nolly Cab 3 for tight rhythm guitar. Keep the gain low enough to hear the gaps between palm-muted notes.",
+    "referenceLink": "https://www.youtube.com/watch?v=bpod5JnymrA&t=323s"
+  },
+  "Archetype: Nolly X - Amp 1": {
+    "image": "hardware/plugins/nolly-x-amp-clean.webp",
+    "imageKind": "plugin",
+    "imageCaption": "Nolly Clean amp as shown in Archetype: Nolly X.",
+    "imageCredit": "Neural DSP",
+    "imageSource": "https://neuraldsp.com/plugins/archetype-nolly",
+    "referenceLink": "https://neuraldsp.com/plugins/archetype-nolly",
+    "recommendation": "Start with low gain for clean arpeggios. Add a compressor before the amp if the quieter notes need to catch up."
+  },
+  "Archetype: Nolly X - Amp 2": {
+    "image": "hardware/plugins/nolly-x-amp-crunch.webp",
+    "imageKind": "plugin",
+    "imageCaption": "Nolly Crunch amp as shown in Archetype: Nolly X.",
+    "imageCredit": "Neural DSP",
+    "imageSource": "https://neuraldsp.com/plugins/archetype-nolly",
+    "referenceLink": "https://neuraldsp.com/plugins/archetype-nolly",
+    "recommendation": "Use this for British-style crunch and put a boost in front when a lead needs more sustain. Compare both sounds at the same output level."
+  },
+  "Archetype: Nolly X - Amp 4": {
+    "image": "hardware/plugins/nolly-x-amp-lead.webp",
+    "imageKind": "plugin",
+    "imageCaption": "Nolly Lead amp as shown in Archetype: Nolly X.",
+    "imageCredit": "Neural DSP",
+    "imageSource": "https://neuraldsp.com/plugins/archetype-nolly",
+    "referenceLink": "https://neuraldsp.com/plugins/archetype-nolly",
+    "recommendation": "Keep the gain moderate for chord definition. Add delay after the cab for a lead that carries between notes."
+  },
+  "Archetype: Nolly X - Cabinet 1": {
+    "image": "hardware/plugins/nolly-x-cabinet-1.webp",
+    "imageKind": "plugin",
+    "imageCaption": "Nolly Cabinet 1 as shown in Archetype: Nolly X.",
+    "imageCredit": "Neural DSP, video still",
+    "imageSource": "https://www.youtube.com/watch?v=bpod5JnymrA&t=280s",
+    "referenceLink": "https://www.youtube.com/watch?v=bpod5JnymrA&t=275s",
+    "recommendation": "Try the open-back option with the clean amp when the low end needs to stay out of the way. The vintage Greenback brings the middle of the chord forward."
+  },
+  "Archetype: Tim Henson X - Acoustic Amp": {
+    "image": "hardware/plugins/tim-henson-acoustic.webp",
+    "imageCaption": "Tim Henson Acoustic amp plugin view",
+    "imageKind": "plugin",
+    "imageCredit": "Neural DSP",
+    "imageSource": "https://neuraldsp.com/plugins/archetype-tim-henson",
+    "recommendation": "Try the Blend control with a clean pickup or piezo. Turn it up while strumming full chords and stop before the top end gets brittle."
+  },
+  "Archetype: Tim Henson X - Crunch Amp Ch1": {
+    "image": "hardware/plugins/tim-henson-crunch.webp",
+    "imageCaption": "Tim Henson Crunch amp plugin view",
+    "imageKind": "plugin",
+    "imageCredit": "Neural DSP",
+    "imageSource": "https://neuraldsp.com/plugins/archetype-tim-henson",
+    "recommendation": "Start with light gain on a split-coil or single-coil pickup. Set it just high enough for picked chords to break up when you dig in."
+  },
+  "Archetype: Tim Henson X - Crunch Amp Ch2": {
+    "image": "hardware/plugins/tim-henson-crunch.webp",
+    "imageCaption": "Tim Henson Crunch amp plugin view",
+    "imageKind": "plugin",
+    "imageCredit": "Neural DSP",
+    "imageSource": "https://neuraldsp.com/plugins/archetype-tim-henson",
+    "recommendation": "Try channel 2 for pushed rhythm chords. Match its volume to channel 1, then use the lower-gain scene for the passages that need more clean attack."
+  },
+  "Archetype: Tim Henson X - Cab 1": {
+    "image": "hardware/plugins/tim-henson-cabinets.webp",
+    "imageCaption": "Tim Henson X cabinet set, plugin view",
+    "imageKind": "plugin",
+    "imageCredit": "Neural DSP",
+    "imageSource": "https://neuraldsp.com/plugins/archetype-tim-henson",
+    "recommendation": "Level-match Cab 1 and Cab 2 with the same crunch amp settings. Pick a mic position while listening to the top notes in open chords."
+  },
+  "Archetype: Tim Henson X - Cab 2": {
+    "image": "hardware/plugins/tim-henson-cabinets.webp",
+    "imageCaption": "Tim Henson X cabinet set, plugin view",
+    "imageKind": "plugin",
+    "imageCredit": "Neural DSP",
+    "imageSource": "https://neuraldsp.com/plugins/archetype-tim-henson",
+    "recommendation": "Compare Cab 2 with Cab 1 under the lead amp at the same level. Try moving the virtual mic towards the edge if the attack gets sharp."
+  },
+  "Archetype: Cory Wong X - Amp 1": {
+    "image": "hardware/plugins/cory-wong-funk-console.webp",
+    "imageCaption": "Cory Wong D.I. Funk Console plugin view",
+    "imageKind": "plugin",
+    "imageCredit": "Neural DSP",
+    "imageSource": "https://neuraldsp.com/plugins/archetype-cory-wong",
+    "recommendation": "Try the console straight to the output for muted funk chords. Start with subtle compression and check the attack with and without a cab."
+  },
+  "Archetype: Cory Wong X - Cabinet 1": {
+    "image": "hardware/plugins/cory-wong-cabinets.webp",
+    "imageCaption": "Cory Wong X cabinet set, plugin view",
+    "imageKind": "plugin",
+    "imageCredit": "Neural DSP",
+    "imageSource": "https://neuraldsp.com/plugins/archetype-cory-wong",
+    "recommendation": "Set up a clean preset and compare this cab with the direct Funk Console sound. Match output levels while playing short muted chords."
+  },
+  "Archetype: Cory Wong X - Cabinet 2": {
+    "image": "hardware/plugins/cory-wong-cabinets.webp",
+    "imageCaption": "Cory Wong X cabinet set, plugin view",
+    "imageKind": "plugin",
+    "imageCredit": "Neural DSP",
+    "imageSource": "https://neuraldsp.com/plugins/archetype-cory-wong",
+    "recommendation": "Pair it with Clean Machine for crisp chord work. Start with a single virtual mic, then audition stereo if your outputs support it."
+  },
+  "Archetype: Cory Wong X - Cabinet 3": {
+    "image": "hardware/plugins/cory-wong-cabinets.webp",
+    "imageCaption": "Cory Wong X cabinet set, plugin view",
+    "imageKind": "plugin",
+    "imageCredit": "Neural DSP",
+    "imageSource": "https://neuraldsp.com/plugins/archetype-cory-wong",
+    "recommendation": "Try this cab after Amp Snob with the gain just at breakup. Move the virtual mic off centre if the pick attack gets too bright."
+  },
+  "Archetype: Gojira X - Amp 1": {
+    "image": "hardware/plugins/gojira-clean.webp",
+    "imageCaption": "Gojira CLN amp plugin view",
+    "imageKind": "plugin",
+    "imageCredit": "Neural DSP",
+    "imageSource": "https://neuraldsp.com/plugins/archetype-gojira",
+    "recommendation": "Keep the input gain low for clean chords, then raise it just enough to hear the pick edge on accents. Leave room for a boost if you use one."
+  },
+  "Archetype: Gojira X - Amp 2": {
+    "image": "hardware/plugins/gojira-rust.webp",
+    "imageCaption": "Gojira RST amp plugin view",
+    "imageKind": "plugin",
+    "imageCredit": "Neural DSP",
+    "imageSource": "https://neuraldsp.com/plugins/archetype-gojira",
+    "recommendation": "Begin at low gain and play the riff with hard palm mutes. Bring it up until the open chords sustain and the notes in the riff still have space between them."
+  },
+  "Archetype: Gojira X - Amp 3": {
+    "image": "hardware/plugins/gojira-hot.webp",
+    "imageCaption": "Gojira HOT amp plugin view",
+    "imageKind": "plugin",
+    "imageCredit": "Neural DSP",
+    "imageSource": "https://neuraldsp.com/plugins/archetype-gojira",
+    "recommendation": "Try a moderate gain setting for tightly played high-gain rhythm. For leads, leave the amp settings in place and add a short delay after the cab."
+  },
+  "Archetype: Gojira X - Cabinet": {
+    "image": "hardware/plugins/gojira-cabinets.webp",
+    "imageCaption": "Gojira X cabinet set, plugin view",
+    "imageKind": "plugin",
+    "imageCredit": "Neural DSP",
+    "imageSource": "https://neuraldsp.com/plugins/archetype-gojira",
+    "recommendation": "Keep the same amp and microphone while comparing the three cabinets. Check the low strings with the bass and kick playing before adjusting EQ."
+  },
+  "Archetype: Plini X - Amp 1": {
+    "image": "hardware/plugins/plini-clean.webp",
+    "imageCaption": "Plini Clean amp plugin view",
+    "imageKind": "plugin",
+    "imageCredit": "Neural DSP",
+    "imageSource": "https://neuraldsp.com/plugins/archetype-plini",
+    "recommendation": "Keep the gain low for clear extended chords. Add a little compression before the amp if quiet picked notes disappear under the full chord."
+  },
+  "Archetype: Plini X - Amp 2": {
+    "image": "hardware/plugins/plini-crunch.webp",
+    "imageCaption": "Plini Crunch amp plugin view",
+    "imageKind": "plugin",
+    "imageCredit": "Neural DSP",
+    "imageSource": "https://neuraldsp.com/plugins/archetype-plini",
+    "recommendation": "Use it at breakup for syncopated chords and single-note rhythm. Adjust the gain until the softer notes still sound clean."
+  },
+  "Archetype: Plini X - Amp 3": {
+    "image": "hardware/plugins/plini-lead.webp",
+    "imageCaption": "Plini Lead amp plugin view",
+    "imageKind": "plugin",
+    "imageCredit": "Neural DSP",
+    "imageSource": "https://neuraldsp.com/plugins/archetype-plini",
+    "recommendation": "Try moderate gain for fluid leads. If you are using an extended-range guitar, set the amp bass while playing the lowest notes before adding delay."
+  },
+  "Archetype: Plini X - Cabs": {
+    "image": "hardware/plugins/plini-cabinet.webp",
+    "imageCaption": "Plini X cabinet, plugin view",
+    "imageKind": "plugin",
+    "imageCredit": "Neural DSP",
+    "imageSource": "https://neuraldsp.com/plugins/archetype-plini",
+    "recommendation": "Start with one virtual mic and audition distance while playing a sustained note. For stereo, add a second mic at a lower level and check the result in mono."
+  },
+  "Archetype: Misha Mansoor X - Clean Amp": {
+    "image": "hardware/plugins/misha-mansoor-clean.webp",
+    "imageKind": "plugin",
+    "imageCaption": "Misha Mansoor Clean Amp software view",
+    "imageCredit": "Neural DSP",
+    "imageSource": "https://neuraldsp.com/plugins/archetype-misha-mansoor",
+    "recommendation": "Start with the clean amp for picked chords. Use its Boost switch when you want the front end to start breaking up."
+  },
+  "Archetype: Misha Mansoor X - Rhythm Amp": {
+    "image": "hardware/plugins/misha-mansoor-rhythm.webp",
+    "imageKind": "plugin",
+    "imageCaption": "Misha Mansoor Rhythm Amp software view",
+    "imageCredit": "Neural DSP",
+    "imageSource": "https://neuraldsp.com/plugins/archetype-misha-mansoor",
+    "recommendation": "Try low-tuned riffs with the gain backed off, then compare the two Voice settings at the same level. Pair it with the Rhythm cab to start."
+  },
+  "Archetype: Misha Mansoor X - Lead Amp": {
+    "image": "hardware/plugins/misha-mansoor-lead.webp",
+    "imageKind": "plugin",
+    "imageCaption": "Misha Mansoor Lead Amp software view",
+    "imageCredit": "Neural DSP",
+    "imageSource": "https://neuraldsp.com/plugins/archetype-misha-mansoor",
+    "recommendation": "Use it for sustained lead lines. Compare the Voice settings against the rhythm tracks and choose the one that keeps the top notes clear."
+  },
+  "Archetype: Rabea X - Clean Amp": {
+    "image": "hardware/plugins/rabea-clean.webp",
+    "imageKind": "plugin",
+    "imageCaption": "Rabea Clean Amp software view",
+    "imageCredit": "Neural DSP",
+    "imageSource": "https://neuraldsp.com/plugins/archetype-rabea",
+    "recommendation": "Start with a low gain setting for bright chords. Raise it slightly to bring out the pick attack before the compressor."
+  },
+  "Archetype: Rabea X - Cab 1": {
+    "image": "hardware/plugins/rabea-cab-1.webp",
+    "imageKind": "plugin",
+    "imageCaption": "Rabea Cab 1 software view",
+    "imageCredit": "Neural DSP",
+    "imageSource": "https://neuraldsp.com/manual/archetype-rabea-x",
+    "recommendation": "Pair it with the clean amp first. Try a mic close to the cone edge if the bright attack dominates the part."
+  },
+  "Archetype: Rabea X - Cab 2": {
+    "image": "hardware/plugins/rabea-cab-2.webp",
+    "imageKind": "plugin",
+    "imageCaption": "All three Rabea X cabinet software views, including Cab 2",
+    "imageCredit": "Neural DSP",
+    "imageSource": "https://neuraldsp.com/plugins/archetype-rabea",
+    "recommendation": "Pair it with the Crunch amp and start with a close dynamic mic. Try a little room send for an open sound on chord parts."
+  },
+  "Archetype: Petrucci X - Clean": {
+    "image": "hardware/plugins/petrucci-clean.webp",
+    "imageKind": "plugin",
+    "imageCaption": "Petrucci Clean software view",
+    "imageCredit": "Neural DSP",
+    "imageSource": "https://neuraldsp.com/plugins/archetype-petrucci",
+    "recommendation": "Switch on Bright for clean arpeggios that need definition. Level-match when switching to rhythm scenes."
+  },
+  "Archetype: Petrucci X - Rhythm": {
+    "image": "hardware/plugins/petrucci-rhythm.webp",
+    "imageKind": "plugin",
+    "imageCaption": "Petrucci Rhythm software view",
+    "imageCredit": "Neural DSP",
+    "imageSource": "https://neuraldsp.com/plugins/archetype-petrucci",
+    "recommendation": "Lower the bass and set Tight against your lowest chord. Toggle Bite while playing the full riff to hear how it changes attack."
+  },
+  "Archetype: Petrucci X - Lead": {
+    "image": "hardware/plugins/petrucci-lead.webp",
+    "imageKind": "plugin",
+    "imageCaption": "Petrucci Lead software view",
+    "imageCredit": "Neural DSP",
+    "imageSource": "https://neuraldsp.com/plugins/archetype-petrucci",
+    "recommendation": "Set the gain for a clear sustained note, then add a small amount of delay. Keep the amp EQ focused enough for a lead that sits over the rhythm guitars."
+  },
+  "Archetype: Petrucci X - Cab": {
+    "image": "hardware/plugins/petrucci-cab.webp",
+    "imageKind": "plugin",
+    "imageCaption": "Petrucci Cab software view",
+    "imageCredit": "Neural DSP",
+    "imageSource": "https://neuraldsp.com/plugins/archetype-petrucci",
+    "recommendation": "Start with a close dynamic mic and move it out from the centre to tame the pick attack. Add room only after setting the close mic."
+  },
+  "Fortin Nameless Suite X - Cabinet": {
+    "image": "hardware/plugins/fortin-nameless-cab.webp",
+    "imageKind": "plugin",
+    "imageCaption": "Fortin Nameless Suite X cabinet software view",
+    "imageCredit": "Neural DSP",
+    "imageSource": "https://neuraldsp.com/plugins/fortin-nameless-suite",
+    "recommendation": "Use the mono version for a single output. Try the stereo version for two mic positions and check that they still sound solid when summed."
+  },
+  "Soldano SLO-100 X - Cabinet": {
+    "image": "hardware/plugins/soldano-slo-100-cab.webp",
+    "imageKind": "plugin",
+    "imageCaption": "Soldano SLO-100 X cabinet software view",
+    "imageCredit": "Neural DSP",
+    "imageSource": "https://neuraldsp.com/plugins/soldano-slo-100",
+    "recommendation": "Start with this cab behind the SLO-100 Normal or Overdrive channel. Match the output when comparing each sound, then move the mic out from the centre if it is too bright."
+  }
+}

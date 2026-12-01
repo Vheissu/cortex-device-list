@@ -1,5 +1,6 @@
 const fs = require('fs');
 const path = require('path');
+const { enrichDevices } = require('../src/data/enrichment.ts');
 
 const root = path.resolve(__dirname, '..');
 const dist = path.join(root, 'dist');
@@ -60,13 +61,6 @@ function htmlEscape(value) {
         .replace(/'/g, '&#39;');
 }
 
-function deviceDescription(device, detail) {
-    if (detail && detail.description) return detail.description;
-    const basedOn = device.real ? ` based on ${clean(device.real)}` : '';
-    const version = device.addedIn ? ` Added in ${device.addedIn}.` : '';
-    return `${clean(device.name)} is a Quad Cortex ${device.deviceTypeLabel || device.deviceType || 'device'} model${basedOn}.${version}`;
-}
-
 function betweenMarkers(html, startMarker, endMarker) {
     const start = html.indexOf(startMarker);
     const end = html.indexOf(endMarker, start + startMarker.length);
@@ -88,10 +82,13 @@ const details = [...readJson(path.join(dataDir, 'details.json')), ...readJson(pa
 
         return items;
     }, []);
-const detailMap = new Map(details.map((detail) => [detail.id, detail]));
-const devices = collections.flatMap((collection) => readJson(path.join(dataDir, `${collection}.json`)));
+const ampHardware = require('../src/data/hardware-amps.json');
+const cabHardware = require('../src/data/hardware-cabs.json');
+const effectHardware = require('../src/data/hardware-effects.json');
+const hardware = { amps: ampHardware, captures: ampHardware, cabs: cabHardware, effects: effectHardware };
+const devices = collections.flatMap((collection) => enrichDevices(readJson(path.join(dataDir, `${collection}.json`)), details, hardware[collection]));
 const plugins = pluginFiles.flatMap((plugin) => readJson(path.join(dataDir, 'plugins', `${plugin}.json`)));
-const allDevices = [...devices, ...plugins];
+const allDevices = [...devices, ...enrichDevices(plugins, details, effectHardware)];
 
 // Some factory captures share a name with an amp model (for example Dumbbell ODS).
 // Keep the amp at the plain slug and give the capture its own page.
@@ -136,31 +133,36 @@ ${urls.map((url) => `  <url>
 </urlset>
 `;
 
-const deviceEntries = allDevices.map((device) => {
-    const detail = detailMap.get(device.detailsId || device.id);
-    const images = [
-        device.image && `/images/${device.image}`,
-        detail?.images?.[0]?.src && `/images/large-images/${detail.images[0].src}`,
-    ];
+const searchIndex = allDevices.map((device) => {
+    const image = device.seoImage && `/${device.seoImage}`;
+    if (image && !fs.existsSync(path.join(dist, image))) {
+        throw new Error(`Missing image for ${device.name}: ${image}`);
+    }
     const category = categoryPath(device);
 
     return {
-        device: {
-            id: device.id,
-            name: device.name,
-            basedOn: device.real,
-            type: device.deviceTypeLabel || device.deviceType,
-            category,
-            description: deviceDescription(device, detail),
-            image: images.find((image) => image && fs.existsSync(path.join(dist, image))),
-            url: `/devices/${deviceSlug(device)}/`,
-            appUrl: pages[category].path,
-            addedIn: device.addedIn,
-        },
-        detail,
+        id: device.id,
+        name: device.name,
+        basedOn: device.real,
+        type: device.deviceTypeLabel || device.deviceType,
+        category,
+        description: device.description,
+        image,
+        imageKind: device.imageKind,
+        imageCaption: device.imageCaption,
+        imageSource: device.imageSource,
+        imageLicense: device.imageLicense,
+        imageCredit: device.imageCredit,
+        recommendation: device.recommendation,
+        productLink: device.productLink,
+        referenceLink: device.referenceLink,
+        amazonAffiliateLink: device.amazonAffiliateLink,
+        amazonLabel: device.amazonLabel,
+        url: `/devices/${deviceSlug(device)}/`,
+        appUrl: pages[category].path,
+        addedIn: device.addedIn,
     };
 });
-const searchIndex = deviceEntries.map(({ device }) => device);
 const latestCorOS = [...new Set(searchIndex.map((device) => device.addedIn).filter(Boolean))]
     .sort((a, b) => b.localeCompare(a, 'en', { numeric: true }))[0];
 
@@ -211,6 +213,9 @@ const pageStyles = `    <link rel="preconnect" href="https://fonts.googleapis.co
         .browse-table table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
         .browse-table th { background: #efd98a; font: 600 0.9rem/1 "Barlow Condensed", sans-serif; text-transform: uppercase; letter-spacing: 0.09em; border-bottom: 1.5px solid #1a1712; }
         .browse-table th, .browse-table td { border-bottom: 1px solid #d9ceaa; padding: 10px 12px; text-align: left; vertical-align: top; }
+        .static-page figure { margin: 1rem 0; }
+        .static-page figcaption span { display: block; }
+        .static-page figcaption { font-size: 0.9rem; }
         .static-page img { max-width: min(100%, 320px); height: auto; border: 1.5px solid #1a1712; background: #fffdf5; padding: 12px; }
         .static-page dl { display: grid; grid-template-columns: max-content 1fr; border: 1.5px solid #1a1712; max-width: 560px; }
         .static-page dt, .static-page dd { margin: 0; padding: 8px 12px; border-bottom: 1px solid #d9ceaa; }
@@ -379,7 +384,7 @@ ${body}
 `;
 }
 
-for (const { device, detail } of deviceEntries) {
+for (const device of searchIndex) {
     const page = pages[device.category];
     const type = categoryDeviceTypes[device.category] || `${device.type === 'EQ' ? device.type : device.type.toLowerCase()} block`;
     const basedOn = clean(device.basedOn);
@@ -406,12 +411,17 @@ for (const { device, detail } of deviceEntries) {
     };
     const body = `${breadcrumbNavigation(crumbs)}
         <h1>${htmlEscape(device.name)}</h1>
-        <p>${htmlEscape(lede)}</p>
-        ${device.image ? `<img src="${htmlEscape(device.image)}" alt="${htmlEscape(basedOn || device.name)}">` : ''}
+        <p>${htmlEscape(device.description)}</p>
+        ${device.image ? `<figure><img src="${htmlEscape(device.image)}" alt="${htmlEscape(device.imageCaption)}">
+            <figcaption><span>${htmlEscape(device.imageCaption)}</span> ${device.imageSource ? `<a href="${htmlEscape(device.imageSource)}">${htmlEscape(device.imageCredit || 'Image source')}</a>` : htmlEscape(device.imageCredit)} ${device.imageLicense ? `<a href="${htmlEscape(device.imageLicense)}">Image licence</a>` : ''}</figcaption></figure>` : ''}
         <dl>
 ${specs.map(([label, value]) => `            <dt>${htmlEscape(label)}</dt><dd>${htmlEscape(value)}</dd>`).join('\n')}
         </dl>
-        ${detail?.description ? `<p>${htmlEscape(detail.description)}</p>` : ''}
+        ${device.recommendation ? `<h2>Playing tip</h2><p>${htmlEscape(device.recommendation)}</p>` : ''}
+        ${device.productLink ? `<p><a href="${htmlEscape(device.productLink)}">Product details</a></p>` : ''}
+        ${device.referenceLink ? `<p><a href="${htmlEscape(device.referenceLink)}">Model reference</a></p>` : ''}
+        ${device.amazonAffiliateLink ? `<p><a href="${htmlEscape(device.amazonAffiliateLink)}" rel="sponsored noopener">${htmlEscape(device.amazonLabel)}</a></p>
+        <p><small>As an Amazon Associate I earn from qualifying purchases.</small></p>` : ''}
 ${guideNavigation(device.url)}`;
     writePage(device.url.slice(1), standalonePage(metadata, body));
 }

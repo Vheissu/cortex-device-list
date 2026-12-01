@@ -1,0 +1,1390 @@
+{
+  "Bogner® Shiva® 20th Anniversary": {
+    "recommendation": "Play a clean chord with a firm attack. If you want more bite, put a low-gain boost in front and compare at the same output level.",
+    "image": "amp-1.jpg",
+    "imageCaption": "Bogner Shiva 20th Anniversary",
+    "imageCredit": "Bogner Amplification"
+  },
+  "Marshall® JCM800®": {
+    "recommendation": "Start with moderate preamp gain and a British 4×12. For tighter palm mutes, keep the amp bass modest and try a mid-boost overdrive in front.",
+    "image": "amp-2.jpg",
+    "imageCaption": "Marshall JCM800 2203",
+    "imageCredit": "Marshall Amplification"
+  },
+  "Marshall® JCM900® 4100": {
+    "recommendation": "Keep the clean and lead sounds on separate scenes. Match their output levels with chords before adding a lead boost.",
+    "image": "amp-3.jpg",
+    "imageCaption": "Marshall JCM900 4100",
+    "imageCredit": "Marshall Amplification"
+  },
+  "Marshall® Super Lead 100®": {
+    "recommendation": "Compare Bright and Normal at the same level. The Patch model is a good starting point when you want the linked-input blend in one block.",
+    "image": "amp-5.jpg",
+    "imageCaption": "Marshall Super Lead 100"
+  },
+  "Marshall® Lead 50®": {
+    "recommendation": "Start with Normal for bright single coils and Bright for darker humbuckers. A Greenback-style 4×12 is a useful first cab.",
+    "image": "hardware/amps/plexi50.webp",
+    "imageCaption": "Marshall JMP 50 model 1987",
+    "imageSource": "https://folkwaymusic.com/vintage-instruments/item/id.4270?srsltid=AfmBOoojssh8YcHNA7CW0gw5n57AeLZEjkkZmh85J5hYX3BOmWCZnx1_",
+    "imageCredit": "folkwaymusic.com"
+  },
+  "Marshall® JTM 45®": {
+    "recommendation": "Let the amp just break up on hard-picked chords, then roll back the guitar volume for cleaner rhythm. Start with a low-wattage British speaker in the cab block.",
+    "image": "amp-11.jpg",
+    "imageCaption": "Marshall JTM45"
+  },
+  "Marshall® Silver Jubilee®": {
+    "recommendation": "Match the lead and rhythm sounds at the output before you compare them. Lead Clip is a good starting point if you want more compression under the pick.",
+    "image": "amp-14.jpg",
+    "imageCaption": "Marshall Silver Jubilee 2555 series"
+  },
+  "Marshall® Silver Jubilee 2555®": {
+    "recommendation": "Use this after a preamp and before the cab. Keep the same preamp and cab when comparing with another power stage.",
+    "image": "amp-14.jpg",
+    "imageCaption": "Marshall Silver Jubilee head, shown for its captured power stage"
+  },
+  "Marshall® Silver Jubilee® 2555 Clean": {
+    "recommendation": "Match the lead and rhythm sounds at the output before you compare them. Lead Clip is a good starting point if you want more compression under the pick.",
+    "image": "amp-14.jpg",
+    "imageCaption": "Marshall Silver Jubilee 2555 series"
+  },
+  "Marshall® Silver Jubilee® 2555 Lead": {
+    "recommendation": "Match the lead and rhythm sounds at the output before you compare them. Lead Clip is a good starting point if you want more compression under the pick.",
+    "image": "amp-14.jpg",
+    "imageCaption": "Marshall Silver Jubilee 2555 series"
+  },
+  "Marshall® Silver Jubilee® 2555 Rhythm": {
+    "recommendation": "Match the lead and rhythm sounds at the output before you compare them. Lead Clip is a good starting point if you want more compression under the pick.",
+    "image": "amp-14.jpg",
+    "imageCaption": "Marshall Silver Jubilee 2555 series"
+  },
+  "Mesa® Boogie® Lone Star®": {
+    "recommendation": "Start with the 100 W Normal clean model for headroom. Compare the 50 W Tweed variant with the same cab for a softer feel.",
+    "image": "amp-16.jpg",
+    "imageCaption": "Mesa/Boogie Lone Star"
+  },
+  "Morgan® SW50®": {
+    "recommendation": "Set the amp clean and put your drives before it. Try an open-back 1×12 and check the top end with your brightest pickup.",
+    "image": "amp-24.jpg",
+    "imageCaption": "Morgan SW50"
+  },
+  "Mesa® Boogie® Dual Rectifier®": {
+    "recommendation": "Use Modern for a firm attack and Vintage for a rounder midrange. Keep the cab and output level fixed for that comparison.",
+    "image": "amp-25.jpg",
+    "imageCaption": "Mesa/Boogie Dual Rectifier"
+  },
+  "Mesa® Boogie® JP2C®": {
+    "recommendation": "Channel 1 is the clean starting point. Compare channels 2 and 3 through the same closed-back 4×12 and back off the bass if fast runs blur.",
+    "image": "amp-42357987.jpg",
+    "imageCaption": "Mesa/Boogie JP-2C"
+  },
+  "Mesa Boogie® JP2C® Channels 1-3": {
+    "recommendation": "Channel 1 is the clean starting point. Compare channels 2 and 3 through the same closed-back 4×12 and back off the bass if fast runs blur.",
+    "image": "amp-42357987.jpg",
+    "imageCaption": "Mesa/Boogie JP-2C"
+  },
+  "Mesa Boogie® JP2C® Ch1": {
+    "recommendation": "Start with the clean channel into a 1×12. Put overdrive in front if you need a second, dirtier scene.",
+    "image": "amp-42357987.jpg",
+    "imageCaption": "Mesa/Boogie JP-2C"
+  },
+  "Mesa Boogie® JP2C® Ch2": {
+    "recommendation": "Try channel 2 with a closed-back 4×12 for rhythm. Pull back the bass if fast runs blur.",
+    "image": "amp-42357987.jpg",
+    "imageCaption": "Mesa/Boogie JP-2C"
+  },
+  "Mesa Boogie® JP2C® Ch3": {
+    "recommendation": "Try channel 3 through the same cab as channel 2. Match the levels before you decide which channel should carry the lead.",
+    "image": "amp-42357987.jpg",
+    "imageCaption": "Mesa/Boogie JP-2C"
+  },
+  "Mesa® Boogie® Trem-O-Verb®": {
+    "recommendation": "Keep the same cab and output level when comparing Orange and Red. Try the Orange model for an open rhythm sound and Red for a denser drive.",
+    "image": "mesa-boogie-dual-rectifier-trem-o-verb-head-m.jpg",
+    "imageCaption": "Mesa/Boogie Dual Rectifier Trem-O-Verb"
+  },
+  "Mesa Boogie® Trem-O-Verb® Orange Clean": {
+    "recommendation": "Use the Orange Clean capture as a pedal platform and set its output first. Keep the same IR when comparing with another Trem-O-Verb capture.",
+    "image": "mesa-boogie-dual-rectifier-trem-o-verb-head-m.jpg",
+    "imageCaption": "Mesa/Boogie Dual Rectifier Trem-O-Verb"
+  },
+  "Mesa Boogie® Trem-O-Verb® Orange Vintage": {
+    "recommendation": "Try a V30-style 2×12 for a rounded crunch. Pick lightly and roll back the guitar volume to hear the softer end of the capture.",
+    "image": "mesa-boogie-dual-rectifier-trem-o-verb-head-m.jpg",
+    "imageCaption": "Mesa/Boogie Dual Rectifier Trem-O-Verb"
+  },
+  "Mesa Boogie® Trem-O-Verb® Red Blues": {
+    "recommendation": "Try a lightly driven Red Blues setting with a British 2×12. Leave some room for the pick attack before stacking a boost.",
+    "image": "mesa-boogie-dual-rectifier-trem-o-verb-head-m.jpg",
+    "imageCaption": "Mesa/Boogie Dual Rectifier Trem-O-Verb"
+  },
+  "Mesa Boogie® Trem-O-Verb® Red Modern": {
+    "recommendation": "Use Red Modern and a closed-back 4×12 for low-tuned rhythm. Back off the capture level before comparing the other modes.",
+    "image": "mesa-boogie-dual-rectifier-trem-o-verb-head-m.jpg",
+    "imageCaption": "Mesa/Boogie Dual Rectifier Trem-O-Verb"
+  },
+  "Diezel® VH4®": {
+    "recommendation": "Start with channel 3 for defined heavy rhythm or channel 4 for more sustain on leads. An off-axis mic is an easy way to tame a sharp 4×12 IR.",
+    "image": "diezel-vh4.jpeg",
+    "imageCaption": "Diezel VH4"
+  },
+  "Diezel® VH4® Ch1": {
+    "recommendation": "Start with channel 3 for defined heavy rhythm or channel 4 for more sustain on leads. An off-axis mic is an easy way to tame a sharp 4×12 IR.",
+    "image": "diezel-vh4.jpeg",
+    "imageCaption": "Diezel VH4"
+  },
+  "Diezel® VH4® Ch2": {
+    "recommendation": "Start with channel 3 for defined heavy rhythm or channel 4 for more sustain on leads. An off-axis mic is an easy way to tame a sharp 4×12 IR.",
+    "image": "diezel-vh4.jpeg",
+    "imageCaption": "Diezel VH4"
+  },
+  "Diezel® VH4® Ch3": {
+    "recommendation": "Start with channel 3 for defined heavy rhythm or channel 4 for more sustain on leads. An off-axis mic is an easy way to tame a sharp 4×12 IR.",
+    "image": "diezel-vh4.jpeg",
+    "imageCaption": "Diezel VH4"
+  },
+  "Diezel® VH4® Ch4": {
+    "recommendation": "Start with channel 3 for defined heavy rhythm or channel 4 for more sustain on leads. An off-axis mic is an easy way to tame a sharp 4×12 IR.",
+    "image": "diezel-vh4.jpeg",
+    "imageCaption": "Diezel VH4"
+  },
+  "EVH® 5150 III®S EL34": {
+    "recommendation": "Start with Blue for rhythm and compare Red at the same volume for leads. If the bottom end piles up, lower the gain before adding a gate.",
+    "image": "evh-iii-5150.jpeg",
+    "imageCaption": "EVH 5150III 100W EL34"
+  },
+  "EVH® 5150 III® 100S® 6L6": {
+    "recommendation": "Try Blue for double-tracked rhythm and Red for single-note parts. A closed-back 4×12 keeps the comparison focused on the two channels.",
+    "image": "evh-5150-iii-6l6.jpeg",
+    "imageCaption": "EVH 5150III 100S 6L6"
+  },
+  "Friedman® HBE100®": {
+    "recommendation": "Use the Rhythm model with a British 4×12 for crunchy chords. Try Lead with less gain than you expect and let the extra sustain do the work.",
+    "image": "friedman-hbe100.jpeg",
+    "imageCaption": "Friedman HBE100"
+  },
+  "Peavey® 6505®": {
+    "recommendation": "Start with the Rhythm channel and a closed-back 4×12 for tracking. The Lead channel is useful when you need notes to hang on longer.",
+    "image": "hardware/amps/6505.webp",
+    "imageCaption": "Peavey 6505 1992 Original reissue",
+    "imageSource": "https://www.guitarcenter.com/Peavey/6505-1992-Original-120W-Tube-Guitar-Amp-Head-Black-1500000387357.gc",
+    "imageCredit": "guitarcenter.com",
+    "productLink": "https://peavey.com/products/6505-1992-original-guitar-amp-head"
+  },
+  "Roland® Jazz Chorus 120®": {
+    "recommendation": "Keep the amp clean and put stereo chorus after the cab. Check the preset in mono if it will also go to a single PA channel.",
+    "image": "hardware/cabs/roland-jc120.webp",
+    "imageCaption": "Roland JC-120 Jazz Chorus",
+    "productLink": "https://www.roland.com/au/products/jc-120/",
+    "asin": "B010TWNTZG",
+    "amazonProduct": "Roland JC-120",
+    "imageSource": "https://www.roland.com/au/products/jc-120/",
+    "imageCredit": "Roland"
+  },
+  "Vox® AC15®": {
+    "recommendation": "Top Boost is a good starting point for jangly rhythm. Try the Normal model if the same cab sounds too sharp with a bridge pickup.",
+    "image": "vox-ac15.jpeg",
+    "imageCaption": "Vox AC15 Custom",
+    "productLink": "https://voxamps.com/product/ac15-custom/",
+    "asin": "B0038MTH8S",
+    "amazonProduct": "Vox AC15C1 combo"
+  },
+  "Vox® AC30®": {
+    "recommendation": "Pair Top Boost with an Alnico 2×12 for bright chord work. Move the virtual mic away from the dust cap if the top end sticks out.",
+    "image": "vox-ac30.jpeg",
+    "imageCaption": "Vox AC30 Custom",
+    "productLink": "https://voxamps.com/product/ac30-custom/"
+  },
+  "Fender® Deluxe Reverb ‘64 Vintage®": {
+    "recommendation": "Try an open-back 1×12 and add a short spring reverb after the cab. Listen for the point where a hard strum starts to break up.",
+    "image": "hardware/amps/blackface64.webp",
+    "imageCaption": "1964 Fender Deluxe Reverb",
+    "imageSource": "https://themusicemporium.com/products/fender-deluxe-reverb-1964",
+    "imageCredit": "themusicemporium.com"
+  },
+  "Fender® Deluxe Reverb ‘65 Reissue®": {
+    "recommendation": "An open-back 1×12 and a little spring reverb give you a straightforward clean preset. Add low-gain drive in front when you want more sustain.",
+    "image": "fender-blackface-deluxe-reverb.jpeg",
+    "imageCaption": "Fender ’65 Deluxe Reverb reissue",
+    "productLink": "https://www.fender.com/products/65-deluxe-reverb"
+  },
+  "Fender® Super Reverb® '65": {
+    "recommendation": "Try a 4×10 to keep the low strings firm when you dig in. Add tremolo after the amp if you want the volume to pulse without driving the input harder.",
+    "image": "fender-super-reverb-65.jpeg",
+    "imageCaption": "Fender ’65 Super Reverb"
+  },
+  "Fender® Blackface Princeton Reverb®": {
+    "recommendation": "Start with a 1×10 for small-combo bite. Push the amp just into breakup and use the guitar volume to clean it up.",
+    "image": "fender-princeton-reverb.jpeg",
+    "imageCaption": "Fender ’65 Princeton Reverb reissue, shown for the blackface family"
+  },
+  "Fender® Twin Reverb®": {
+    "recommendation": "Use an open-back 2×12 for a clean pedal platform. Get your drive sound from a block in front if you want to keep the amp itself clean.",
+    "image": "fender-twin-reverb.jpeg",
+    "imageCaption": "Fender ’65 Twin Reverb"
+  },
+  "Fender® Bassman® Tweed": {
+    "recommendation": "A tweed-style 4×10 is a good first cab. Compare the patched inputs for a fuller sound before reaching for another EQ block.",
+    "image": "fender-bassman-tweed.jpeg",
+    "imageCaption": "Fender ’59 Bassman LTD, tweed reissue"
+  },
+  "Hiwatt® DR103®": {
+    "recommendation": "Try the Normal input for clean pedal sounds and Bright when chords need more cut. A Fane-style 4×12 is a useful starting point.",
+    "image": "hiwatt-dr103.jpeg",
+    "imageCaption": "Hiwatt Custom 100 DR103"
+  },
+  "Ampeg® Heritage® B15N®": {
+    "recommendation": "Start with a 1×15 and soft fingerstyle for rounded bass. Match the four variants at the same volume before comparing their attack.",
+    "image": "ampeg-b15n.jpg",
+    "imageCaption": "Ampeg Heritage B-15N",
+    "imageCredit": "Ampeg"
+  },
+  "Ampeg® Heritage® SVT-CL®": {
+    "recommendation": "Try an 8×10 and bring some midrange back if the bass disappears under guitars. For the RAT chain, blend in a clean bass path if the low notes thin out.",
+    "image": "ampeg-svtcl.jpg",
+    "imageCaption": "Ampeg SVT-CL (SVT Classic)",
+    "productLink": "https://ampeg.com/products/classic/heads.html"
+  },
+  "Ampeg® SVT Classic®": {
+    "recommendation": "Start with an 8×10 and leave some midrange in if the bass disappears under guitars.",
+    "image": "ampeg-svtcl.jpg",
+    "imageCaption": "Ampeg SVT-CL (SVT Classic)",
+    "productLink": "https://ampeg.com/products/classic/heads.html"
+  },
+  "ProCo® Rat® + Ampeg® SVT Classic®": {
+    "recommendation": "Blend in a parallel clean bass path if the RAT brings out the top end at the expense of the lowest notes.",
+    "image": "ampeg-svtcl.jpg",
+    "imageCaption": "Ampeg SVT-CL, one component of the RAT + SVT Classic chain",
+    "productLink": "https://ampeg.com/products/classic/heads.html",
+    "asin": "B0002MSQVQ",
+    "amazonProduct": "Pro Co RAT2 distortion pedal"
+  },
+  "Marshall® Super Bass® 50": {
+    "recommendation": "Start with Normal and a bass 4×12. Play with the bass guitar volume just below full if you want the attack to stay clean.",
+    "image": "hardware/amps/superbass50.webp",
+    "imageCaption": "Marshall 1986 Super Bass 50",
+    "imageSource": "https://www.vintage-guitar.de/detailsvintage_2348_Marshall-Model-1986.html",
+    "imageCredit": "vintage-guitar.de"
+  },
+  "Mesa® Boogie® Bass 400+®": {
+    "recommendation": "Try the two channels through the same bass 4×10. Set the amp and cab levels for hard notes first, then add saturation to taste.",
+    "image": "mesa-boogie-400.jpeg",
+    "imageCaption": "Mesa/Boogie Bass 400+"
+  },
+  "Gallien Krueger® 800RB®": {
+    "recommendation": "Start with a bass 4×10 for a clear pick attack. If the notes click too hard, soften the cab or bring the high mids down a little.",
+    "image": "gallien-krueger.jpeg",
+    "imageCaption": "Gallien-Krueger 800RB"
+  },
+  "Hiwatt® DR103® Mod": {
+    "recommendation": "Use the Normal model and a bass cab for the first pass. Try Bright if you need more string definition, then match the output level between them.",
+    "image": "hiwatt-dr103.jpeg",
+    "imageCaption": "Stock Hiwatt DR103 shown for the modified bass model"
+  },
+  "Bogner® Uberschall® Rev. Blue": {
+    "recommendation": "Pair the lead sound with a closed-back 4×12 for low tunings. Trim the bottom end before the amp if palm mutes are crowding the kick.",
+    "image": "bogner-uberschall-revision-blue.jpg",
+    "imageCaption": "Bogner Überschall Rev. Blue"
+  },
+  "Bogner® Überschall®": {
+    "recommendation": "Pair the lead sound with a closed-back 4×12 for low tunings. Trim the bottom end before the amp if palm mutes are crowding the kick.",
+    "image": "bogner-uberschall-revision-blue.jpg",
+    "imageCaption": "Bogner Überschall Rev. Blue"
+  },
+  "Diezel® Herbert®": {
+    "recommendation": "Channel 2 is a useful starting point for heavy rhythm. If you audition the 6550 power-amp capture, put it after a preamp and before your cab.",
+    "image": "diezel-herbert.webp",
+    "imageCaption": "Diezel Herbert"
+  },
+  "Diezel® Herbert® 6550® Power Amp": {
+    "recommendation": "Put this after a preamp and before a cab. Match the output against another power-stage capture to compare what the 6550 stage adds.",
+    "image": "diezel-herbert.webp",
+    "imageCaption": "Diezel Herbert head, shown for its captured 6550 power stage"
+  },
+  "Fender® High Power Tweed Twin 5F8-A®": {
+    "recommendation": "Try an open-back 2×12 and dial the gain up until a harder pick attack breaks up. Compare the Bright and Normal models before boosting treble.",
+    "image": "fender-high-powered-tweed.jpeg",
+    "imageCaption": "Fender ’57 Custom Twin, 5F8-A reissue"
+  },
+  "Victory Amps® Kraken® Ch1": {
+    "recommendation": "Use channel 1 for mid-forward crunch and channel 2 for a more saturated riff sound. Keep the cab setting fixed when you switch.",
+    "image": "victory-the-kraken.jpg",
+    "imageCaption": "Victory VX The Kraken"
+  },
+  "Victory Amps® Kraken® Ch2": {
+    "recommendation": "Use channel 1 for mid-forward crunch and channel 2 for a more saturated riff sound. Keep the cab setting fixed when you switch.",
+    "image": "victory-the-kraken.jpg",
+    "imageCaption": "Victory VX The Kraken"
+  },
+  "Matchless Amplifiers® DC30® Ch1": {
+    "recommendation": "Try the two channels with the same Alnico 2×12. Lower the amp gain for open chords and put a small boost in front for leads.",
+    "image": "matchless-dc30.jpg",
+    "imageCaption": "Matchless DC-30"
+  },
+  "Matchless Amplifiers® DC30® Ch2": {
+    "recommendation": "Try the two channels with the same Alnico 2×12. Lower the amp gain for open chords and put a small boost in front for leads.",
+    "image": "matchless-dc30.jpg",
+    "imageCaption": "Matchless DC-30"
+  },
+  "Matchless Amplifiers® Chieftain®": {
+    "recommendation": "Pair this with an open-back 2×12. Set the gain so a light touch stays clean and hard strums get some edge.",
+    "image": "matchless-chieftain.jpeg",
+    "imageCaption": "Matchless Chieftain"
+  },
+  "Matchless® Chieftain®": {
+    "recommendation": "Pair this with an open-back 2×12. Set the gain so a light touch stays clean and hard strums get some edge.",
+    "image": "matchless-chieftain.jpeg",
+    "imageCaption": "Matchless Chieftain"
+  },
+  "Dumble® Overdrive Special®": {
+    "recommendation": "Set the gain low for touch-sensitive rhythm and try a 1×12 with some upper-mid presence. Bring up the output only after the gain feels right.",
+    "image": "hardware/amps/dumble.webp",
+    "imageCaption": "Dumble Overdrive Special reissue",
+    "imageSource": "https://dumble.com/products/asset-pack-102633373698-example-product-3",
+    "imageCredit": "Dumble Preservation Society",
+    "productLink": "https://dumble.com/products/asset-pack-102633373698-example-product-3"
+  },
+  "Overdrive Special® by Dumble®": {
+    "recommendation": "Set the gain low for touch-sensitive rhythm and try a 1×12 with some upper-mid presence. Bring up the output only after the gain feels right.",
+    "image": "hardware/amps/dumble.webp",
+    "imageCaption": "Dumble Overdrive Special reissue",
+    "imageSource": "https://dumble.com/products/asset-pack-102633373698-example-product-3",
+    "imageCredit": "Dumble Preservation Society",
+    "productLink": "https://dumble.com/products/asset-pack-102633373698-example-product-3"
+  },
+  "Bogner® Fish® + Mesa® Boogie® Stereo Simul-Class® 2:Ninety®": {
+    "recommendation": "The capture already represents the Fish and 2:Ninety pairing. If it’s direct, add your cab after it.",
+    "image": "hardware/amps/fish.webp",
+    "imageCaption": "Bogner Fish preamp, one component of the Fish + 2:Ninety chain",
+    "imageSource": "https://www.sweetwater.com/store/detail/Fish--bogner-fish",
+    "imageCredit": "sweetwater.com"
+  },
+  "Bogner® Fish®": {
+    "recommendation": "Put this standalone preamp capture before a power-amp block and cab. Start with a closed-back 4×12 for crunchy rhythm.",
+    "image": "hardware/amps/fish.webp",
+    "imageCaption": "Bogner Fish preamp",
+    "imageSource": "https://www.sweetwater.com/store/detail/Fish--bogner-fish",
+    "imageCredit": "sweetwater.com"
+  },
+  "Carvin® X100B® Series IV": {
+    "recommendation": "Try a clean capture for pedals or a driven setting for clear 1980s-style rhythm. Keep any further EQ gentle until you hear the cab.",
+    "image": "hardware/amps/carvin.webp",
+    "imageCaption": "Carvin X100B Series IV",
+    "imageSource": "https://www.musicradar.com/news/guitars/carvin-re-issues-x-100b-tube-amp-130697",
+    "imageCredit": "Carvin Audio via MusicRadar",
+    "productLink": "https://carvinaudio.com/pages/archive-xb412-100w-half-stack-amplifier"
+  },
+  "Custom Audio Amplifier® 3+SE® + Mesa® Boogie® Stereo Simul-Class® 2:Ninety®": {
+    "recommendation": "The capture combines the preamp and power amp. If it’s direct, place a cab block after it.",
+    "image": "hardware/amps/cae.webp",
+    "imageCaption": "Custom Audio Amplifiers 3+ SE preamp, one component of the 3+ SE + 2:Ninety chain",
+    "imageSource": "https://forum.fractalaudio.com/threads/cae-3-se-channel-reference-amplifier.181094/",
+    "imageCredit": "Custom Audio Electronics",
+    "productLink": "https://customaudioelectronics.com/products?prod_id=22&view=product"
+  },
+  "Custom Audio Amplifier® 3+SE®": {
+    "recommendation": "Put the standalone preamp before a power-amp stage and cab. Audition it against the combined 3+ SE + 2:Ninety capture.",
+    "image": "hardware/amps/cae.webp",
+    "imageCaption": "Custom Audio Amplifiers 3+ SE preamp",
+    "imageSource": "https://forum.fractalaudio.com/threads/cae-3-se-channel-reference-amplifier.181094/",
+    "imageCredit": "Custom Audio Electronics",
+    "productLink": "https://customaudioelectronics.com/products?prod_id=22&view=product"
+  },
+  "Cornford® Hellcat®": {
+    "recommendation": "Use a British 2×12 for mid-forward crunch. Roll back the guitar volume on a driven variation when you need the chords to open up.",
+    "image": "hardware/amps/cornford.webp",
+    "imageCaption": "Cornford Hellcat",
+    "imageSource": "https://www.themusiczoo.com/products/cornford-hellcat-head-and-2x12-cabinet-local-pickup-only",
+    "imageCredit": "themusiczoo.com"
+  },
+  "ENGL® Inferno® Marty Friedman Signature": {
+    "recommendation": "Start with a tight 4×12 and pull back the gain if alternate-picked runs lose definition.",
+    "image": "hardware/amps/inferno.webp",
+    "imageCaption": "ENGL Marty Friedman Inferno E766",
+    "imageSource": "https://www.engl-usa.com/products",
+    "imageCredit": "ENGL Amplifiers",
+    "productLink": "https://www.engl-usa.com/products"
+  },
+  "ENGL® Powerball® Mark I": {
+    "recommendation": "Audition with a closed-back 4×12 and a low-tuned guitar. Cut a little bass before the capture if palm mutes jump out too far.",
+    "image": "hardware/amps/powerball.webp",
+    "imageCaption": "ENGL Powerball E645, original model",
+    "imageSource": "https://equipboard.com/items/engl-e645-powerball-head",
+    "imageCredit": "equipboard.com"
+  },
+  "ENGL® Ritchie Blackmore Signature 100®": {
+    "recommendation": "Try a British 4×12 for hard rock rhythm and leave the upper mids intact so picked runs still cut.",
+    "image": "hardware/amps/blackmore.webp",
+    "imageCaption": "ENGL E650 Ritchie Blackmore Signature",
+    "imageSource": "https://www.manualslib.com/manual/588730/Engl-Ritchie-Blackmore-Signature.html",
+    "imageCredit": "ENGL Amplifiers via ManualsLib"
+  },
+  "Fender® Princeton® 65": {
+    "recommendation": "Start with a 1×10 and a touch of spring reverb for clean rhythm. Check whether your capture already includes a cabinet before adding an IR.",
+    "image": "fender-princeton-reverb.jpeg",
+    "imageCaption": "Fender ’65 Princeton Reverb reissue",
+    "productLink": "https://au.fender.com/products/65-princeton-reverb"
+  },
+  "Fryette® SigX®": {
+    "recommendation": "Try the capture without a front-end boost first. A darker 4×12 leaves room for the upper-mid bite on riffs.",
+    "image": "hardware/amps/fryette-sigx.webp",
+    "imageCaption": "Fryette Sig:X",
+    "imageSource": "https://equipboard.com/items/fryette-sig-x",
+    "imageCredit": "equipboard.com"
+  },
+  "Komet® 60": {
+    "recommendation": "Pick a capture close to breakup and control the dirt from the guitar. A Greenback-style cab takes some edge off hard strums.",
+    "image": "hardware/amps/komet.webp",
+    "imageCaption": "Komet 60",
+    "imageSource": "https://www.chicagomusicexchange.com/products/komet-60-amp-head-1643759?srsltid=AfmBOoradhIIHhDHXk4S17rnEjkyh8yv9q35oJuGzXVJYVvExZGQYsvY",
+    "imageCredit": "chicagomusicexchange.com"
+  },
+  "Krank® Rev1": {
+    "recommendation": "Start with a closed-back 4×12 and minimal drive in front. Try a darker mic position if the pick attack is taking over.",
+    "image": "hardware/amps/krank.webp",
+    "imageCaption": "Krank Revolution Series 1",
+    "imageSource": "https://demontstore.com/krank-revolution-series-1-original-tube-amp-head-w-footswitch/",
+    "imageCredit": "demontstore.com"
+  },
+  "Mesa® Boogie® Mark IIC+®": {
+    "recommendation": "Try the lead sound with a V30-style 4×12. Keep the lower mids present for leads and make room for the bass when tracking rhythm.",
+    "image": "hardware/amps/mark-iic.webp",
+    "imageCaption": "Mesa/Boogie Mark IIC+",
+    "imageSource": "https://www.guitarworld.com/features/mesa-boogie-mark-iic-1984-1985",
+    "imageCredit": "guitarworld.com"
+  },
+  "Mesa® Boogie® Quad Preamp® + Mesa® Boogie® Stereo Simul-Class® 2:Ninety®": {
+    "recommendation": "The capture combines the Quad and 2:Ninety. If it’s a direct amp capture, add a 4×12 after it and skip a second power-amp stage.",
+    "image": "hardware/amps/mesa-quad.webp",
+    "imageCaption": "Mesa/Boogie Quad Preamp, one component of the Quad + 2:Ninety chain",
+    "imageSource": "https://equipboard.com/items/mesa-boogie-quad-preamp",
+    "imageCredit": "equipboard.com"
+  },
+  "Mesa® Boogie® Studio Preamp® + Mesa® Boogie® Stereo Simul-Class® 2:Ninety®": {
+    "recommendation": "Try it with a 1×12 for lead or a closed-back 4×12 for tighter rhythm. Check whether the capture already includes a cab before adding one.",
+    "image": "hardware/amps/mesa-studio.webp",
+    "imageCaption": "Mesa/Boogie Studio Preamp, one component of the Studio + 2:Ninety chain",
+    "imageSource": "https://www.guitar-auctions.co.uk/sale/245/834/Mesa-Boogie-Studio-Preamp-rack-unit-upon-a-rack-stand-on-wheels",
+    "imageCredit": "guitar-auctions.co.uk"
+  },
+  "Mesa® Boogie® Triaxis® + Mesa® Boogie® Stereo Simul-Class® 2:Ninety®": {
+    "recommendation": "The capture includes the TriAxis and 2:Ninety. Compare it with the standalone preamp through the same cab.",
+    "image": "hardware/amps/triaxis.webp",
+    "imageCaption": "Mesa/Boogie TriAxis preamp, one component of the TriAxis + 2:Ninety chain",
+    "imageSource": "https://domguitar.ru/mesaboogietriaxispre-amp.html",
+    "imageCredit": "domguitar.ru"
+  },
+  "Mesa® Boogie® Triaxis®": {
+    "recommendation": "Put this preamp-only capture before a power-amp stage and cab. Compare with the combined TriAxis + 2:Ninety capture at the same level.",
+    "image": "hardware/amps/triaxis.webp",
+    "imageCaption": "Mesa/Boogie TriAxis preamp",
+    "imageSource": "https://domguitar.ru/mesaboogietriaxispre-amp.html",
+    "imageCredit": "domguitar.ru"
+  },
+  "Mesa® Boogie® Mark III Red Stripe®": {
+    "recommendation": "A V30-style 4×12 makes a good first match for heavy rhythm. Use less bass before the capture if fast low notes blur.",
+    "image": "hardware/amps/mark-iii.webp",
+    "imageCaption": "Mesa/Boogie Mark III Red Stripe",
+    "imageSource": "https://altitudeguitar.com/products/mesa-boogie-mark-iii-red-stripe-amplifier-head",
+    "imageCredit": "altitudeguitar.com"
+  },
+  "Orange® Rocker® 30": {
+    "recommendation": "Try with an Orange-style 2×12 to hear the midrange. Leave some gain in reserve if you’ll stack a fuzz in front.",
+    "image": "hardware/amps/rocker30.webp",
+    "imageCaption": "Orange Rocker 30",
+    "imageSource": "https://www.chicagomusicexchange.com/products/orange-rocker-30-head-1844628",
+    "imageCredit": "chicagomusicexchange.com"
+  },
+  "Orange® Rockerverb® 100 MK3": {
+    "recommendation": "Start with a V30-style 4×12 for thick rhythm guitar. Keep the upper mids audible once the full band comes in.",
+    "image": "hardware/amps/rockerverb100.webp",
+    "imageCaption": "Orange Rockerverb 100 MKIII",
+    "imageSource": "https://www.sweetwater.com/store/detail/Rockerv1003H--orange-rockerverb-100-mkiii-100-watt-2-channel-tube-head",
+    "imageCredit": "sweetwater.com",
+    "asin": "B00WAK17SM",
+    "amazonProduct": "Orange Rockerverb 100 MKIII"
+  },
+  "Orange® Thunderverb® 50": {
+    "recommendation": "Try it with a closed-back 4×12 for slow, low riffs. Bring the lows down after the cab if they swallow the bass guitar.",
+    "image": "hardware/amps/thunderverb50.webp",
+    "imageCaption": "Orange Thunderverb 50",
+    "imageSource": "https://www.sweetwater.com/store/detail/Thunderv50H--orange-thunderverb-50-50-watt-2-channel-tube-head-with-attenuator-orange",
+    "imageCredit": "sweetwater.com"
+  },
+  "Paul Reed Smith® MT15": {
+    "recommendation": "Try a closed-back 2×12 for modern rock. Compare captures with the output matched and keep the one that preserves your pick attack.",
+    "image": "hardware/amps/mt15.webp",
+    "imageCaption": "PRS MT 15 Mark Tremonti",
+    "imageSource": "https://www.guitarworld.com/gear/review-prs-mark-tremonti-mt-15-head",
+    "imageCredit": "guitarworld.com"
+  },
+  "Peavey® 5150® Signature": {
+    "recommendation": "Start with a 4×12 and less gain than you’d use playing alone. It leaves space for a second rhythm track.",
+    "image": "hardware/amps/5150.webp",
+    "imageCaption": "Peavey 5150 Signature",
+    "imageSource": "https://www.gopce.com/catalog/peavey-5150-signature-head",
+    "imageCredit": "gopce.com"
+  },
+  "Victory® Sheriff® 22": {
+    "recommendation": "A Greenback-style 2×12 is a good place to start for open chords. Put a short room reverb after the cab if the preset feels too dry.",
+    "image": "hardware/amps/sheriff22.webp",
+    "imageCaption": "Victory Sheriff 22",
+    "imageSource": "https://www.chicagomusicexchange.com/products/victory-the-sheriff-22-compact-head-1247376",
+    "imageCredit": "chicagomusicexchange.com"
+  },
+  "Victory® Super Kraken®": {
+    "recommendation": "Try a tight 4×12 for low-tuned rhythm. Match output levels when comparing gain settings so a louder capture doesn’t win by default.",
+    "image": "hardware/amps/super-kraken.webp",
+    "imageCaption": "Victory VX100 Super Kraken",
+    "imageSource": "https://www.andertons.co.uk/browse/brands/victory-amplifiers/",
+    "imageCredit": "andertons.co.uk"
+  },
+  "ADA® MP1® Preamp": {
+    "recommendation": "Place it before a power-amp block and cab for a rack-style rig. Add chorus after the cab for a wide clean.",
+    "image": "hardware/amps/ada-mp1.webp",
+    "imageCaption": "ADA MP-1 preamp",
+    "imageSource": "https://www.hybridguitars.com/item.php?code=839",
+    "imageCredit": "hybridguitars.com"
+  },
+  "BBE® Sonic Stomp Sonic Maximizer®": {
+    "recommendation": "Set it at unity gain first. Compare with bypass while the whole mix plays, especially if the added bass and treble sound impressive in isolation.",
+    "image": "hardware/amps/sonic-stomp.webp",
+    "imageCaption": "BBE Sonic Stomp Sonic Maximizer",
+    "imageSource": "https://www.guitarcenter.com/BBE/Sonic-Stomp-Sonic-Maximizer-Guitar-Effects-Pedal-1273887990734.gc",
+    "imageCredit": "guitarcenter.com"
+  },
+  "Bogner® Ecstasy Blue®": {
+    "recommendation": "Set this in front of a clean amp to hear the pedal’s crunch clearly. Compare at the same volume and keep the lower-gain capture for stacked drives.",
+    "image": "hardware/amps/ecstasy-blue.webp",
+    "imageCaption": "Bogner Ecstasy Blue",
+    "imageSource": "https://www.chicagomusicexchange.com/products/bogner-ecstasy-blue-overdrive-pedal-9605",
+    "imageCredit": "chicagomusicexchange.com"
+  },
+  "Ibanez® Sonic Distortion 9®": {
+    "recommendation": "A clean amp makes the pedal’s attack easy to hear. Try post-drive EQ if the top end is sharp and the bass needs to stay intact.",
+    "image": "hardware/amps/sd9.webp",
+    "imageCaption": "Ibanez SD9 Sonic Distortion",
+    "imageSource": "https://equipboard.com/items/ibanez-sd9-sonic-distortion",
+    "imageCredit": "equipboard.com"
+  },
+  "Ibanez® Tube Screamer 9®": {
+    "recommendation": "Put it before a driven amp to trim lows and push mids on palm mutes. Match the output to bypass if you’re using it for light overdrive on a clean amp.",
+    "image": "hardware/amps/ts9.webp",
+    "imageCaption": "Ibanez TS9 Tube Screamer",
+    "imageSource": "https://www.altomusic.com/products/ibanez-ts9-tube-screamer-overdrive-pedal-ts9",
+    "imageCredit": "altomusic.com",
+    "productLink": "https://www.ibanez.com/usa/products/detail/ts9_99.html",
+    "asin": "B000RW0ECK",
+    "amazonProduct": "Ibanez TS9 Tube Screamer"
+  },
+  "Mad Professor® Golden Cello®": {
+    "recommendation": "Try long lead notes over a clean amp. Add a delay block separately if you want timed repeats in your preset.",
+    "image": "hardware/amps/golden-cello.webp",
+    "imageCaption": "Mad Professor Golden Cello",
+    "imageSource": "https://motorcityguitar.com/products/mad-professor-golden-cello-overdrive-delay-combo-pedal",
+    "imageCredit": "motorcityguitar.com"
+  },
+  "Mad Professor® Simple Overdrive®": {
+    "recommendation": "Play lightly and then dig in with the same settings. A clean amp with headroom lets you hear the difference in attack.",
+    "image": "hardware/amps/simple-overdrive.webp",
+    "imageCaption": "Mad Professor Simble Overdrive",
+    "imageSource": "https://mpamp.com/product/32/simble",
+    "imageCredit": "Mad Professor Amplification",
+    "productLink": "https://mpamp.com/product/32/simble"
+  },
+  "MXR® Classic Distortion®": {
+    "recommendation": "Try this before a clean amp for crunchy rhythms. If it sounds harsh through a bright cab, move the mic off centre before cutting all the treble.",
+    "image": "hardware/amps/mxr-classic.webp",
+    "imageCaption": "MXR Classic Distortion",
+    "imageSource": "https://www.guitarcenter.com/MXR/MXR-M86-CLSC-DISTORTION-PEDAL-1315669865150.gc",
+    "imageCredit": "guitarcenter.com"
+  },
+  "Xotic Effects® BB Preamp®": {
+    "recommendation": "Try it in front of a clean amp for mild compression and edge. Set the level just above unity if it needs to carry a lead.",
+    "image": "hardware/amps/bb-preamp.webp",
+    "imageCaption": "Xotic BB Preamp",
+    "imageSource": "https://intl.ishibashi.co.jp/pages/store-map",
+    "imageCredit": "intl.ishibashi.co.jp",
+    "productLink": "https://xotic.us/effects/bb-preamp/"
+  },
+  "Xotic Effects® SL Drive®": {
+    "recommendation": "Put it in front of a clean amp for British-style crunch. Try an open-back cab if chords get dense through a closed-back 4×12.",
+    "image": "hardware/amps/sl-drive.webp",
+    "imageCaption": "Xotic SL Drive",
+    "imageSource": "https://xotic.us/support-faq/",
+    "imageCredit": "Xotic Effects",
+    "productLink": "https://xotic.us/effects/sl-drive/",
+    "asin": "B00IHM9R02",
+    "amazonProduct": "Xotic SL Drive"
+  },
+  "Ampeg® V-4B®": {
+    "recommendation": "Try a 4×10 and listen for the attack on fingerstyle bass. Compare at the same output as an SVT preset.",
+    "image": "hardware/amps/v4b.webp",
+    "imageCaption": "Ampeg V-4B",
+    "imageSource": "https://equipboard.com/items/ampeg-v4b-bass-amp",
+    "imageCredit": "equipboard.com",
+    "productLink": "https://ampeg.com/products/classic/heads.html"
+  },
+  "ProCo® Rat® + Ampeg® V-4B®": {
+    "recommendation": "Try a 4×10. Blend in some clean bass if the RAT makes the root note harder to hear.",
+    "image": "hardware/amps/v4b.webp",
+    "imageCaption": "Ampeg V-4B, one component of the RAT + V-4B chain",
+    "imageSource": "https://equipboard.com/items/ampeg-v4b-bass-amp",
+    "imageCredit": "equipboard.com",
+    "productLink": "https://ampeg.com/products/classic/heads.html",
+    "asin": "B0002MSQVQ",
+    "amazonProduct": "Pro Co RAT2 distortion pedal"
+  },
+  "Mesa® Boogie® Walkabout®": {
+    "recommendation": "Start with a small bass cab for rounded fingerstyle. Keep a little upper midrange if the notes disappear in a busy mix.",
+    "image": "hardware/amps/walkabout.webp",
+    "imageCaption": "Mesa/Boogie WalkAbout",
+    "imageSource": "https://www.gear4music.de/de/Gitarre-and-Bass/SONDERANGEBOT-Mesa-Boogie-WalkAbout-Bass-Head/2EF7",
+    "imageCredit": "gear4music.de"
+  },
+  "Mesa® Boogie® Big Block 750®": {
+    "recommendation": "An 8×10 is a useful match for aggressive picked bass. Compare a clean and driven capture at the same listening level.",
+    "image": "hardware/amps/big-block.webp",
+    "imageCaption": "Mesa/Boogie Big Block 750",
+    "imageSource": "https://www.rainbowguitars.com/bass/mesa-boogie/big-block-750-rackmount-bass-amp/6750/MB",
+    "imageCredit": "rainbowguitars.com"
+  },
+  "Mesa® Boogie® M6 Carbine®": {
+    "recommendation": "Try a 4×10 for defined attack. Compare the M6 and the mixed M6 + Big Block capture with the same cab to hear what the blend adds.",
+    "image": "hardware/amps/m6.webp",
+    "imageCaption": "Mesa/Boogie M6 Carbine",
+    "imageSource": "https://www.guitarguitar.co.uk/product/191212352369008--mesa-boogie-m6-carbine-bass-head",
+    "imageCredit": "guitarguitar.co.uk"
+  },
+  "Mesa® Boogie® M6 Carbine® & Big Block 750® Mixed": {
+    "recommendation": "Try a 4×10 for defined attack. Compare the M6 and the mixed M6 + Big Block capture with the same cab to hear what the blend adds.",
+    "image": "hardware/amps/m6.webp",
+    "imageCaption": "Mesa/Boogie M6 Carbine, one component of the M6 + Big Block blend",
+    "imageSource": "https://www.guitarguitar.co.uk/product/191212352369008--mesa-boogie-m6-carbine-bass-head",
+    "imageCredit": "guitarguitar.co.uk"
+  },
+  "Darkglass® Alpha·Omega 900®": {
+    "recommendation": "Try this for modern bass grind. Keep a parallel clean path if the driven capture loses the weight of the lowest notes.",
+    "image": "hardware/amps/ao900.webp",
+    "imageCaption": "Darkglass Alpha·Omega 900",
+    "imageSource": "https://www.darkglass.com/en-gb/products/ao900",
+    "imageCredit": "Darkglass Electronics",
+    "productLink": "https://www.darkglass.com/en-gb/products/ao900"
+  },
+  "Darkglass® Microtubes 900® V2": {
+    "recommendation": "Level-match this against a clean bass preset. If the pick attack is too sharp, try a darker bass cab before adding another drive.",
+    "image": "hardware/amps/m900.webp",
+    "imageCaption": "Darkglass Microtubes 900 v2",
+    "imageSource": "https://oxbowaudio.com/products/darkglass-electronics-microtubes-900-v2-bass-amplifier-head",
+    "imageCredit": "oxbowaudio.com"
+  },
+  "Orange® AD200 Bass MK3®": {
+    "recommendation": "Choose a warm bass 4×10 or 1×15 to start. Keep the bottom end in check if the capture is pushed into breakup.",
+    "image": "hardware/amps/ad200.webp",
+    "imageCaption": "Orange AD200B MKIII",
+    "imageSource": "https://orangeamps.com/products/ad200-mkiii-head?srsltid=AfmBOoqU4mfD2hi1ab5NdkUgjbkQa-KN5i7ih8HFkJxpgtvNIu-tqGgD",
+    "imageCredit": "Orange Amplification",
+    "productLink": "https://orangeamps.com/products/ad200-mkiii-head?srsltid=AfmBOoqU4mfD2hi1ab5NdkUgjbkQa-KN5i7ih8HFkJxpgtvNIu-tqGgD"
+  },
+  "Sound City® B120®": {
+    "recommendation": "Try it with a bass 4×12 and listen for the midrange. A high-pass filter after the cab can leave room for the kick.",
+    "image": "hardware/amps/sound-city.webp",
+    "imageCaption": "Sound City B120 head with B140 cabinet",
+    "imageSource": "https://www.kitarapaja.com/sound-city-b120-head--b140-4x12-cabinet-70s",
+    "imageCredit": "kitarapaja.com"
+  },
+  "Warwick® Pro Fet 5.1®": {
+    "recommendation": "Pair it with a bass 4×10 for clear fingering and pick attack. Roll off some treble if the cab makes string noise too prominent.",
+    "image": "hardware/amps/warwick.webp",
+    "imageCaption": "Warwick Pro FET 5.1",
+    "imageSource": "https://en.audiofanzine.com/bass-guitar-amp-head/warwick/pro-fet-5-1/",
+    "imageCredit": "en.audiofanzine.com"
+  },
+  "Human Gear® Animato®": {
+    "recommendation": "Put it on a parallel bass path if you need its cutting drive with an intact low end. Match the blend in the full mix.",
+    "image": "hardware/amps/animato.webp",
+    "imageCaption": "Human Gear Animato",
+    "imageSource": "https://store.ishibashi.co.jp/view/item/000000087523",
+    "imageCredit": "store.ishibashi.co.jp"
+  },
+  "Boss® ODB-3®        ": {
+    "recommendation": "Try it before a clean bass amp and watch the top end with a pick. A parallel clean signal can restore some note weight.",
+    "image": "hardware/amps/odb3.webp",
+    "imageCaption": "BOSS ODB-3 Bass OverDrive",
+    "imageSource": "https://www.boss.info/au/products/odb-3/",
+    "imageCredit": "BOSS",
+    "productLink": "https://www.boss.info/au/products/odb-3/",
+    "asin": "B0002CZVAU",
+    "amazonProduct": "BOSS ODB-3 Bass OverDrive"
+  },
+  "MXR® Bass Fuzz Deluxe®": {
+    "recommendation": "Blend the fuzz capture with a dry bass path if the root note gets lost. Use a bass amp and cab after the blend.",
+    "image": "hardware/amps/bass-fuzz.webp",
+    "imageCaption": "MXR M84 Bass Fuzz Deluxe",
+    "imageSource": "https://www.jimdunlop.com/mxr-bass-fuzz-deluxe/",
+    "imageCredit": "Jim Dunlop",
+    "productLink": "https://www.jimdunlop.com/mxr-bass-fuzz-deluxe/",
+    "asin": "B0077NHGLE",
+    "amazonProduct": "MXR M84 Bass Fuzz Deluxe"
+  },
+  "Darkglass® Alpha·Omega Ultra®": {
+    "recommendation": "Audition the capture direct and with a bass IR. Use the extra cab only if the capture needs it.",
+    "image": "hardware/amps/aou.webp",
+    "imageCaption": "Darkglass Alpha·Omega Ultra",
+    "imageSource": "https://www.russomusic.com/products/darkglass-alpha-omega-ultra-dual-bass-preamp-overdrive-pedal",
+    "imageCredit": "russomusic.com",
+    "asin": "B07RHZGMVM",
+    "amazonProduct": "Darkglass Alpha·Omega Ultra V2"
+  },
+  "Darkglass® B7K®": {
+    "recommendation": "Use it ahead of a clean bass amp for articulate grit. Keep the upper mids intact when the bass needs to cut through guitars.",
+    "image": "hardware/amps/b7k.webp",
+    "imageCaption": "Darkglass Microtubes B7K",
+    "imageSource": "https://www.darkglass.com/products/b7k2",
+    "imageCredit": "Darkglass Electronics",
+    "productLink": "https://www.darkglass.com/products/b7k2",
+    "asin": "B0775GHCMS",
+    "amazonProduct": "Darkglass Microtubes B7K"
+  },
+  "Darkglass® Vintage Ultra®": {
+    "recommendation": "Try this when the bass needs some rounded drive. Check it direct before deciding whether to add a cab or IR.",
+    "image": "hardware/amps/vu.webp",
+    "imageCaption": "Darkglass Vintage Ultra",
+    "imageSource": "https://flipside-music.com/products/darkglass-vintage-ultra",
+    "imageCredit": "flipside-music.com"
+  },
+  "Darkglass® Vintage Microtubes®": {
+    "recommendation": "Start before a clean bass amp, then compare the combined B7K variation for more edge. Match the output while switching.",
+    "image": "hardware/amps/vmt.webp",
+    "imageCaption": "Darkglass Vintage Microtubes",
+    "imageSource": "https://www.darkglass.com/en-int/products/vintage-microtubes",
+    "imageCredit": "Darkglass Electronics",
+    "productLink": "https://www.darkglass.com/en-int/products/vintage-microtubes"
+  },
+  "Darkglass® Vintage Microtubes® & B7K® Mixed": {
+    "recommendation": "Start before a clean bass amp, then compare the combined B7K variation for more edge. Match the output while switching.",
+    "image": "hardware/amps/vmt.webp",
+    "imageCaption": "Darkglass Vintage Microtubes, one component of the Vintage Microtubes + B7K blend",
+    "imageSource": "https://www.darkglass.com/en-int/products/vintage-microtubes",
+    "imageCredit": "Darkglass Electronics",
+    "productLink": "https://www.darkglass.com/en-int/products/vintage-microtubes"
+  },
+  "Tech21® Bass Driver DI®": {
+    "recommendation": "Try it direct to the mixer first. Add a cab only if that improves the sound, and compare with the same output level.",
+    "image": "hardware/amps/sansamp-bddi.webp",
+    "imageCaption": "Tech 21 SansAmp Bass Driver DI",
+    "imageSource": "https://www.altomusic.com/blogs/news/essential-elements-of-essential-classics-sepulturas-chaos-a-d-1993",
+    "imageCredit": "altomusic.com",
+    "asin": "B01G7QXYOE",
+    "amazonProduct": "Tech 21 SansAmp Bass Driver DI V2"
+  },
+  "Tech21® VT Bass Deluxe®": {
+    "recommendation": "This is a useful shortcut to a driven bass sound direct. Give the upper mids some room before the rest of the band comes in.",
+    "image": "hardware/amps/sansamp-vtd.webp",
+    "imageCaption": "Tech 21 SansAmp Character Series VT Bass Deluxe",
+    "imageSource": "https://www.guitarcenter.com/Used/Tech-21-Nyc/Used-Tech-21-Nyc-VT-BASS-DELUXE-Effect-Pedal.gc",
+    "imageCredit": "guitarcenter.com"
+  },
+  "Tech21® SansAmp® PSA®": {
+    "recommendation": "Try it as the drive stage ahead of a cab. Compare a 2×12 and 4×12 before adding more EQ.",
+    "image": "hardware/amps/sansamp-psa.webp",
+    "imageCaption": "Tech 21 SansAmp PSA-1 rack preamp",
+    "imageSource": "https://www.tech21nyc.com/archive/psa-1/",
+    "imageCredit": "Tech 21 NYC",
+    "productLink": "https://www.tech21nyc.com/archive/psa-1/"
+  },
+  "ENGL® Tube Poweramp® 930/60": {
+    "recommendation": "Place this after a preamp capture and before the cab or IR. Level-match it against another power-amp stage using the same preamp.",
+    "image": "hardware/amps/engl-930.webp",
+    "imageCaption": "ENGL E930/60 Tube Poweramp",
+    "imageSource": "https://fr.audiofanzine.com/ampli-de-puissance-guitare/engl/e930-60-tube-poweramp/",
+    "imageCredit": "fr.audiofanzine.com"
+  },
+  "Mesa® Boogie® Stereo Simul-Class® 2:Ninety®": {
+    "recommendation": "Start after a rack preamp and before the cab. Listen for changes to the lows and pick attack when you compare power-amp captures.",
+    "image": "hardware/amps/mesa290.webp",
+    "imageCaption": "Mesa/Boogie Stereo Simul-Class 2:Ninety",
+    "imageSource": "https://equipboard.com/items/mesa-boogie-simul-class-2-ninety-stereo-tube-power-amp",
+    "imageCredit": "equipboard.com"
+  },
+  "Omega Ampworks® KT66® Poweramp": {
+    "recommendation": "Put the capture after a preamp and before your cab to audition what the power stage contributes.",
+    "image": "hardware/amps/kt66-valve.webp",
+    "imageCaption": "A pair of KT66 output valves, the type used in the Omega Ampworks power stage.",
+    "imageCredit": "Sjaakboele (CC BY-SA 3.0, resized)",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Kt66.jpg",
+    "imageLicense": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "VHT® Two/Fifty/Two®": {
+    "recommendation": "Try this after a rack preamp with a closed-back guitar cab. Set the level so comparing it with another power stage is fair.",
+    "image": "hardware/amps/vht-2502.webp",
+    "imageCaption": "VHT Two/Fifty/Two G-2502-S",
+    "imageSource": "https://www.waku-ya.com/product/775",
+    "imageCredit": "waku-ya.com"
+  },
+  "Aguilar® DB751®": {
+    "recommendation": "Try a bass 4×10 for fuller fingerstyle notes. Save a clean scene with some extra midrange if you need more definition on stage.",
+    "image": "hardware/amps/db751.webp",
+    "imageCaption": "Aguilar DB 751",
+    "imageSource": "https://aguilaramp.com/collections/db-series-bass-amps",
+    "imageCredit": "Aguilar",
+    "productLink": "https://aguilaramp.com/collections/db-series-bass-amps"
+  },
+  "Aguilar® AG700®": {
+    "recommendation": "Use a clean capture for bass with a fast attack. If it’s too bright with a pick, soften the cab’s top end before changing the amp balance.",
+    "image": "hardware/amps/ag700.webp",
+    "imageCaption": "Aguilar AG 700",
+    "imageSource": "https://aguilaramp.com/en-int/products/ag700",
+    "imageCredit": "Aguilar",
+    "productLink": "https://aguilaramp.com/en-int/products/ag700"
+  },
+  "Bogner® Ecstasy 100B® Ch1": {
+    "recommendation": "Compare full-channel captures through the same cab. Put the preamp-only versions before a power-amp block and the power-amp-only versions after a preamp.",
+    "image": "hardware/amps/ecstasy100b.webp",
+    "imageCaption": "Bogner Ecstasy 100B",
+    "imageSource": "https://totallyradguitars.com/blog/2025/12/4/new-amp-bogner-ecstasy-100b",
+    "imageCredit": "totallyradguitars.com"
+  },
+  "Bogner® Ecstasy 100B® Ch2": {
+    "recommendation": "Compare full-channel captures through the same cab. Put the preamp-only versions before a power-amp block and the power-amp-only versions after a preamp.",
+    "image": "hardware/amps/ecstasy100b.webp",
+    "imageCaption": "Bogner Ecstasy 100B",
+    "imageSource": "https://totallyradguitars.com/blog/2025/12/4/new-amp-bogner-ecstasy-100b",
+    "imageCredit": "totallyradguitars.com"
+  },
+  "Bogner® Ecstasy 100B® Ch3": {
+    "recommendation": "Compare full-channel captures through the same cab. Put the preamp-only versions before a power-amp block and the power-amp-only versions after a preamp.",
+    "image": "hardware/amps/ecstasy100b.webp",
+    "imageCaption": "Bogner Ecstasy 100B",
+    "imageSource": "https://totallyradguitars.com/blog/2025/12/4/new-amp-bogner-ecstasy-100b",
+    "imageCredit": "totallyradguitars.com"
+  },
+  "Bogner® Ecstasy 100B® Power Amp EL34 Old": {
+    "recommendation": "Compare full-channel captures through the same cab. Put the preamp-only versions before a power-amp block and the power-amp-only versions after a preamp.",
+    "image": "hardware/amps/ecstasy100b.webp",
+    "imageCaption": "Bogner Ecstasy 100B",
+    "imageSource": "https://totallyradguitars.com/blog/2025/12/4/new-amp-bogner-ecstasy-100b",
+    "imageCredit": "totallyradguitars.com"
+  },
+  "Bogner® Ecstasy 100B® Power Amp EL34 New": {
+    "recommendation": "Compare full-channel captures through the same cab. Put the preamp-only versions before a power-amp block and the power-amp-only versions after a preamp.",
+    "image": "hardware/amps/ecstasy100b.webp",
+    "imageCaption": "Bogner Ecstasy 100B",
+    "imageSource": "https://totallyradguitars.com/blog/2025/12/4/new-amp-bogner-ecstasy-100b",
+    "imageCredit": "totallyradguitars.com"
+  },
+  "Bogner® Ecstasy® 100B Power Amp EL34 Old+Var": {
+    "recommendation": "Compare full-channel captures through the same cab. Put the preamp-only versions before a power-amp block and the power-amp-only versions after a preamp.",
+    "image": "hardware/amps/ecstasy100b.webp",
+    "imageCaption": "Bogner Ecstasy 100B",
+    "imageSource": "https://totallyradguitars.com/blog/2025/12/4/new-amp-bogner-ecstasy-100b",
+    "imageCredit": "totallyradguitars.com"
+  },
+  "Bogner® Ecstasy® 100B Power Amp EL34 New+Var": {
+    "recommendation": "Compare full-channel captures through the same cab. Put the preamp-only versions before a power-amp block and the power-amp-only versions after a preamp.",
+    "image": "hardware/amps/ecstasy100b.webp",
+    "imageCaption": "Bogner Ecstasy 100B",
+    "imageSource": "https://totallyradguitars.com/blog/2025/12/4/new-amp-bogner-ecstasy-100b",
+    "imageCredit": "totallyradguitars.com"
+  },
+  "Bogner® Ecstasy 100B® Preamp Ch1": {
+    "recommendation": "Compare full-channel captures through the same cab. Put the preamp-only versions before a power-amp block and the power-amp-only versions after a preamp.",
+    "image": "hardware/amps/ecstasy100b.webp",
+    "imageCaption": "Bogner Ecstasy 100B",
+    "imageSource": "https://totallyradguitars.com/blog/2025/12/4/new-amp-bogner-ecstasy-100b",
+    "imageCredit": "totallyradguitars.com"
+  },
+  "Bogner® Ecstasy 100B® Preamp Ch2 Low Gain": {
+    "recommendation": "Compare full-channel captures through the same cab. Put the preamp-only versions before a power-amp block and the power-amp-only versions after a preamp.",
+    "image": "hardware/amps/ecstasy100b.webp",
+    "imageCaption": "Bogner Ecstasy 100B",
+    "imageSource": "https://totallyradguitars.com/blog/2025/12/4/new-amp-bogner-ecstasy-100b",
+    "imageCredit": "totallyradguitars.com"
+  },
+  "Bogner® Ecstasy 100B® Preamp Ch2 High Gain": {
+    "recommendation": "Compare full-channel captures through the same cab. Put the preamp-only versions before a power-amp block and the power-amp-only versions after a preamp.",
+    "image": "hardware/amps/ecstasy100b.webp",
+    "imageCaption": "Bogner Ecstasy 100B",
+    "imageSource": "https://totallyradguitars.com/blog/2025/12/4/new-amp-bogner-ecstasy-100b",
+    "imageCredit": "totallyradguitars.com"
+  },
+  "Bogner® Ecstasy 100B® Preamp Ch3 Plexi": {
+    "recommendation": "Compare full-channel captures through the same cab. Put the preamp-only versions before a power-amp block and the power-amp-only versions after a preamp.",
+    "image": "hardware/amps/ecstasy100b.webp",
+    "imageCaption": "Bogner Ecstasy 100B",
+    "imageSource": "https://totallyradguitars.com/blog/2025/12/4/new-amp-bogner-ecstasy-100b",
+    "imageCredit": "totallyradguitars.com"
+  },
+  "Bogner® Ecstasy 100B® Preamp Ch3 Lead": {
+    "recommendation": "Compare full-channel captures through the same cab. Put the preamp-only versions before a power-amp block and the power-amp-only versions after a preamp.",
+    "image": "hardware/amps/ecstasy100b.webp",
+    "imageCaption": "Bogner Ecstasy 100B",
+    "imageSource": "https://totallyradguitars.com/blog/2025/12/4/new-amp-bogner-ecstasy-100b",
+    "imageCredit": "totallyradguitars.com"
+  },
+  "Marshall® JCM800® 2210": {
+    "recommendation": "Try the full amp with a British 4×12 for classic hard rock rhythm. Keep the bass low enough that fast riffs stay defined.",
+    "image": "hardware/amps/marshall2210.webp",
+    "imageCaption": "Marshall JCM800 2210",
+    "imageSource": "https://www.chicagomusicexchange.com/en-gb/products/marshall-jcm-800-2210-100w-head-1989-1388444",
+    "imageCredit": "chicagomusicexchange.com"
+  },
+  "Marshall® 2210 Power Amp EL34": {
+    "recommendation": "Put this capture after a preamp and before the cab. Match the output before comparing other power-amp models.",
+    "image": "hardware/amps/marshall2210.webp",
+    "imageCaption": "Marshall JCM800 2210 head, shown for its captured power stage",
+    "imageSource": "https://www.chicagomusicexchange.com/en-gb/products/marshall-jcm-800-2210-100w-head-1989-1388444",
+    "imageCredit": "chicagomusicexchange.com"
+  },
+  "Gamechanger Audio® Plasma®": {
+    "recommendation": "Leave a gap between notes to hear the gated decay. Use it into a clean amp if you want the texture to come through clearly.",
+    "image": "hardware/amps/plasma.webp",
+    "imageCaption": "Gamechanger Audio Plasma Pedal",
+    "imageSource": "https://www.sweetwater.com/store/detail/PlasmaPed--gamechanger-audio-plasma-pedal-high-voltage-distortion-pedal",
+    "imageCredit": "sweetwater.com",
+    "productLink": "https://gamechangeraudio.com/plasma/",
+    "asin": "B07T5Y9JF3",
+    "amazonProduct": "Gamechanger Audio Plasma Pedal"
+  },
+  "Metaltronix® M1000® HiGain Stage 1": {
+    "recommendation": "Compare Stage 1 and Stage 2 at equal volume with the same 4×12. Use the clean capture as a reference for how much of the attack comes from the amp.",
+    "image": "hardware/amps/metaltronix.webp",
+    "imageCaption": "Metaltronix M-1000",
+    "imageSource": "https://equipboard.com/items/lee-jackson-amps-metaltronix-m-1000",
+    "imageCredit": "equipboard.com"
+  },
+  "Metaltronix® M1000® HiGain Stage 2": {
+    "recommendation": "Compare Stage 1 and Stage 2 at equal volume with the same 4×12. Use the clean capture as a reference for how much of the attack comes from the amp.",
+    "image": "hardware/amps/metaltronix.webp",
+    "imageCaption": "Metaltronix M-1000",
+    "imageSource": "https://equipboard.com/items/lee-jackson-amps-metaltronix-m-1000",
+    "imageCredit": "equipboard.com"
+  },
+  "Metaltronix® M1000® Clean": {
+    "recommendation": "Compare Stage 1 and Stage 2 at equal volume with the same 4×12. Use the clean capture as a reference for how much of the attack comes from the amp.",
+    "image": "hardware/amps/metaltronix.webp",
+    "imageCaption": "Metaltronix M-1000",
+    "imageSource": "https://equipboard.com/items/lee-jackson-amps-metaltronix-m-1000",
+    "imageCredit": "equipboard.com"
+  },
+  "Antti® T-Bird®": {
+    "recommendation": "Put it before a clean amp and play a few sustained lines. Back off the guitar volume and listen to how the fuzz cleans up.",
+    "image": "hardware/amps/antti-thunderbird.webp",
+    "imageCaption": "Laundromat Thunderbird Mk I fuzz, built by Antti Karttu.",
+    "imageCredit": "Joe’s Pedals",
+    "imageSource": "https://joespedals.com/products/thunderbird-mki"
+  },
+  "Tone King® Imperial MKII®": {
+    "recommendation": "Try a combo-style 1×12 for edge-of-breakup chords. A short spring reverb after the cab keeps the low end clear.",
+    "image": "hardware/amps/imperial.webp",
+    "imageCaption": "Tone King Imperial MKII",
+    "imageSource": "https://www.bettermusic.com.au/products/tone-king-imperial-mkii-1x12-combo-20w-black",
+    "imageCredit": "bettermusic.com.au"
+  },
+  "Fender® Hot Rod Deluxe® Channel A": {
+    "recommendation": "Try channel A with an open-back 1×12. Keep the amp clean and place pedals before the capture.",
+    "image": "hardware/amps/hot-rod.webp",
+    "imageCaption": "Fender Hot Rod Deluxe IV shown for the Hot Rod Deluxe family",
+    "imageSource": "https://au.fender.com/products/hot-rod-deluxe-iv",
+    "imageCredit": "au.fender.com"
+  },
+  "Fender® Hot Rod Deluxe® Channel B": {
+    "recommendation": "Try the channel B capture at the same output level as channel A. Keep the cab fixed to hear the drive character.",
+    "image": "hardware/amps/hot-rod.webp",
+    "imageCaption": "Fender Hot Rod Deluxe IV shown for the Hot Rod Deluxe family",
+    "imageSource": "https://au.fender.com/products/hot-rod-deluxe-iv",
+    "imageCredit": "au.fender.com"
+  },
+  "Fender® Hot Rod Deluxe® Power Amp 6V6": {
+    "recommendation": "Put this power-amp capture after a separate preamp and before the cab.",
+    "image": "hardware/amps/hot-rod.webp",
+    "imageCaption": "Fender Hot Rod Deluxe IV, shown for the modified 6V6 power-stage capture",
+    "imageSource": "https://au.fender.com/products/hot-rod-deluxe-iv",
+    "imageCredit": "au.fender.com"
+  },
+  "Hermansson Hiwatt® Custom PA100® 1959 Channel": {
+    "recommendation": "Compare the full-channel captures through the same cab. Use the Pre versions before a power stage, and audition LoMid power stages after a preamp.",
+    "image": "hardware/amps/hermansson.webp",
+    "imageCaption": "Hiwatt Custom P.A.100 donor model shown for the Hermansson build",
+    "imageSource": "https://www.guitar-auctions.co.uk/sale/259/1085/1970s-Hiwatt-Custom-Built-PA-100-DR112-six-channel-amplifier-split-to-front-panel--Please-note-Gardiner-Houlgate-do-not-guarantee-the-full-working-order-of-any-electrical-items-Do-not-assume-that-this-lot-or-any-other-electrical-item-is-fully-working-Please-ask-for-a-condition-report-before-placing-any-kind-of-bid",
+    "imageCredit": "guitar-auctions.co.uk"
+  },
+  "Hermansson Hiwatt® Custom PA100® Clean Channel": {
+    "recommendation": "Compare the full-channel captures through the same cab. Use the Pre versions before a power stage, and audition LoMid power stages after a preamp.",
+    "image": "hardware/amps/hermansson.webp",
+    "imageCaption": "Hiwatt Custom P.A.100 donor model shown for the Hermansson build",
+    "imageSource": "https://www.guitar-auctions.co.uk/sale/259/1085/1970s-Hiwatt-Custom-Built-PA-100-DR112-six-channel-amplifier-split-to-front-panel--Please-note-Gardiner-Houlgate-do-not-guarantee-the-full-working-order-of-any-electrical-items-Do-not-assume-that-this-lot-or-any-other-electrical-item-is-fully-working-Please-ask-for-a-condition-report-before-placing-any-kind-of-bid",
+    "imageCredit": "guitar-auctions.co.uk"
+  },
+  "Hermansson Hiwatt® Custom PA100® Jose Channel": {
+    "recommendation": "Compare the full-channel captures through the same cab. Use the Pre versions before a power stage, and audition LoMid power stages after a preamp.",
+    "image": "hardware/amps/hermansson.webp",
+    "imageCaption": "Hiwatt Custom P.A.100 donor model shown for the Hermansson build",
+    "imageSource": "https://www.guitar-auctions.co.uk/sale/259/1085/1970s-Hiwatt-Custom-Built-PA-100-DR112-six-channel-amplifier-split-to-front-panel--Please-note-Gardiner-Houlgate-do-not-guarantee-the-full-working-order-of-any-electrical-items-Do-not-assume-that-this-lot-or-any-other-electrical-item-is-fully-working-Please-ask-for-a-condition-report-before-placing-any-kind-of-bid",
+    "imageCredit": "guitar-auctions.co.uk"
+  },
+  "Hermansson Hiwatt® Custom PA100® Preamp 1959": {
+    "recommendation": "Compare the full-channel captures through the same cab. Use the Pre versions before a power stage, and audition LoMid power stages after a preamp.",
+    "image": "hardware/amps/hermansson.webp",
+    "imageCaption": "Hiwatt Custom P.A.100 donor model shown for the Hermansson build",
+    "imageSource": "https://www.guitar-auctions.co.uk/sale/259/1085/1970s-Hiwatt-Custom-Built-PA-100-DR112-six-channel-amplifier-split-to-front-panel--Please-note-Gardiner-Houlgate-do-not-guarantee-the-full-working-order-of-any-electrical-items-Do-not-assume-that-this-lot-or-any-other-electrical-item-is-fully-working-Please-ask-for-a-condition-report-before-placing-any-kind-of-bid",
+    "imageCredit": "guitar-auctions.co.uk"
+  },
+  "Hermansson Hiwatt® Custom PA100® Preamp Clean": {
+    "recommendation": "Compare the full-channel captures through the same cab. Use the Pre versions before a power stage, and audition LoMid power stages after a preamp.",
+    "image": "hardware/amps/hermansson.webp",
+    "imageCaption": "Hiwatt Custom P.A.100 donor model shown for the Hermansson build",
+    "imageSource": "https://www.guitar-auctions.co.uk/sale/259/1085/1970s-Hiwatt-Custom-Built-PA-100-DR112-six-channel-amplifier-split-to-front-panel--Please-note-Gardiner-Houlgate-do-not-guarantee-the-full-working-order-of-any-electrical-items-Do-not-assume-that-this-lot-or-any-other-electrical-item-is-fully-working-Please-ask-for-a-condition-report-before-placing-any-kind-of-bid",
+    "imageCredit": "guitar-auctions.co.uk"
+  },
+  "Hermansson Hiwatt® Custom PA100® Preamp Jose": {
+    "recommendation": "Compare the full-channel captures through the same cab. Use the Pre versions before a power stage, and audition LoMid power stages after a preamp.",
+    "image": "hardware/amps/hermansson.webp",
+    "imageCaption": "Hiwatt Custom P.A.100 donor model shown for the Hermansson build",
+    "imageSource": "https://www.guitar-auctions.co.uk/sale/259/1085/1970s-Hiwatt-Custom-Built-PA-100-DR112-six-channel-amplifier-split-to-front-panel--Please-note-Gardiner-Houlgate-do-not-guarantee-the-full-working-order-of-any-electrical-items-Do-not-assume-that-this-lot-or-any-other-electrical-item-is-fully-working-Please-ask-for-a-condition-report-before-placing-any-kind-of-bid",
+    "imageCredit": "guitar-auctions.co.uk"
+  },
+  "Hermansson Hiwatt® Custom PA100® Preamp VH": {
+    "recommendation": "Compare the full-channel captures through the same cab. Use the Pre versions before a power stage, and audition LoMid power stages after a preamp.",
+    "image": "hardware/amps/hermansson.webp",
+    "imageCaption": "Hiwatt Custom P.A.100 donor model shown for the Hermansson build",
+    "imageSource": "https://www.guitar-auctions.co.uk/sale/259/1085/1970s-Hiwatt-Custom-Built-PA-100-DR112-six-channel-amplifier-split-to-front-panel--Please-note-Gardiner-Houlgate-do-not-guarantee-the-full-working-order-of-any-electrical-items-Do-not-assume-that-this-lot-or-any-other-electrical-item-is-fully-working-Please-ask-for-a-condition-report-before-placing-any-kind-of-bid",
+    "imageCredit": "guitar-auctions.co.uk"
+  },
+  "Hermansson Hiwatt® Custom PA100® VH Channel": {
+    "recommendation": "Compare the full-channel captures through the same cab. Use the Pre versions before a power stage, and audition LoMid power stages after a preamp.",
+    "image": "hardware/amps/hermansson.webp",
+    "imageCaption": "Hiwatt Custom P.A.100 donor model shown for the Hermansson build",
+    "imageSource": "https://www.guitar-auctions.co.uk/sale/259/1085/1970s-Hiwatt-Custom-Built-PA-100-DR112-six-channel-amplifier-split-to-front-panel--Please-note-Gardiner-Houlgate-do-not-guarantee-the-full-working-order-of-any-electrical-items-Do-not-assume-that-this-lot-or-any-other-electrical-item-is-fully-working-Please-ask-for-a-condition-report-before-placing-any-kind-of-bid",
+    "imageCredit": "guitar-auctions.co.uk"
+  },
+  "Hermansson Hiwatt® Custom PA100® Power Amp EL34 with LoMid1 engaged": {
+    "recommendation": "Compare the full-channel captures through the same cab. Use the Pre versions before a power stage, and audition LoMid power stages after a preamp.",
+    "image": "hardware/amps/hermansson.webp",
+    "imageCaption": "Hiwatt Custom P.A.100 donor model shown for the Hermansson build",
+    "imageSource": "https://www.guitar-auctions.co.uk/sale/259/1085/1970s-Hiwatt-Custom-Built-PA-100-DR112-six-channel-amplifier-split-to-front-panel--Please-note-Gardiner-Houlgate-do-not-guarantee-the-full-working-order-of-any-electrical-items-Do-not-assume-that-this-lot-or-any-other-electrical-item-is-fully-working-Please-ask-for-a-condition-report-before-placing-any-kind-of-bid",
+    "imageCredit": "guitar-auctions.co.uk"
+  },
+  "Hermansson Hiwatt® Custom PA100® Power Amp EL34 with LoMid2 engaged": {
+    "recommendation": "Compare the full-channel captures through the same cab. Use the Pre versions before a power stage, and audition LoMid power stages after a preamp.",
+    "image": "hardware/amps/hermansson.webp",
+    "imageCaption": "Hiwatt Custom P.A.100 donor model shown for the Hermansson build",
+    "imageSource": "https://www.guitar-auctions.co.uk/sale/259/1085/1970s-Hiwatt-Custom-Built-PA-100-DR112-six-channel-amplifier-split-to-front-panel--Please-note-Gardiner-Houlgate-do-not-guarantee-the-full-working-order-of-any-electrical-items-Do-not-assume-that-this-lot-or-any-other-electrical-item-is-fully-working-Please-ask-for-a-condition-report-before-placing-any-kind-of-bid",
+    "imageCredit": "guitar-auctions.co.uk"
+  },
+  "Hermansson Hiwatt® Custom PA100® Power Amp EL34 with LoMid3 engaged": {
+    "recommendation": "Compare the full-channel captures through the same cab. Use the Pre versions before a power stage, and audition LoMid power stages after a preamp.",
+    "image": "hardware/amps/hermansson.webp",
+    "imageCaption": "Hiwatt Custom P.A.100 donor model shown for the Hermansson build",
+    "imageSource": "https://www.guitar-auctions.co.uk/sale/259/1085/1970s-Hiwatt-Custom-Built-PA-100-DR112-six-channel-amplifier-split-to-front-panel--Please-note-Gardiner-Houlgate-do-not-guarantee-the-full-working-order-of-any-electrical-items-Do-not-assume-that-this-lot-or-any-other-electrical-item-is-fully-working-Please-ask-for-a-condition-report-before-placing-any-kind-of-bid",
+    "imageCredit": "guitar-auctions.co.uk"
+  },
+  "Marshall® JCM800® 1987": {
+    "recommendation": "Start with a Greenback-style 4×12 for crunchy rhythm. A light mid boost in front is enough if single notes need more sustain.",
+    "image": "amp-2.jpg",
+    "imageCaption": "Marshall JCM800 2203 family shown for the 1987 capture"
+  },
+  "Dean Costello Audio® Heavy Metal Warfare®": {
+    "recommendation": "Try a closed-back 4×12 for heavy riffs. Use a low cut if the rumble from palm mutes crowds the bass.",
+    "image": "hardware/amps/warfare.webp",
+    "imageCaption": "Dean Costello Audio Heavy Metal Warfare",
+    "imageSource": "https://deancostelloaudio.com/products/heavy-metal-warfare-amp",
+    "imageCredit": "deancostelloaudio.com"
+  },
+  "Dover Amplification® DA-50®": {
+    "recommendation": "Try a British 4×12 and compare the capture with and without a boost. Let the amp’s pick attack come through before adding more gain.",
+    "image": "hardware/amps/dover.webp",
+    "imageCaption": "Dover Amplification DA-50",
+    "imageSource": "https://reverb.com/item/86315431-dover-amplification-da-50-2-channel-50-watt-guitar-amp-head-2020-present-white",
+    "imageCredit": "Music Gear Toronto"
+  },
+  "Driftwood Amplifiers® Purple Nightmare®": {
+    "recommendation": "Start with a V30-style 4×12 for low-tuned riffing. If palm mutes smear, use a capture with less saturation before adding more EQ.",
+    "image": "hardware/amps/driftwood.webp",
+    "imageCaption": "Driftwood Purple Nightmare",
+    "imageSource": "https://destroyallguitars.com/products/driftwood-purple-nightmare-signature",
+    "imageCredit": "destroyallguitars.com"
+  },
+  "ENGL® Savage® 120": {
+    "recommendation": "Start with a tight 4×12 for fast rhythm. Keep enough pick attack for double-tracked parts to stay clear.",
+    "image": "hardware/amps/savage.webp",
+    "imageCaption": "ENGL Savage 120 E610",
+    "imageSource": "https://www.tonefestguitargallery.com/products/engl-e412-standard-cabinet",
+    "imageCredit": "tonefestguitargallery.com"
+  },
+  "Fryette® Pittbull Fifty/CL®": {
+    "recommendation": "Try a closed-back 4×12 and play through a full riff to hear the stops between notes. Use a boost only if the low end needs tightening.",
+    "image": "hardware/amps/pittbull.webp",
+    "imageCaption": "Fryette Pittbull Fifty/CL",
+    "imageSource": "https://forum.fryette.com/t/difference-between-ultra-lead-and-pittbull-cl/674",
+    "imageCredit": "forum.fryette.com"
+  },
+  "Naylor® Duel 38®": {
+    "recommendation": "Try an open-back 2×12 and let a strong pick attack bring up the dirt. Roll back the guitar volume to test cleanup.",
+    "image": "hardware/amps/naylor-duel-38.webp",
+    "imageCaption": "Naylor Duel 38 amplifier head.",
+    "imageCredit": "The Gear Yard",
+    "imageSource": "https://reverb.com/item/93316261-naylor-duel-38"
+  },
+  "Revv Amplification® Generator 120® MK3": {
+    "recommendation": "Try a V30-style 4×12 for modern gain. Lower the gain or choose a cleaner capture if chords begin to lose their intervals.",
+    "image": "hardware/amps/revv.webp",
+    "imageCaption": "Revv Generator 120 MK3, tenth anniversary edition",
+    "imageSource": "https://revvamplification.com/products/generator120-10thanniversary",
+    "imageCredit": "Revv Amplification",
+    "productLink": "https://revvamplification.com/products/generator120"
+  },
+  "Fender® Deluxe 5E2® 1958": {
+    "recommendation": "Try a small open-back cab for a dry, close sound. Use the guitar volume to move from soft chords to breakup without changing scenes.",
+    "image": "hardware/amps/deluxe-5e2.webp",
+    "imageCaption": "1958 Fender tweed Deluxe shown as a period reference",
+    "imageSource": "https://www.gbase.com/gear/fender-deluxe-1958-tweed-1",
+    "imageCredit": "gbase.com"
+  },
+  "Vox® AC10® 1964": {
+    "recommendation": "A small Alnico cab is a good starting point. Use the neck pickup for clean notes and check the bridge pickup for breakup.",
+    "image": "hardware/amps/ac10.webp",
+    "imageCaption": "1964 Vox AC10",
+    "imageSource": "https://www.premierguitars.com.au/products/vintage-vox-ac10-twin-uk-1964",
+    "imageCredit": "premierguitars.com.au"
+  },
+  "Gibson® GA-8®": {
+    "recommendation": "Try a small open-back cab for early breakup. A short room reverb gives it some space without burying the pick attack.",
+    "image": "hardware/amps/gibson-ga8.webp",
+    "imageCaption": "Gibson GA-8 Gibsonette",
+    "imageSource": "https://emeraldcityguitars.com/products/1953-gibson-gibsonette-ga-8",
+    "imageCredit": "emeraldcityguitars.com"
+  },
+  "Two Notes® Supro® Thunderbolt 15”®": {
+    "recommendation": "Try a 1×15 cab to hear the thick low mids. Keep the ambient effects low if you want the pick noise to come through.",
+    "image": "hardware/amps/supro.webp",
+    "imageCaption": "Supro Thunderbolt 1×15, reference hardware",
+    "imageSource": "https://www.technoempire.com/1964-supro-thunderbolt-s6420-tube-guitar-combo-amplifier-w-monster-cable-47295",
+    "imageCredit": "technoempire.com"
+  },
+  "Ampeg® SVT-2® Pro": {
+    "recommendation": "Start with an 8×10 for a strong low-mid foundation. Level-match with an SVT Classic preset to hear the differences in attack.",
+    "image": "hardware/amps/svt2.webp",
+    "imageCaption": "Ampeg SVT-2 PRO",
+    "imageSource": "https://www.sweetwater.com/store/detail/SVT2Pro--ampeg-svt-2-pro",
+    "imageCredit": "sweetwater.com"
+  },
+  "Markbass® Little Mark® III": {
+    "recommendation": "Try a 2×10 for articulate fingerstyle. If the preset needs a rounder top end, start at the cab block.",
+    "image": "hardware/amps/little-mark.webp",
+    "imageCaption": "Markbass Little Mark III",
+    "imageSource": "https://www.gear4music.sk/sk/Gitary-and-Basgitary/Hlava-basoveho-zosilovaa-DISC-Markbass-Little-Mark/AXK",
+    "imageCredit": "gear4music.sk"
+  },
+  "Mesa® Boogie® Bass 400®": {
+    "recommendation": "Try a bass 4×10 for clean-to-gritty tube bass. Compare this with the Bass 400+ model using the same cab.",
+    "image": "hardware/amps/bass400.webp",
+    "imageCaption": "Mesa/Boogie Bass 400",
+    "imageSource": "https://stangguitars.com/products/used-mesa-boogie-bass-400-head-with-roadcase",
+    "imageCredit": "stangguitars.com"
+  },
+  "Pearce® BC-1®": {
+    "recommendation": "Run this into a bass cab or use a parallel clean path. It’s a useful starting point for picked bass that needs a sharper edge in the mix.",
+    "image": "hardware/amps/pearce.webp",
+    "imageCaption": "Pearce BC-1 bass preamp",
+    "imageSource": "https://ish.guitars/products/pearce-bc1-bass-amp",
+    "imageCredit": "ish.guitars"
+  },
+  "Pearce® BC1® Bass Preamp": {
+    "recommendation": "Run this into a bass cab or use a parallel clean path. It’s a useful starting point for picked bass that needs a sharper edge in the mix.",
+    "image": "hardware/amps/pearce.webp",
+    "imageCaption": "Pearce BC-1 bass preamp",
+    "imageSource": "https://ish.guitars/products/pearce-bc1-bass-amp",
+    "imageCredit": "ish.guitars"
+  },
+  "Tech 21® SansAmp® GED-2112®": {
+    "recommendation": "Try it direct or blend with a clean bass track. Set the two levels against the guitars before adding more drive.",
+    "image": "hardware/amps/ged2112.webp",
+    "imageCaption": "Tech 21 SansAmp GED-2112",
+    "imageSource": "https://www.sweetwater.com/used/listings/360002-used-tech-21-ged-2112-geddy-lee-signature-sansamp-preamp-rackmount",
+    "imageCredit": "sweetwater.com"
+  },
+  "Based on a handmade, heavily-modified device inspired by Keeley Electronics® 4 Knob®": {
+    "recommendation": "Use it before the amp to catch hard-picked notes. Match the bypass level so you can judge how much it changes the attack.",
+    "image": "hardware/amps/keeley.webp",
+    "imageCaption": "Keeley four-knob compressor, inspiration for the custom build",
+    "imageSource": "https://www.sweetwater.com/store/detail/K4Comp--keeley-4-knob-compressor-pedal",
+    "imageCredit": "sweetwater.com"
+  },
+  "Bogner® Harlow®": {
+    "recommendation": "Start in front of a clean or slightly driven amp. Compare sustained notes with bypass, then make sure hard strums still have enough attack.",
+    "image": "hardware/amps/harlow.webp",
+    "imageCaption": "Bogner Harlow",
+    "imageSource": "https://www.chicagomusicexchange.com/products/bogner-harlow-1296343",
+    "imageCredit": "chicagomusicexchange.com"
+  },
+  "Darkglass® Super Symmetry® 115 GeV®": {
+    "recommendation": "Try it before the bass amp to sit notes at a more even level. Use the bypass switch at equal loudness when checking attack.",
+    "image": "hardware/amps/super-symmetry.webp",
+    "imageCaption": "Darkglass Super Symmetry 115 GeV",
+    "imageSource": "https://foundsound.com.au/products/35811",
+    "imageCredit": "foundsound.com.au"
+  },
+  "Origin Effects® Cali76®": {
+    "recommendation": "Try this before the amp for clean sustain. Check that the first note of a picked run still has enough bite.",
+    "image": "hardware/amps/cali76.webp",
+    "imageCaption": "Origin Effects Cali76 compressor",
+    "imageSource": "https://www.musicstreet.co.uk/products/origin-effects-cali76-tx",
+    "imageCredit": "musicstreet.co.uk"
+  },
+  "Beetronics® Vezzpa®": {
+    "recommendation": "Play single notes up the neck to hear the octave and gated character. Use a clean amp so the texture has room.",
+    "image": "hardware/amps/vezzpa.webp",
+    "imageCaption": "Beetronics Vezzpa",
+    "imageSource": "https://www.chicagomusicexchange.com/products/beetronics-vezzpa-1847971",
+    "imageCredit": "chicagomusicexchange.com"
+  },
+  "Ibanez® No. 59 Standard Fuzz®": {
+    "recommendation": "Try it on sparse riffs and single-note lines. Compare neck and bridge pickups to hear which brings the octave forward.",
+    "image": "hardware/amps/standard-fuzz.webp",
+    "imageCaption": "Ibanez No. 59 Standard Fuzz",
+    "imageSource": "https://equipboard.com/items/ibanez-no-59-standard-fuzz",
+    "imageCredit": "equipboard.com"
+  },
+  "Lovepedal® Believe®": {
+    "recommendation": "Try the neck pickup above the 12th fret for a clearer octave. Put the capture before a lightly driven amp.",
+    "image": "hardware/amps/believe.webp",
+    "imageCaption": "Lovepedal Believe",
+    "imageSource": "https://www.someneckguitars.com/products/lovepedal-believe",
+    "imageCredit": "someneckguitars.com"
+  },
+  "Lovepedal® MKIII Tonebender®": {
+    "recommendation": "Try sparse power chords into a clean amp and dial back the guitar volume for a second sound.",
+    "image": "hardware/amps/lovepedal-mkiii.webp",
+    "imageCaption": "Lovepedal MKIII Tonebender",
+    "imageSource": "https://motorcityguitar.com/products/lovepedal-mkiii-tonebender-fuzz-pedal",
+    "imageCredit": "motorcityguitar.com"
+  },
+  "Lovepedal® Fuzz Master III®": {
+    "recommendation": "Use a clean amp and play a sustained note to hear the fuzz as it decays. Keep extra delay low at first so the trailing texture is audible.",
+    "image": "hardware/amps/lovepedal-fuzzmaster.webp",
+    "imageCaption": "Lovepedal Fuzz Master 1000, pictured as a family reference for the Fuzz Master III.",
+    "imageCredit": "Jeff’s Gear Depot",
+    "imageSource": "https://reverb.com/item/65880215-lovepedal-fuzzmaster-2000s"
+  },
+  "Malekko® B:assmaster®": {
+    "recommendation": "Split the bass into clean and fuzz paths if you need the low notes to stay solid. Bring the fuzz up until the octave reads in the mix.",
+    "image": "hardware/amps/bassmaster.webp",
+    "imageCaption": "Malekko B:assmaster",
+    "imageSource": "https://topshelfinstruments.com.au/products/malekko-b-assmaster-fuzz-pedal",
+    "imageCredit": "topshelfinstruments.com.au"
+  },
+  "Otsola® Mk1": {
+    "recommendation": "Start with the capture first in the grid. Roll the guitar volume back and listen to how much fuzz clears up before you make a second scene.",
+    "image": "hardware/amps/otsola-mk1.webp",
+    "imageCaption": "Otsola Mk I fuzz pedal.",
+    "imageCredit": "Christer's Gear Garage",
+    "imageSource": "https://reverb.com/item/68861431-otsola-mki-tonebender-mk1-2020-black-gold"
+  },
+  "Reuss Musical Instruments® Germanium Bender®": {
+    "recommendation": "Use it early in the chain and try the guitar volume just below full. Listen for how the fuzz changes as you pick harder.",
+    "image": "hardware/amps/reuss.webp",
+    "imageCaption": "Reuss Germanium Bender",
+    "imageSource": "https://www.reusseffects.com/products/germaniumbender",
+    "imageCredit": "Reuss Musical Instruments",
+    "productLink": "https://www.reusseffects.com/products/germaniumbender"
+  },
+  "Hallmark® Guitars Nu-Fuzz®": {
+    "recommendation": "Start with a clean amp and leave room between notes to hear the fuzz tail. Compare bridge and neck pickups before EQ.",
+    "image": "hardware/amps/hallmark.webp",
+    "imageCaption": "Hallmark Guitars Nu-Fuzz",
+    "imageSource": "https://www.youtube.com/watch?v=HnYRnD2lpCQ&t=52s",
+    "imageCredit": "Guitar Player Magazine, video still"
+  },
+  "Unsound Circuitry® Hyper Pozzum®": {
+    "recommendation": "Try it on a simple riff before a clean amp. Sparse notes make the distorted attack and decay easier to hear.",
+    "image": "hardware/amps/pozzum.webp",
+    "imageCaption": "Unsound Circuitry Hyper Pozzum V2",
+    "imageSource": "https://unsoundcircuitry.bigcartel.com/product/hyper-pozzum-v2",
+    "imageCredit": "unsoundcircuitry.bigcartel.com",
+    "productLink": "https://unsoundcircuitry.bigcartel.com/product/hyper-pozzum-v2"
+  },
+  "Unsound Circuitry® Kato®": {
+    "recommendation": "Play short phrases and leave gaps so the glitching is audible. Start with the capture into a clean amp.",
+    "image": "hardware/amps/kato.webp",
+    "imageCaption": "Unsound Circuitry Kato",
+    "imageSource": "https://www.chuya-online.com/products/223416/",
+    "imageCredit": "chuya-online.com"
+  },
+  "Boss® HM-2®": {
+    "recommendation": "Try a strongly coloured capture into a clean or lightly driven amp. Keep the cab fixed and level-match when comparing different captures.",
+    "image": "hardware/amps/hm2.webp",
+    "imageCaption": "BOSS HM-2 Heavy Metal",
+    "imageSource": "https://www.chicagomusicexchange.com/products/boss-hm-2-heavy-metal-distortion-black-label-1395690",
+    "imageCredit": "chicagomusicexchange.com",
+    "asin": "B098DLPFSF",
+    "amazonProduct": "BOSS HM-2W Waza Craft reissue"
+  },
+  "Lovepedal® Champ®": {
+    "recommendation": "Use a clean amp and a small cab for a compact tweed-style drive. Try the guitar volume halfway back for rhythm.",
+    "image": "hardware/amps/love-champ.webp",
+    "imageCaption": "Lovepedal Champ",
+    "imageSource": "https://evolutionmusicstore.com/products/lovepedal-champ-overdrive-pedal",
+    "imageCredit": "evolutionmusicstore.com"
+  },
+  "Lovepedal® 5E3 Deluxe®": {
+    "recommendation": "Try it before a clean amp for loose, tweed-style breakup. Bring down bass after the pedal if low chords get woolly.",
+    "image": "hardware/amps/love-deluxe.webp",
+    "imageCaption": "Lovepedal 5E3 Deluxe",
+    "imageSource": "https://www.lovepedal.com/5e3-deluxe/",
+    "imageCredit": "Lovepedal",
+    "productLink": "https://www.lovepedal.com/5e3-deluxe/"
+  },
+  "Lovepedal® JTM®": {
+    "recommendation": "Use it into a clean amp for early British crunch. Try a Greenback-style 2×12 and listen to the attack with the guitar volume backed off.",
+    "image": "hardware/amps/love-jtm.webp",
+    "imageCaption": "Lovepedal JTM",
+    "imageSource": "https://motorcityguitar.com/products/lovepedal-jtm-pedal?variant=45057388686",
+    "imageCredit": "motorcityguitar.com"
+  },
+  "Lovepedal® OD Eleven®": {
+    "recommendation": "Start with this before a clean amp for light breakup. Match the bypass level, then check whether an extra boost is needed for leads.",
+    "image": "hardware/amps/od11.webp",
+    "imageCaption": "Lovepedal OD Eleven",
+    "imageSource": "https://richtonemusic.co.uk/lovepedal-od-eleven-gold-box-overdrive-fx-pedal-2nd-hand/",
+    "imageCredit": "richtonemusic.co.uk"
+  },
+  "Tube Works® Tube Driver®": {
+    "recommendation": "Use it before a clean amp for sustained leads. Take a little top end out at the cab if the drive gets fizzy.",
+    "image": "hardware/amps/tube-driver.webp",
+    "imageCaption": "Tube Works B.K. Butler Tube Driver",
+    "imageSource": "https://www.guitarcenter.com/Used/Tube-Works/Used-Tube-Works-BH-BUTLER-TUBE-DRIVER-Effect-Pedal.gc",
+    "imageCredit": "guitarcenter.com"
+  },
+  "Unsound Circuitry® Shivver®": {
+    "recommendation": "Start into a clean amp and compare the capture bypassed. Leave the extra drive blocks off until you decide how much grit the preset needs.",
+    "image": "hardware/amps/shivver.webp",
+    "imageCaption": "Unsound Circuitry Shivver",
+    "imageSource": "https://unsoundcircuitry.bigcartel.com/product/shivver",
+    "imageCredit": "LEP International",
+    "productLink": "https://unsoundcircuitry.bigcartel.com/product/shivver"
+  },
+  "Aguilar® ToneHammer 500®": {
+    "recommendation": "Try a 4×10 for gig-ready fingerstyle bass. Add some low mids if the bottom feels light once the kick is in.",
+    "image": "hardware/amps/tonehammer.webp",
+    "imageCaption": "Aguilar Tone Hammer 500",
+    "imageSource": "https://www.chicagomusicexchange.com/products/aguilar-th500-tone-hammer-500-bass-head-21252",
+    "imageCredit": "chicagomusicexchange.com"
+  },
+  "Tech 21® SansAmp® Geddy Lee YYZ Preamp®": {
+    "recommendation": "Try it direct for picked bass. If the low notes lose weight, blend the capture with a clean path.",
+    "image": "hardware/amps/yyz.webp",
+    "imageCaption": "Tech 21 SansAmp Geddy Lee YYZ",
+    "imageSource": "https://fatbasstone.com/products/tech-21-nyc-geddy-lee-yyz-signature-sansamp-bass-pedal?variant=42629801312495",
+    "imageCredit": "fatbasstone.com",
+    "asin": "B0BL4567DJ",
+    "amazonProduct": "Tech 21 YYZ Shape-shifter edition"
+  },
+  "Soldano® SLO® 100®": {
+    "recommendation": "Pair the Crunch model with a 4×12 and keep the gain low enough for chords to open up. Try Lead for sustained single-note parts.",
+    "image": "soldano-slo-100.jpeg",
+    "imageCaption": "Soldano SLO-100",
+    "productLink": "https://www.soldano.com/products/classic/amplifiers/slo-100-classic/"
+  }
+}

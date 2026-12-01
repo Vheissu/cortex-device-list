@@ -1,0 +1,522 @@
+{
+  "Fender® Princeton® with FatJimmy® C1060 Drivers": {
+    "image": "hardware/cabs/fat-jimmy-c1060.webp",
+    "imageCaption": "Fat Jimmy C1060 speaker",
+    "imageCredit": "Vintage Fender Amp Repair",
+    "imageSource": "https://vintagefenderamprepair.com/products/fat-jimmy-speakers-1",
+    "recommendation": "Start with a low-gain US Prince model and a ribbon mic for soft-edged blues. A dynamic mic brings back the pick attack for country."
+  },
+  "Fender® Princeton® with Jensen® C10R drivers": {
+    "image": "hardware/cabs/jensen-c10r.webp",
+    "imageCaption": "Jensen C10R speaker",
+    "imageCredit": "Jensen Loudspeakers",
+    "imageSource": "https://www.jensentone.com/vintage-ceramic/c10r",
+    "recommendation": "The small Princeton cabinet suits bright single-coil cleans. Move the mic towards the cone edge if harder picking gets spiky."
+  },
+  "Vox® AC15®  with Celestion® Alnico Blue drivers": {
+    "image": "hardware/cabs/celestion-blue.webp",
+    "imageCaption": "Celestion Blue speaker",
+    "imageCredit": "Celestion",
+    "imageSource": "https://celestion.com/product/celestion-blue/",
+    "recommendation": "Pair it with UK C15 TopBoost for chiming open chords. Keep the amp just at breakup so it cleans up when you lighten your pick attack."
+  },
+  "Fender® Deluxe® “Blackface” with Jensen® C12K drivers": {
+    "image": "hardware/cabs/jensen-c12k.webp",
+    "imageCaption": "Jensen C12K speaker",
+    "imageCredit": "Jensen Loudspeakers",
+    "imageSource": "https://www.jensentone.com/vintage-ceramic/c12k",
+    "recommendation": "Try it behind US DLX 65 Reissue with spring reverb for clean rhythm or surf. Keep the cab block on if you're sending the preset straight to a PA."
+  },
+  "Fender® Deluxe® 1x12 Eminence® GA-SC64": {
+    "image": "hardware/cabs/eminence-ga-sc64.webp",
+    "imageCaption": "Eminence GA-SC64 speaker",
+    "imageCredit": "Eminence",
+    "imageSource": "https://eminence.com/products/ga_sc64",
+    "recommendation": "Pair it with a slightly driven Deluxe model for blues leads. It's a good first comparison if the C12K cab feels too stiff under the pick."
+  },
+  "Fender® Deluxe® “Tweed” with WGS® G12Q drivers": {
+    "image": "hardware/cabs/wgs-g12q.webp",
+    "imageCaption": "Warehouse Guitar Speakers G12Q speaker",
+    "imageCredit": "Warehouse Guitar Speakers",
+    "imageSource": "https://wgsusa.com/products/12-g12q-20-watts",
+    "recommendation": "Try it with a low-powered tweed amp at the edge of breakup. It suits loose, gritty chord work and cleans up nicely when you roll back your guitar volume."
+  },
+  "Zilla® Mini Modern with Celestion® G12H150 Redback drivers": {
+    "image": "hardware/cabs/celestion-redback.webp",
+    "imageCaption": "Celestion G12H-150 Redback speaker",
+    "imageCredit": "Celestion",
+    "imageSource": "https://celestion.com/product/g12h-150-redback/",
+    "recommendation": "A compact 1×12 to audition under a high-gain head when an oversized 4×12 makes the lows feel too big. Try a dynamic mic off centre for lead lines.",
+    "asin": "B076FP8RGH",
+    "amazonProduct": "Celestion G12H-150 Redback speaker, 8 ohm"
+  },
+  "Fender® Tremolux® with Oxford® Alnico drivers": {
+    "image": "hardware/cabs/fender-tremolux.webp",
+    "imageCaption": "1963 Fender Tremolux head and matching 2×10 cabinets",
+    "imageCredit": "ATB Guitars",
+    "imageSource": "https://www.atbguitars.com/products/1963-fender-tremolux-head-mean-fiddler-2-cabs",
+    "recommendation": "Start with an American clean amp and slow tremolo. The 2×10 is a good option for vintage rhythm parts that need a clear attack."
+  },
+  "Mesa® Rectifier® 2x12 Legend V12": {
+    "image": "hardware/cabs/legend-v12.webp",
+    "imageCaption": "Eminence Legend V128 speaker",
+    "imageCredit": "Speakers and Amps",
+    "imageSource": "https://speakersandamps.com/products/eminence-legend-v128-12-guitar-speaker-authorized-distributor",
+    "recommendation": "Compare this with the Rectifier Vintage 30 2×12 at the same level. Start here for a driven rhythm tone if the V30's upper mids crowd the vocal."
+  },
+  "Mesa® Rectifier® with Celestion® Vintage 30 drivers": {
+    "image": "hardware/cabs/mesa-rectifier-212.webp",
+    "imageCaption": "Current MESA/Boogie 2×12 Horizontal Rectifier cabinet",
+    "imageCredit": "MESA/Boogie",
+    "imageSource": "https://www.gibson.com/products/mesa-boogie-2x12-horizontal-rectifier-cabinet-black-bronco",
+    "recommendation": "Good first stop for a Rectifier rhythm patch at moderate gain. Try a close dynamic mic and lower the amp bass before adding a steep cab low cut.",
+    "productLink": "https://www.gibson.com/products/mesa-boogie-2x12-horizontal-rectifier-cabinet-black-bronco"
+  },
+  "Roland® JC-120®": {
+    "image": "hardware/cabs/roland-jc120.webp",
+    "imageCaption": "Roland JC-120 Jazz Chorus combo",
+    "imageCredit": "Roland",
+    "imageSource": "https://www.roland.com/au/products/jc-120/",
+    "recommendation": "Use it with a clean amp, then run stereo chorus and reverb after the cab for a wide direct sound. The cab block supplies the speaker response.",
+    "productLink": "https://www.roland.com/au/products/jc-120/",
+    "asin": "B010TWNTZG",
+    "amazonProduct": "Roland JC-120 Jazz Chorus combo"
+  },
+  "Suhr® Cab with Celestion® V-Type drivers": {
+    "image": "hardware/cabs/celestion-v-type.webp",
+    "imageCaption": "Celestion V-Type speaker",
+    "imageCredit": "Celestion",
+    "imageSource": "https://celestion.com/product/v-type/",
+    "recommendation": "Pair it with a mildly driven British amp for rhythm guitar with enough top end to keep suspended chords clear.",
+    "asin": "B00FQFBNZU",
+    "amazonProduct": "Celestion V-Type speaker, 8 ohm"
+  },
+  "VOX® AC30® Top Boost with Celestion® Alnico “Silver Bell” drivers": {
+    "image": "hardware/cabs/celestion-silver-bell.webp",
+    "imageCaption": "Period Celestion T1088 Silver Bell speakers",
+    "imageCredit": "The Vox AC30 Website",
+    "imageSource": "https://www.voxac30.org.uk/vox_ac30_celestion_silver.html",
+    "recommendation": "Start with UK C30 TopBoost for clear arpeggios and jangly rhythm. A ribbon can take the edge off a bright single-coil guitar."
+  },
+  "VOX® AC30® with Celestion® Pre-Rola Greenback Pulsonic drivers": {
+    "image": "hardware/cabs/celestion-pulsonic-1969.webp",
+    "imageCaption": "1969 Celestion G12M Greenback with a Pulsonic cone",
+    "imageCredit": "Bygone Tones - Vintage Guitar Speakers & Cabs",
+    "imageSource": "https://reverb.com/item/86211237-vintage-feb-1969-celestion-pre-rola-t1221-g12m-greenback-pulsonic-003-cone-marshall-basketweave-period-16-ohm-75hz",
+    "recommendation": "Compare this period Greenback AC30 with the Silver Bell AC30 using the same mic and gain. Try the Greenback first for crunch chords."
+  },
+  "Fender® Cab with Celestion® A-Type 12” drivers": {
+    "image": "hardware/cabs/celestion-a-type.webp",
+    "imageCaption": "Celestion A-Type speaker",
+    "imageCredit": "Celestion",
+    "imageSource": "https://celestion.com/product/a-type/",
+    "recommendation": "Try it with an American clean amp if you want room for fuzz or a drive pedal. It also makes a good clean platform for tremolo."
+  },
+  "Fender® Twin Reverb® with Jensen® C12K-2 drivers": {
+    "image": "hardware/cabs/jensen-c12k-2.webp",
+    "imageCaption": "Jensen C12K-2 speaker",
+    "imageCredit": "Jensen Loudspeakers",
+    "imageSource": "https://www.jensentone.com/vintage-ceramic/c12k-2",
+    "recommendation": "Neural DSP lists a C12K-2 for this model despite the C12Q name. Start with a Twin model and use the CK2 cab as a level-matched comparison."
+  },
+  "Fender® Twin Reverb® 2x12 Jensen C12K-2": {
+    "image": "hardware/cabs/jensen-c12k-2.webp",
+    "imageCaption": "Jensen C12K-2 speaker",
+    "imageCredit": "Jensen Loudspeakers",
+    "imageSource": "https://www.jensentone.com/vintage-ceramic/c12k-2",
+    "recommendation": "A good starting cab for a Twin Reverb clean. Let the bass guitar carry the bottom by rolling off a little low end in the cab block."
+  },
+  "Zilla® Cab with Celestion® Creamback G12H-75 drivers": {
+    "image": "hardware/cabs/celestion-creamback.webp",
+    "imageCaption": "Celestion G12H-75 Creamback speaker",
+    "imageCredit": "Celestion",
+    "imageSource": "https://celestion.com/product/g12h-75-creamback/",
+    "recommendation": "Try it under a British crunch amp for lead guitar that needs body and pick definition. Move the mic off centre before cutting treble at the amp.",
+    "asin": "B00ECERH9W",
+    "amazonProduct": "Celestion G12H-75 Creamback speaker, 8 ohm"
+  },
+  "Zilla® Fatboy 2x12 2002 with Celestion® UK Vintage 30": {
+    "image": "hardware/cabs/zilla-fatboy.webp",
+    "imageCaption": "Current Zilla Fatboy 2×12 cabinet",
+    "imageCredit": "Zilla Cabs",
+    "imageSource": "https://www.zillacabs.com/fatboy",
+    "recommendation": "Use this Zilla Fatboy IR for V30 rhythm crunch without starting from a 4×12. Level-match it with the Mesa 2×12 to hear how the enclosures differ."
+  },
+  "Zilla® Open with Celestion® Alnico Gold drivers": {
+    "image": "hardware/cabs/celestion-gold.webp",
+    "imageCaption": "Celestion Gold speaker",
+    "imageCredit": "Celestion",
+    "imageSource": "https://celestion.com/product/celestion-gold/",
+    "recommendation": "An open-back option for overdriven arpeggios. Keep a little headroom at the amp and use the cab to hold the upper notes together."
+  },
+  "Fender® Bassman® Tweed with Jensen® P10R drivers": {
+    "image": "hardware/cabs/jensen-p10r.webp",
+    "imageCaption": "Jensen P10R speaker",
+    "imageCredit": "Jensen Loudspeakers",
+    "imageSource": "https://www.jensentone.com/vintage-alnico/p10r",
+    "recommendation": "Try US Tweed Basslad Normal with the amp on the edge of breakup. A light pick attack gives you clean chords without touching the preset.",
+    "asin": "B0002E591E",
+    "amazonProduct": "Jensen P10R speaker, 8 ohm"
+  },
+  "Bogner® Ubercab® with Celestion® T75 drivers": {
+    "image": "hardware/cabs/bogner-uberkab.webp",
+    "imageCaption": "Bogner Uberkab 4×12 cabinet",
+    "imageCredit": "Guitarguitar",
+    "imageSource": "https://www.guitarguitar.co.uk/product/06020318042429--bogner-412-uberkab-with-black-grille-cloth",
+    "recommendation": "Try the T75 side of the Uberkab with an already mid-forward amp. Blend in a little of the V30 version when the riff needs more presence.",
+    "asin": "B002HHLNXW",
+    "amazonProduct": "Celestion G12T-75 replacement speaker, 16 ohm"
+  },
+  "Bogner® Ubercab® with Celestion® Vintage 30 drivers": {
+    "image": "hardware/cabs/bogner-uberkab.webp",
+    "imageCaption": "Bogner Uberkab 4×12 cabinet",
+    "imageCredit": "Guitarguitar",
+    "imageSource": "https://www.guitarguitar.co.uk/product/06020318042429--bogner-412-uberkab-with-black-grille-cloth",
+    "recommendation": "Start here for distorted riffs that need a firm upper-mid voice. The T75 Uberkab makes a useful second cab if one mic feels too pointed."
+  },
+  "Marshall® 1935B® Alnico Cream": {
+    "image": "hardware/cabs/celestion-cream.webp",
+    "imageCaption": "Celestion Cream alnico speaker",
+    "imageCredit": "Celestion",
+    "imageSource": "https://celestion.com/product/celestion-cream/",
+    "recommendation": "Pair this 4×12 with a low-gain Plexi-style model for broad chords and a soft attack. Leave some room for the amp to clean up.",
+    "asin": "B00WWUQ7SK",
+    "amazonProduct": "Celestion Cream alnico speaker, 16 ohm"
+  },
+  "Marshall® 1960A® with Celestion® G12M25 drivers": {
+    "image": "hardware/cabs/marshall-1960a.webp",
+    "imageCaption": "Current Marshall 1960A angled cabinet",
+    "imageCredit": "Marshall",
+    "imageSource": "https://www.marshall.com/us/en/product/1960a-4x12-angled-cabinet",
+    "recommendation": "Try the 75 Hz Greenback IR with a Plexi model for punchy classic-rock rhythm. Start with less presence than you would on a modern high-gain patch.",
+    "asin": "B00236U5VI",
+    "amazonProduct": "Celestion G12M Greenback replacement speaker, 16 ohm"
+  },
+  "Marshall® 1960B® with Celestion® Pulsonic Greenback drivers": {
+    "image": "hardware/cabs/marshall-1960b-1971.webp",
+    "imageCaption": "1971 Marshall 1960B cabinet with Pulsonic Greenbacks",
+    "imageCredit": "Peter's Gear Garage",
+    "imageSource": "https://reverb.com/item/90183916-awesome-1971-marshall-model-1960b-straight-cab-celestion-greenback-speakers-pulsonic-cones",
+    "recommendation": "Start with a low-gain British head and a ribbon for a rounded vintage crunch. Audition the 90s Greenback model at equal level before changing the amp EQ."
+  },
+  "Marshall® 1960B® with Celestion® Greenback drivers": {
+    "image": "hardware/cabs/celestion-greenback.webp",
+    "imageCaption": "Current Celestion G12M Greenback speaker",
+    "imageCredit": "Celestion",
+    "imageSource": "https://celestion.com/product/g12m-greenback/",
+    "recommendation": "Good first choice for British blues-rock riffs. Let the middles sit forward and use the cab mic to tame fizz before turning down amp presence.",
+    "asin": "B00236U5VI",
+    "amazonProduct": "Celestion G12M Greenback replacement speaker, 16 ohm"
+  },
+  "Marshall® 1960B® with Celestion® Marshall® Vintage 30 drivers": {
+    "image": "hardware/cabs/marshall-1960b.webp",
+    "imageCaption": "Current Marshall 1960B straight cabinet",
+    "imageCredit": "Marshall",
+    "imageSource": "https://www.marshall.com/us/en/product/1960b-4x12-base-cabinet",
+    "recommendation": "The Marshall V30 IR gives a mid-forward starting point for hard-rock rhythm. Angle the mic away from the centre if the pick attack gets sharp."
+  },
+  "Marshall® 2551B® with Celestion® drivers": {
+    "image": "hardware/cabs/marshall-2551b-1987.webp",
+    "imageCaption": "1987 Marshall 2551B Silver Jubilee cabinet",
+    "imageCredit": "Brass City Pawn",
+    "imageSource": "https://reverb.com/item/71496095-marshall-2551b-vintage-1987-silver-jubilee-original-4x12-straight-300w-guitar-cabinet",
+    "recommendation": "Pair it with Brit UBL Lead for a pushed Jubilee sound. This cabinet is a useful reference when dialling in the amp mids."
+  },
+  "Mesa® Standard OS Angled with Celestion® Vintage 30 drivers": {
+    "image": "hardware/cabs/mesa-rectifier-412-standard-slant.webp",
+    "imageCaption": "Current MESA/Boogie Rectifier Standard oversized slant 4×12",
+    "imageCredit": "MESA/Boogie",
+    "imageSource": "https://www.gibson.com/products/mesa-boogie-4x12-rectifier-standard-slant-cabinet-black-bronco",
+    "recommendation": "Use this oversized cab to give a Rectifier model weight. Back the amp bass off if fast palm mutes leave too much low end ringing.",
+    "productLink": "https://www.gibson.com/products/mesa-boogie-4x12-rectifier-standard-slant-cabinet-black-bronco"
+  },
+  "Mesa® Oversize Angle 2003 with Celestion® UK Vintage 30": {
+    "image": "hardware/cabs/mesa-rectifier-412-standard-slant.webp",
+    "imageCaption": "Current MESA/Boogie Rectifier Standard oversized slant 4×12",
+    "imageCredit": "MESA/Boogie",
+    "imageSource": "https://www.gibson.com/products/mesa-boogie-4x12-rectifier-standard-slant-cabinet-black-bronco",
+    "recommendation": "Start here for a big double-tracked rhythm sound. Compare the 2001 oversized IR before deciding how much low end to cut.",
+    "productLink": "https://www.gibson.com/products/mesa-boogie-4x12-rectifier-standard-slant-cabinet-black-bronco"
+  },
+  "Mesa® Traditional Angled with Celestion® Vintage 30 drivers": {
+    "image": "hardware/cabs/mesa-rectifier-412-traditional-slant.webp",
+    "imageCaption": "Current MESA/Boogie Rectifier Traditional slant 4×12",
+    "imageCredit": "MESA/Boogie",
+    "imageSource": "https://www.gibson.com/products/mesa-boogie-4x12-rectifier-traditional-slant-cabinet-black-bronco",
+    "recommendation": "Try the smaller Traditional box for tightly played riffs. Switch to the Standard OS version with the same mic to hear how cabinet size changes the low end.",
+    "productLink": "https://www.gibson.com/products/mesa-boogie-4x12-rectifier-traditional-slant-cabinet-black-bronco"
+  },
+  "Mesa® Traditional Straight with Celestion® G12H30 drivers": {
+    "image": "hardware/cabs/mesa-rectifier-412-traditional-straight.webp",
+    "imageCaption": "Current MESA/Boogie Rectifier Traditional straight 4×12",
+    "imageCredit": "MESA/Boogie",
+    "imageSource": "https://www.gibson.com/products/mesa-boogie-4x12-rectifier-traditional-straight-cabinet-black-bronco",
+    "recommendation": "Try the G12H30-loaded IR for a rock lead that needs a firm low end and some treble bite. A ribbon can help if the presence control is doing too much work.",
+    "productLink": "https://www.gibson.com/products/mesa-boogie-4x12-rectifier-traditional-straight-cabinet-black-bronco"
+  },
+  "Mesa® Traditional Straight with Celestion® Vintage 30 drivers": {
+    "image": "hardware/cabs/mesa-rectifier-412-traditional-straight.webp",
+    "imageCaption": "Current MESA/Boogie Rectifier Traditional straight 4×12",
+    "imageCredit": "MESA/Boogie",
+    "imageSource": "https://www.gibson.com/products/mesa-boogie-4x12-rectifier-traditional-straight-cabinet-black-bronco",
+    "recommendation": "Start with it for a focused V30 rhythm sound. Compare it with the oversized straight cab if the preset needs more depth.",
+    "productLink": "https://www.gibson.com/products/mesa-boogie-4x12-rectifier-traditional-straight-cabinet-black-bronco"
+  },
+  "Diezel® Front Loaded with Celestion® Vintage 30 drivers": {
+    "image": "hardware/cabs/diezel-front-loaded.webp",
+    "imageCaption": "Diezel front-loaded 4×12 cabinet",
+    "imageCredit": "Diezel Amplification",
+    "imageSource": "https://www.diezelamplification.com/cabinets/",
+    "recommendation": "Pair it with a high-gain Diezel model for precise palm mutes. Start with the gain lower than usual and use the mic to set the bite.",
+    "productLink": "https://www.diezelamplification.com/cabinets/"
+  },
+  "ENGL® V30®": {
+    "image": "hardware/cabs/engl-e412vsb.webp",
+    "imageCaption": "ENGL E412VSB Vintage 30 cabinet",
+    "imageCredit": "ENGL Amplifiers",
+    "imageSource": "https://www.engl-usa.com/products/32540-e412vsb",
+    "recommendation": "Try it with an ENGL-style high-gain model for tight rhythm picking. Move the mic off centre if the upper mids become too prominent.",
+    "productLink": "https://www.engl-usa.com/products/32540-e412vsb"
+  },
+  "EVH® Straight with Celestion® G12EVH drivers": {
+    "image": "hardware/cabs/celestion-g12-evh.webp",
+    "imageCaption": "Celestion G12 EVH speaker",
+    "imageCredit": "Celestion",
+    "imageSource": "https://celestion.com/product/g12-evh/",
+    "recommendation": "Try it under the 5150III blue channel for classic hard-rock crunch. Keep the amp's presence low at first and bring it up by ear.",
+    "asin": "B0012TBIHM",
+    "amazonProduct": "Celestion G12 EVH speaker, 8 ohm"
+  },
+  "Orange® PPC412 with Celestion® Vintage 30 drivers": {
+    "image": "hardware/cabs/orange-ppc412.webp",
+    "imageCaption": "Orange PPC412 cabinet",
+    "imageCredit": "Orange Amplification",
+    "imageSource": "https://orangeamps.com/products/ppc412",
+    "recommendation": "Pair a PPC412 IR with an Orange-style crunch amp for thick power chords. Compare the 2002 and 2003 IRs at equal level with the same mic position.",
+    "productLink": "https://orangeamps.com/products/ppc412"
+  },
+  "Hiwatt® SE4123® 4x12": {
+    "image": "hardware/cabs/hiwatt-se4123.webp",
+    "imageCaption": "1970s Hiwatt SE4123 cabinet",
+    "imageCredit": "Chicago Music Exchange",
+    "imageSource": "https://www.chicagomusicexchange.com/products/hiwatt-4x12-cabinet-1199821",
+    "recommendation": "Start with Watt D103 Normal for punchy clean pedals or open rock chords. Add a drive in front when you want the attack to stay clear."
+  },
+  "Zilla® Custom with Celestion® Vintage 30 drivers": {
+    "image": "hardware/cabs/celestion-vintage-30.webp",
+    "imageCaption": "Current Celestion Vintage 30 speaker",
+    "imageCredit": "Celestion",
+    "imageSource": "https://celestion.com/product/vintage-30/",
+    "recommendation": "A practical V30 4×12 for modern rhythm. Blend a ribbon with the dynamic to thicken single notes while keeping the pick audible."
+  },
+  "Ampeg® SVT® 115HE®": {
+    "image": "hardware/cabs/ampeg-svt-15e.webp",
+    "imageCaption": "Ampeg SVT-15E, a related 1×15 cabinet",
+    "imageCredit": "Russo Music",
+    "imageSource": "https://www.russomusic.com/products/ampeg-classic-series-1x15-speaker-cabinet",
+    "recommendation": "Neural DSP lists this as an SVT-115HE. Try the 1×15 IR for round fingerstyle bass and blend in a clean DI if you need more attack."
+  },
+  "Darkglass® DG212N® with custom Eminence® neodymium drivers": {
+    "image": "hardware/cabs/darkglass-dg212n.webp",
+    "imageCaption": "Darkglass DG212N 2×12 cabinet",
+    "imageCredit": "Darkglass Japan",
+    "imageSource": "https://darkglassjp.com/product/",
+    "recommendation": "Neural DSP lists the DG212N 2×12 as the source despite the 210 name. Try it under a modern bass preamp for clear low strings and audible pick attack."
+  },
+  "Fender® Bassman® with Jensen® P10Q drivers": {
+    "image": "hardware/cabs/jensen-p10q.webp",
+    "imageCaption": "Jensen P10Q speaker",
+    "imageCredit": "Jensen Loudspeakers",
+    "imageSource": "https://www.jensentone.com/vintage-alnico/p10q",
+    "recommendation": "Try this tweed 4×10 with a lightly driven bass amp when you want the notes to sit in the mids. Blend a clean DI if you need weight below the cab."
+  },
+  "Marshall® 1935A® with Celestion® G12M25 drivers": {
+    "image": "hardware/cabs/marshall-1935a.webp",
+    "imageCaption": "1974–75 Marshall 1935A cabinet under a matching-style amp head",
+    "imageCredit": "Tonefest Guitar Gallery",
+    "imageSource": "https://www.tonefestguitargallery.com/products/marshall-1935a-cab-1974-75",
+    "recommendation": "Try it alongside a clean DI for gritty bass. Use the cab for the driven mids and let the DI carry the deepest notes."
+  },
+  "Ampeg® SVT® 810® with custom Eminence® ceramic drivers": {
+    "image": "hardware/cabs/ampeg-svt-810-1971.webp",
+    "imageCaption": "1971 Ampeg SVT 8×10 cabinet",
+    "imageCredit": "Manchester Music Mill",
+    "imageSource": "https://manchestermusicmill.com/ampeg-1971-svt-8x10-bass-speaker-cab-4-ohms-300-watts-x8108-vintage/",
+    "recommendation": "Start with an SVT model and a little amp drive for classic rock bass. Back off the amp treble before committing to a heavy high cut."
+  },
+  "Matchless Amplifiers® DC30® Sig A": {
+    "image": "matchless-dc30.jpg",
+    "imageCaption": "Matchless DC-30 combo",
+    "imageCredit": "Matchless Amplifiers",
+    "imageSource": "https://www.matchlessamplifiers.com/amplifiers-and-cabinets/c-30",
+    "recommendation": "A good first cab for the DC-30 model at the edge of breakup. Swap to Sig B with the same mic before compensating with amp EQ."
+  },
+  "Matchless Amplifiers® DC30® Sig B": {
+    "image": "matchless-dc30.jpg",
+    "imageCaption": "Matchless DC-30 combo",
+    "imageCredit": "Matchless Amplifiers",
+    "imageSource": "https://www.matchlessamplifiers.com/amplifiers-and-cabinets/c-30",
+    "recommendation": "Compare the Sig B speaker with Sig A on the same open chords. Keep whichever gives the guitar the right amount of pick attack in the mix."
+  },
+  "Matchless Amplifiers® Chieftain® Sig 02": {
+    "image": "matchless-chieftain.jpeg",
+    "imageCaption": "Matchless Chieftain combo",
+    "imageCredit": "Matchless Amplifiers",
+    "imageSource": "https://www.matchlessamplifiers.com/amplifiers-and-cabinets/chieftain",
+    "recommendation": "Try the signature-speaker IR for an open clean or pushed rhythm patch. Compare the Chieftain V30 IR when you need a more focused lead."
+  },
+  "Matchless Amplifiers® Chieftain® V30 02": {
+    "image": "matchless-chieftain.jpeg",
+    "imageCaption": "Matchless Chieftain combo",
+    "imageCredit": "Matchless Amplifiers",
+    "imageSource": "https://www.matchlessamplifiers.com/amplifiers-and-cabinets/chieftain",
+    "recommendation": "Start here for a Chieftain crunch part that needs more midrange presence. Use the Sig 02 IR as a reference before changing gain."
+  },
+  "Fender® Princeton® “Brownface” with Celestion® G10 Alnico Gold Speakers": {
+    "image": "hardware/cabs/celestion-g10-gold.webp",
+    "imageCaption": "Celestion G10 Gold speaker",
+    "imageCredit": "Celestion",
+    "imageSource": "https://celestion.com/product/celestion-g10-gold/",
+    "recommendation": "Pair it with a small vintage American combo for clean chord work and light overdrive. Try a dynamic mic at the cone edge if the Gold sounds too bright."
+  },
+  "Marshall® 1933 with Eminence® Patriot Series® Texas Heat® Speakers": {
+    "image": "hardware/cabs/eminence-texas-heat.webp",
+    "imageCaption": "Eminence Texas Heat speaker",
+    "imageCredit": "Eminence",
+    "imageSource": "https://eminence.com/products/texas_heat",
+    "recommendation": "Try a small British head and a warm drive for blues leads. The Texas Heat is a good option when you want the guitar to stay full without adding a larger cabinet."
+  },
+  "Two Rock® Open Back with ElectroVoice® EVM12L Speakers": {
+    "image": "hardware/cabs/electro-voice-evm12l.webp",
+    "imageCaption": "Electro-Voice EVM12L Classic speaker",
+    "imageCredit": "GoKnight",
+    "imageSource": "https://goknight.com/electro-voice-ev-evm12l8ohmclassic-2-inch-200-watt-guitar-speaker-8-ohm/",
+    "recommendation": "Use the Two-Rock EVM12L IR behind a clean American-style amp for firm single notes. It gives overdriven lead patches room to keep their pick attack."
+  },
+  "Two Rock® Open Back with Celestion® G12-65 Speakers": {
+    "image": "hardware/cabs/celestion-g12-65.webp",
+    "imageCaption": "Celestion Heritage G12-65 reissue speaker",
+    "imageCredit": "Celestion",
+    "imageSource": "https://celestion.com/product/Heritage-Series-G12-65/",
+    "recommendation": "A good start for smooth lead overdrive through the Two-Rock open back. Try it when a Vintage 30's upper mids feel too sharp."
+  },
+  "Two Rock® Open Back with K&M® 65 Speakers": {
+    "image": "hardware/cabs/two-rock-open-212.webp",
+    "imageCaption": "Current Two-Rock 2×12 cabinet",
+    "imageCredit": "Two-Rock Amplifiers",
+    "imageSource": "https://www.two-rock.com/cabs/",
+    "recommendation": "Start with a clean amp and get the drive from a low-gain pedal. Compare the K&M 65 response with the EVM12L and G12-65 versions before touching the amp EQ.",
+    "productLink": "https://www.two-rock.com/cabs/"
+  },
+  "Fender Blonde Bassman® with Celestion® Vintage 30® Speakers": {
+    "image": "hardware/cabs/fender-blonde-bassman.webp",
+    "imageCaption": "1962 Fender Blonde Bassman head and 2×12 cabinet",
+    "imageCredit": "Carter Vintage Guitars",
+    "imageSource": "https://cartervintage.com/shop/fender-bassman-6g6-a-head-w-2x12-cabinet-1962-blonde/3JjsaG5I82zxeLlDmM72XKzTmgL",
+    "recommendation": "Try the Blonde Bassman V30 with a clean-to-crunch amp for dense chord work. This is a useful first comparison when a tweed 4×10 feels too light in the mids."
+  },
+  "Fender Tweed Twin® with Weber® Classic Alnico® Speakers": {
+    "image": "hardware/cabs/weber-classic-alnico.webp",
+    "imageCaption": "Weber 12A150 Classic Alnico family speaker",
+    "imageCredit": "Banzai Music",
+    "imageSource": "https://www.banzaimusic.com/Weber-Vintage-12A150-8-RIBBED-50W.html",
+    "recommendation": "Try it with US HP Tweed TWN Normal for big vintage cleans. Run the bright channel with a ribbon mic if the sound gets too sharp."
+  },
+  "Zilla® Open with Celestion® Classic Lead 80® Speakers": {
+    "image": "hardware/cabs/celestion-classic-lead.webp",
+    "imageCaption": "Celestion Classic Lead 80 speaker",
+    "imageCredit": "Celestion",
+    "imageSource": "https://celestion.com/product/Classic-Lead/",
+    "recommendation": "Choose this open Zilla for driven leads where the notes need to stay distinct. Keep the mic a little off centre to preserve definition without extra fizz."
+  },
+  "Zilla® Open with Celestion® G12-65® Speakers": {
+    "image": "hardware/cabs/celestion-g12-65.webp",
+    "imageCaption": "Celestion Heritage G12-65 reissue speaker",
+    "imageCredit": "Celestion",
+    "imageSource": "https://celestion.com/product/Heritage-Series-G12-65/",
+    "recommendation": "Start here with a bright amp if you're after rounder rhythm crunch. Compare it with the Zilla Classic Lead 80 before reaching for the high cut."
+  },
+  "Marshall® 1960A® with Celestion® G12T-75® 80s Speakers": {
+    "image": "hardware/cabs/celestion-g12t-75.webp",
+    "imageCaption": "Current Celestion G12T-75 speaker",
+    "imageCredit": "Celestion",
+    "imageSource": "https://celestion.com/product/g12t-75/",
+    "recommendation": "Pair it with a JCM-style amp for 80s rock rhythm. Keep some amp mids in the patch if the guitar needs to sit above bass and cymbals.",
+    "asin": "B002HHLNXW",
+    "amazonProduct": "Celestion G12T-75 replacement speaker, 16 ohm"
+  },
+  "Marshall® 1960A® with Celestion® G12-50GL® Lynchback® Speakers": {
+    "image": "hardware/cabs/celestion-lynchback.webp",
+    "imageCaption": "Celestion G12-50GL Lynchback speaker",
+    "imageCredit": "Celestion",
+    "imageSource": "https://celestion.com/product/g12-50gl-lynchback/",
+    "recommendation": "Use it with a hot-rodded British amp for lead parts that need forward mids. Start with a close dynamic and pull the presence down if top-string bends get brittle."
+  },
+  "Mesa® Boogie® Custom with Celestion® Black Shadow® Speakers": {
+    "image": "hardware/cabs/mesa-black-shadow.webp",
+    "imageCaption": "MESA/Boogie Celestion Custom 90 Black Shadow speaker",
+    "imageCredit": "MESA/Boogie",
+    "imageSource": "https://store.mesaboogie.com/products/speaker-12-celestion-custom-90-uk-made.html",
+    "recommendation": "Try it under a Mark-style amp for a firm rhythm sound. Compare it with a Rectifier V30 cab before changing the amp EQ."
+  },
+  "Mesa® Boogie® Stiletto® with Celestion® Vintage 30® Speakers": {
+    "image": "hardware/cabs/mesa-stiletto-reverb.webp",
+    "imageCaption": "MESA/Boogie Stiletto 4×12 cabinet",
+    "imageCredit": "krullsynth",
+    "imageSource": "https://reverb.com/item/29287714-mesa-boogie-4x12-stiletto-rectifier-guitar-cabinet",
+    "recommendation": "Pair this tighter cab with an EL34 crunch amp for clear power chords. Try a lower gain setting for double-tracking."
+  },
+  "Cornford® RK412® with Celestion® Vintage 30 Speakers": {
+    "image": "hardware/cabs/cornford-412.webp",
+    "imageCaption": "Cornford 4×12 cabinet",
+    "imageCredit": "Chicago Music Exchange",
+    "imageSource": "https://www.chicagomusicexchange.com/products/cornford-4x12-cabinet-1199793",
+    "recommendation": "Use it with a British crunch head and a close dynamic for hard-rock rhythm. Blend in a little ribbon if the high end feels dry."
+  },
+  "VHT® FatBottom® with Eminence® P50e® Speakers": {
+    "image": "hardware/cabs/fryette-fatbottom.webp",
+    "imageCaption": "Fryette-branded FatBottom 412 cabinet",
+    "imageCredit": "Fryette Amplification",
+    "imageSource": "https://fryette.com/fatbottom-412-cabinet/",
+    "recommendation": "Try it under a Pittbull-style amp for fast, percussive rhythm. Set the amp bass by listening to muted low notes before touching the cab EQ."
+  },
+  "Ampeg® B410HE® with 90s Speakers": {
+    "image": "hardware/cabs/ampeg-b410he.webp",
+    "imageCaption": "2000s Ampeg B410HE cabinet",
+    "imageCredit": "Oscar Guitars",
+    "imageSource": "https://www.oscarguitars.se/en/archive/7020-2000s-ampeg-b410he-4x10-8-ohm-bass-speaker-cabinet.html",
+    "recommendation": "Try this 4×10 with a lightly driven bass amp for an articulate fingerstyle sound. Add a little clean DI if the fundamental needs more weight."
+  },
+  "Ampeg® SVT810® with 90s Eminence® Speakers": {
+    "image": "hardware/cabs/ampeg-svt-810-1990s.webp",
+    "imageCaption": "1990s Ampeg SVT-810-EN cabinet",
+    "imageCredit": "All Music Inc's Musicdungeon",
+    "imageSource": "https://reverb.com/item/51290-ampeg-svt-810-en-8x10-electric-bass-guitar-amplifier-amp-cabinet-cab-slm-1990-s-black",
+    "recommendation": "Try the 90s 8×10 IR for picked rock bass. Compare it with the 70s model at equal level and pick the one that outlines the rhythm most clearly."
+  },
+  "Darkglass® D210C® with custom Eminence® ceramic drivers": {
+    "image": "hardware/cabs/darkglass-d210c.webp",
+    "imageCaption": "Darkglass DG210C cabinet",
+    "imageCredit": "Gear4music",
+    "imageSource": "https://www.gear4music.com/Guitar-and-Bass/DISC-Darkglass-DG-210C-2x10-Bass-Cabinet-Nearly-New/2C98",
+    "recommendation": "Try this 2×10 as the cab for a modern bass preamp. Keep a little clean DI alongside a heavy drive so the low notes stay easy to follow."
+  },
+  "Marshall® 1960TV® with Celestion® G12M25 drivers": {
+    "image": "hardware/cabs/marshall-1960tv.webp",
+    "imageCaption": "Marshall 1960TV tall 4×12 cabinet",
+    "imageCredit": "Marshall Japan",
+    "imageSource": "https://www.marshallamps.jp/products/cabinets/1960tv/",
+    "recommendation": "Pair the tall Greenback 4×12 with a vintage British head for full crunch chords. Back off the low end if it starts getting in the bass player's way.",
+    "productLink": "https://www.marshallamps.jp/products/cabinets/1960tv/",
+    "asin": "B00236U5VI",
+    "amazonProduct": "Celestion G12M Greenback replacement speaker, 16 ohm"
+  },
+  "Mesa® Standard OS Straight with Celestion® Vintage 30 drivers": {
+    "image": "hardware/cabs/mesa-rectifier-412-standard-straight.webp",
+    "imageCaption": "Current MESA/Boogie Rectifier Standard oversized straight 4×12",
+    "imageCredit": "MESA/Boogie",
+    "imageSource": "https://www.gibson.com/products/mesa-boogie-4x12-rectifier-standard-straight-cabinet-black-bronco",
+    "recommendation": "Try this for low-tuned riffs with a high-gain Rectifier model. Bring the bass down on the amp and use the cab low cut only as far as the mix needs.",
+    "productLink": "https://www.gibson.com/products/mesa-boogie-4x12-rectifier-standard-straight-cabinet-black-bronco"
+  }
+}

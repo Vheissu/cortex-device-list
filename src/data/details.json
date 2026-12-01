@@ -5,7 +5,7 @@
         "brand": "Bogner®",
         "model": "Shiva® 20th Anniversary",
         "description": "The Bogner Shiva Guitar Amp Head 20th Anniversary comes with a pair of KT88's and the amp is rated at 90 watts. The clean channel has an entire new boost circuit. Unlike the tone stack bypass boost on the other Shiva model this boost has a separate gain stage which brings this channel into Plexi territory when boost is engaged. The tone controls stay in the circuit and affect the sound.",
-        "productLink": "http://www.bogneramplification.com/shiva",
+        "productLink": "https://s3.amazonaws.com/sonicc/uploads/Bogner-Shiva.pdf",
         "copyright": "All images and product descriptions are copyright Bogner Amplification.",
         "images": [
             {
@@ -47,7 +47,6 @@
         "model": "JCM800® 2203",
         "description": "The Marshall 2203 was created in 1975 and was one of the first Mrshall Master Volume amps. The \"JCM\" stands for Jim's full initials — James Charles Marshall. Played by iconic artists such as Dave Grohl, John Frusciante, Slash and Kirk Hammet, the JCM800 boasts an impressive array of artists who lean on its distinct aggression for their sound.",
         "productLink": "https://marshall.com/amps/products/amps/vintage-reissues/jcm800-2203",
-        "amazonAffiliateLink": "https://amzn.to/4iw7uXJ",
         "copyright": "All images and product descriptions are copyright Marshall Amplification PLC.",
         "images": [
             {
@@ -440,7 +439,6 @@
         "brand": "ProCo",
         "model": "RAT Distortion",
         "description": "The ProCo RAT is a legendary distortion pedal designed by Scott Burnham and Steve Kiraly in Kalamazoo, Michigan in 1978. Named after the rat-infested basement where it was designed, only twelve 'Bud Box' prototypes were initially produced before mass production began in 1979. The RAT's distinctive sound comes from its LM308 op-amp gain stage with hard-clipping diodes. The unique Filter control is a low-pass filter that can sweep almost the entire audio spectrum from 475Hz to 32KHz. The RAT has spawned numerous variants including the RAT2, Turbo RAT (with LED clipping), and You Dirty RAT (with germanium diodes), and its simple yet effective circuit has made it one of the most enduring distortion pedals in rock history.",
-        "productLink": "https://www.procosound.com/product/rat2",
         "copyright": "All images and product descriptions are copyright Pro Co Sound, Inc.",
         "images": [],
         "meta": [
@@ -512,7 +510,7 @@
         "brand": "Marshall",
         "model": "1959 Super Lead 100",
         "description": "The Marshall 1959 Super Lead 100, commonly known as the 'Plexi' due to its gold-colored Plexiglas control panels, is one of the most iconic guitar amplifiers ever made. Produced between 1966 and 1981, it was developed after Pete Townshend of The Who asked Jim Marshall to build him a more powerful amp. The result was a 100-watt beast that, paired with two 4x12 speaker cabinets, created the legendary 'Marshall stack'. The Super Lead features two channels with four inputs (often jumpered together for a thicker tone) and no master volume - it needed to be played loud to sound its best. The celebrated Plexi-era amps made between 1967 and 1969 are considered the most revered, and their aggressive, midrange-heavy sound helped establish Marshall's signature 'crunch' tone.",
-        "productLink": "https://marshall.com/amps/products/amps/vintage-reissues/1959slp",
+        "productLink": "https://www.marshall.com/au/en/product/1959-handwired-head",
         "copyright": "All images and product descriptions are copyright Marshall Amplification PLC.",
         "images": [],
         "meta": [
@@ -580,7 +578,7 @@
         "brand": "Marshall",
         "model": "2555 Silver Jubilee",
         "description": "The Marshall Silver Jubilee was introduced in 1987 to celebrate 25 years of Marshall amps and Jim Marshall's 50 years in rock 'n' roll, hence the model number 2555 (25/50). Produced for only a single year, these amps quickly became rare collector's pieces fetching premium prices. Based on the JCM800 2203 and 2204 models, the Silver Jubilee added more gain via diode clipping and a half-power mode to achieve great tones at lower volumes. The distinctive silver covering and chrome panel made it visually iconic, while its tone caught the attention of guitarists like Slash, who used it extensively. In 2015, Marshall reissued the amp as the 2555X with improvements including better speaker output options and fixed switching circuitry.",
-        "productLink": "https://marshall.com/amps/products/amps/vintage-reissues/2555x-silver-jubilee",
+        "productLink": "https://www.marshall.com/au/en/support/amps/support-for-silver-jubilee-2555x-vintage-reissue-head",
         "copyright": "All images and product descriptions are copyright Marshall Amplification PLC.",
         "images": [],
         "meta": [

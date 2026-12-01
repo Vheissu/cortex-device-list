@@ -1,3 +1,8 @@
+import ampHardware from '../src/data/hardware-amps.json';
+import cabHardware from '../src/data/hardware-cabs.json';
+import effectHardware from '../src/data/hardware-effects.json';
+import { existsSync } from 'fs';
+import { resolve } from 'path';
 import { Data } from '../src/data';
 import { initialDeviceState } from '../src/state/device-store';
 
@@ -152,8 +157,8 @@ describe('device data', () => {
             description: expect.stringContaining('solid-state stereo combo'),
             amazonAffiliateLink: expect.stringContaining('tag=figurated-22'),
         }));
-        expect(rolandJazzChorus?.images?.[0]?.src).toBe('roland-jazz-chorus.jpeg');
-        expect(rolandJazzChorus?.seoImage).toBe('images/roland-jazz-chorus.jpeg');
+        expect(rolandJazzChorus?.seoImage).toBe(`images/${rolandJazzChorus?.images?.[0]?.src}`);
+        expect(rolandJazzChorus?.amazonAffiliateLink).toContain('/dp/B010TWNTZG');
     });
 
     it('merges detail-only affiliate additions without losing the base detail content', () => {
@@ -167,20 +172,54 @@ describe('device data', () => {
         expect(bd2Detail?.description).toBeTruthy();
     });
 
-    it('adds useful fallback modal data and affiliate search links for devices without hand-written details', () => {
-        const firstCab = Data.cabs[0] as TestDevice;
-        const firstPlugin = Data.plugins[0] as TestDevice;
-        const firstCapture = Data.captures[0] as TestDevice;
+    it('connects each hardware reference to its catalogue entries and its photo', () => {
+        const groups = [
+            { hardware: ampHardware, devices: [...Data.amps, ...Data.captures] },
+            { hardware: cabHardware, devices: Data.cabs },
+            { hardware: effectHardware, devices: [...Data.effects, ...Data.plugins] },
+        ];
+        for (const { hardware, devices } of groups) {
+            const models = new Set(devices.map((device) => device.real));
+            for (const [model, reference] of Object.entries(hardware)) {
+                expect(models.has(model)).toBe(true);
+                expect(existsSync(resolve(__dirname, '../src/images', reference.image))).toBe(true);
+                expect(reference.imageCaption).toBeTruthy();
+            }
+        }
+    });
 
-        expect(firstCab.description).toContain('cabinet model based on');
-        expect(firstCab.amazonAffiliateLink).toContain('tag=figurated-22');
-        expect(firstCab.meta?.map((item) => item.label)).toEqual(expect.arrayContaining(['Based on', 'IR author']));
+    it('has a local, captioned photo for every catalogue entry with a named hardware source', () => {
+        const hardware = [
+            ...Data.amps,
+            ...Data.captures,
+            ...Data.cabs.filter((device) => device.real !== 'IR Loader'),
+            ...Data.effects.filter((device) => device.real && !/Valhalla VintageVerb|Archetype:/.test(device.real)),
+            ...Data.plugins.filter((device) => /Horizon Devices|Soldano SLO-100 X - Guitar Amplifier|Fortin Nameless Suite X - (Zuul|Grind|Hexdrive)/.test(device.real)),
+        ];
 
-        expect(firstPlugin.description).toContain('Quad Cortex plugin');
-        expect(firstPlugin.amazonAffiliateLink).toContain('tag=figurated-22');
+        const missing = hardware.filter((device) => !device.imageCaption || !device.image
+            || !existsSync(resolve(__dirname, '../src/images', device.image)));
+        expect(missing.map((device) => device.name)).toEqual([]);
+    });
 
-        expect(firstCapture.description).toContain('Quad Cortex capture');
-        expect(firstCapture.amazonAffiliateLink).toContain('tag=figurated-22');
+    it('gives players a starting point for each block and keeps buying links tied to named gear', () => {
+        const devices = releasedDeviceBuckets.flat();
+        expect(devices.filter((device) => !device.recommendation).map((device) => device.name)).toEqual([]);
+        const irLoader = Data.cabs.find((device) => device.real === 'IR Loader');
+        const plugin = Data.plugins.find((device) => device.name === 'Tim Henson Reverb');
+        const original = Data.effects.find((device) => device.name === 'Glitch');
+        for (const device of [irLoader, plugin, original]) {
+            expect(device?.image).toBeUndefined();
+            expect(device?.amazonAffiliateLink).toBeUndefined();
+        }
+        expect(plugin?.productLink).toBe('https://neuraldsp.com/plugins/archetype-tim-henson');
+        for (const device of devices.filter((entry) => entry.amazonAffiliateLink)) {
+            const url = new URL(device.amazonAffiliateLink);
+            expect(url.origin).toBe('https://www.amazon.com.au');
+            expect(url.searchParams.get('tag')).toBe('figurated-22');
+            if (url.pathname === '/s') expect(device.amazonLabel).toBe('Search Amazon AU');
+            else expect(url.pathname).toMatch(/^\/dp\/[A-Z0-9]{10}$/);
+        }
     });
 
     it('builds sorted state buckets without details leaking into the all-devices list', () => {

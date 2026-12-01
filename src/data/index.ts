@@ -16,6 +16,9 @@ import petrucciPlugins from './plugins/petrucci.json';
 import mishaMansoorPlugins from './plugins/misha-mansoor.json';
 import rabeaPlugins from './plugins/rabea.json';
 import timHensonPlugins from './plugins/tim-henson.json';
+import ampHardware from './hardware-amps.json';
+import cabHardware from './hardware-cabs.json';
+import effectHardware from './hardware-effects.json';
 import { enrichDevices } from './enrichment';
 
 const plugins = [...gojiraPlugins, ...pliniPlugins, ...namelessPlugins, ...slo100Plugins, ...coryWongPlugins, ...nollyPlugins, ...parallaxPlugins, ...johnMayerPlugins, ...petrucciPlugins, ...mishaMansoorPlugins, ...rabeaPlugins, ...timHensonPlugins];
@@ -32,10 +35,10 @@ const details = [...baseDetails, ...extraDetails].reduce((items, detail) => {
 }, []);
 
 export const Data = {
-    amps: enrichDevices(amps, details),
-    cabs: enrichDevices(cabs, details),
-    effects: enrichDevices(effects, details),
-    captures: enrichDevices(captures, details),
+    amps: enrichDevices(amps, details, ampHardware),
+    cabs: enrichDevices(cabs, details, cabHardware),
+    effects: enrichDevices(effects, details, effectHardware),
+    captures: enrichDevices(captures, details, ampHardware),
     details,
-    plugins: enrichDevices(plugins, details),
+    plugins: enrichDevices(plugins, details, effectHardware),
 };

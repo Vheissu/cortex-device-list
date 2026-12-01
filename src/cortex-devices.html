@@ -60,6 +60,7 @@
     </main>
 
     <footer class="site-footer">
+        <p>As an Amazon Associate I earn from qualifying purchases.</p>
         <p>An independent, unofficial reference. Not affiliated with Neural DSP. Product names are trademarks of their owners and are used only to identify the gear each model is based on.</p>
     </footer>
 </div>
@@ -71,7 +72,7 @@
     <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title" ref="modalDialog">
         <div class="modal-content" if.bind="state.currentlySelectedDetail">
             <div class="modal-header">
-                <h2 class="modal-title" id="modal-title">${state.currentlySelectedDetail.name}</h2>
+                <h2 class="modal-title" id="modal-title">${state.currentlySelectedDetail.detailName || state.currentlySelectedDetail.name}</h2>
                 <button type="button"
                         class="modal-close"
                         ref="modalCloseButton"
@@ -82,22 +83,28 @@
             </div>
             <div class="modal-body">
                 <div class="modal-grid">
-                    <div class="modal-grid-image" if.bind="getModalImageSrc(state.currentlySelectedDetail)">
+                    <figure class="modal-grid-image" if.bind="state.currentlySelectedDetail.image">
                         <div class="modal-image-container">
-                            <img src="${getModalImageSrc(state.currentlySelectedDetail)}"
-                                 class="modal-image"
-                                 alt="${state.currentlySelectedDetail.name}">
-                            <div class="image-copyright"
-                                 if.bind="state.currentlySelectedDetail.images && state.currentlySelectedDetail.images[0].copyright">
-                                ${state.currentlySelectedDetail.images[0].copyright}
-                            </div>
+                            <img src="/images/${state.currentlySelectedDetail.image}" class="modal-image"
+                                 alt="${state.currentlySelectedDetail.imageCaption}">
+                            <figcaption class="image-copyright">
+                                <span class="block">${state.currentlySelectedDetail.imageCaption}</span>
+                                <a if.bind="state.currentlySelectedDetail.imageSource" href.bind="state.currentlySelectedDetail.imageSource" target="_blank" rel="noopener" external>${state.currentlySelectedDetail.imageCredit || 'Image source'}</a>
+                                <span else>${state.currentlySelectedDetail.imageCredit}</span>
+                                <a if.bind="state.currentlySelectedDetail.imageLicense" href.bind="state.currentlySelectedDetail.imageLicense" target="_blank" rel="noopener" external>Image licence</a>
+                            </figcaption>
                         </div>
-                    </div>
+                    </figure>
 
                     <div class="modal-grid-content">
                         <div class="p-3">
                             <div class="modal-description" if.bind="state.currentlySelectedDetail.description">
                                 <p>${state.currentlySelectedDetail.description}</p>
+                            </div>
+
+                            <div class="modal-details" if.bind="state.currentlySelectedDetail.recommendation">
+                                <h3>Playing tip</h3>
+                                <p>${state.currentlySelectedDetail.recommendation}</p>
                             </div>
 
                             <div class="modal-details" if.bind="state.currentlySelectedDetail.meta && state.currentlySelectedDetail.meta.length">
@@ -129,16 +136,20 @@
                                     <span t="actions.officialProduct"></span>
                                 </a>
 
+                                <a if.bind="state.currentlySelectedDetail.referenceLink"
+                                   href.bind="state.currentlySelectedDetail.referenceLink" target="_blank" rel="noopener" class="btn btn-secondary btn-sm" external>Model reference</a>
+
                                 <a if.bind="state.currentlySelectedDetail.amazonAffiliateLink"
                                    href="${state.currentlySelectedDetail.amazonAffiliateLink}"
                                    target="_blank"
-                                   rel="noopener"
-                                   class="btn btn-warning btn-sm"
+                                   rel="sponsored noopener"
+                                   class="btn btn-secondary btn-sm"
                                    external>
                                     <i class="bi bi-amazon"></i>
-                                    <span t="actions.buyOnAmazon"></span>
+                                    <span>${state.currentlySelectedDetail.amazonLabel}</span>
                                 </a>
                             </div>
+                            <p class="image-copyright" if.bind="state.currentlySelectedDetail.amazonAffiliateLink">As an Amazon Associate I earn from qualifying purchases.</p>
                         </div>
                     </div>
                 </div>

@@ -13,8 +13,9 @@ describe('device-store', () => {
 
         expect(nextState.showDetailsModal).toBe(true);
         expect(nextState.currentlySelectedDetail).toEqual(expect.objectContaining({
-            id: 'roland-jc120',
-            name: 'Roland® JC-120 Jazz Chorus',
+            id: 'amp-45',
+            detailName: 'Roland® JC-120 Jazz Chorus',
+            recommendation: expect.any(String),
         }));
         expect(document.body.classList.contains('modal-open')).toBe(true);
     });

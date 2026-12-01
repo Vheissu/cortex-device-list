@@ -16,15 +16,14 @@
   },
   "actions": {
     "tapForDetails": "Tap for details",
-    "officialProduct": "Official Product",
-    "buyOnAmazon": "Buy on Amazon",
+    "officialProduct": "Product details",
     "previous": "Previous",
     "next": "Next",
     "close": "Close"
   },
   "modal": {
     "specifications": "Specifications",
-    "perfectFor": "Perfect For"
+    "perfectFor": "Styles"
   },
   "table": {
     "name": "Name",

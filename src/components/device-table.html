@@ -91,8 +91,8 @@
                            href.bind="row.amazon"
                            target="_blank"
                            rel="noopener sponsored"
-                           title="Buy the real one on Amazon"
-                           aria-label="Buy ${row.real || row.name} on Amazon">
+                           title="${row.device.amazonLabel} (affiliate link)"
+                           aria-label="${row.name}, ${row.device.amazonLabel} (affiliate link)">
                             <i class="bi bi-amazon" aria-hidden="true"></i>
                         </a>
                         <span class="device-real-inline" if.bind="row.real">${row.real}</span>

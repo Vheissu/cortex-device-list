@@ -86,11 +86,9 @@ export class DeviceTable {
     public sortDir = 1;
 
     public searchInput: HTMLInputElement;
-    private details = new Map<string, any>();
 
     binding(): void {
         const data = this.store.getState().data;
-        this.details = new Map((data.details ?? []).map((detail) => [detail.id, detail]));
         const sources: [Category, any[]][] = this.variant === 'all'
             ? categoryOrder.map((category) => [category, data[`${category}s`] ?? []])
             : [[datasets[this.variant], data[this.variant] ?? []]];
@@ -130,7 +128,7 @@ export class DeviceTable {
             extra,
             addedIn: device.addedIn ?? '',
             search: plain([device.name, device.real, device.brand, device.model, device.searchKeywords, extra].join(' ')),
-            amazon: this.details.get(device.detailsId || device.id)?.amazonAffiliateLink ?? null,
+            amazon: device.amazonAffiliateLink ?? null,
         };
     }
 

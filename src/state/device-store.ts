@@ -58,8 +58,9 @@ export function deviceActionHandler(state: IDeviceState, action: DeviceAction): 
     switch (action.type) {
         case 'showDetails': {
             const device = action.device;
-            const detailId = device.detailsId || device.id;
-            const detail = state.data.details.find((d) => d.id === detailId) ?? device ?? null;
+            const detail = device.description ? device : state.data.all.find((item) => item.id && item.id === device.id)
+                ?? state.data.details.find((item) => item.id === (device.detailsId || device.id))
+                ?? device;
 
             if (detail) {
                 document.body.classList.add('modal-open');

@@ -168,23 +168,6 @@ export class CortexDevices {
         }
     }
 
-    public getModalImageSrc(detail): string | null {
-        const image = detail?.images?.[0]?.src || detail?.image;
-        if (!image) {
-            return null;
-        }
-
-        if (/^https?:\/\//.test(image)) {
-            return image;
-        }
-
-        if (image.startsWith('images/')) {
-            return image;
-        }
-
-        return `images/${image}`;
-    }
-
     modalBackdropClick(event) {
         if (event.target.classList.contains('modal-overlay')) {
             this.modalClosed();

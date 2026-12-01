@@ -140,3 +140,7 @@ node_modules
 /coverage
 /playwright-report
 /test-results
+
+# Impeccable working files
+.impeccable/mocks/
+.impeccable/review/

@@ -1,0 +1,613 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-01T08:51:58+00:00",
+  "title": "Design System: Quad Cortex Device List",
+  "extensions": {
+    "colorMeta": {
+      "manila": {
+        "role": "primary",
+        "displayName": "Manila Label Stock",
+        "canonical": "oklch(88.6% 0.102 94.4)",
+        "tonalRamp": [
+          "oklch(15% 0.025 94.4)",
+          "oklch(25% 0.034 94.4)",
+          "oklch(35% 0.056 94.4)",
+          "oklch(45% 0.079 94.4)",
+          "oklch(58% 0.095 94.4)",
+          "oklch(70% 0.068 94.4)",
+          "oklch(82% 0.041 94.4)",
+          "oklch(95% 0.025 94.4)"
+        ]
+      },
+      "manila-deep": {
+        "role": "primary",
+        "displayName": "Deep Manila",
+        "canonical": "oklch(83.7% 0.121 93.5)",
+        "tonalRamp": [
+          "oklch(15% 0.030 93.5)",
+          "oklch(25% 0.040 93.5)",
+          "oklch(35% 0.067 93.5)",
+          "oklch(45% 0.094 93.5)",
+          "oklch(58% 0.113 93.5)",
+          "oklch(70% 0.081 93.5)",
+          "oklch(82% 0.048 93.5)",
+          "oklch(95% 0.030 93.5)"
+        ]
+      },
+      "stamp": {
+        "role": "secondary",
+        "displayName": "Stamp Red",
+        "canonical": "oklch(50.1% 0.178 28.7)",
+        "tonalRamp": [
+          "oklch(15% 0.045 28.7)",
+          "oklch(25% 0.059 28.7)",
+          "oklch(35% 0.099 28.7)",
+          "oklch(45% 0.139 28.7)",
+          "oklch(58% 0.166 28.7)",
+          "oklch(70% 0.119 28.7)",
+          "oklch(82% 0.071 28.7)",
+          "oklch(95% 0.045 28.7)"
+        ]
+      },
+      "chart": {
+        "role": "neutral",
+        "displayName": "Chart Ground",
+        "canonical": "oklch(97.5% 0.019 93.7)",
+        "tonalRamp": [
+          "oklch(15% 0.005 93.7)",
+          "oklch(25% 0.006 93.7)",
+          "oklch(35% 0.011 93.7)",
+          "oklch(45% 0.015 93.7)",
+          "oklch(58% 0.018 93.7)",
+          "oklch(70% 0.013 93.7)",
+          "oklch(82% 0.008 93.7)",
+          "oklch(95% 0.005 93.7)"
+        ]
+      },
+      "field": {
+        "role": "neutral",
+        "displayName": "Field Paper",
+        "canonical": "oklch(99.3% 0.011 95.2)",
+        "tonalRamp": [
+          "oklch(15% 0.003 95.2)",
+          "oklch(25% 0.004 95.2)",
+          "oklch(35% 0.006 95.2)",
+          "oklch(45% 0.008 95.2)",
+          "oklch(58% 0.010 95.2)",
+          "oklch(70% 0.007 95.2)",
+          "oklch(82% 0.004 95.2)",
+          "oklch(95% 0.003 95.2)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Chart Ink",
+        "canonical": "oklch(20.6% 0.011 80.5)",
+        "tonalRamp": [
+          "oklch(15% 0.003 80.5)",
+          "oklch(25% 0.004 80.5)",
+          "oklch(35% 0.006 80.5)",
+          "oklch(45% 0.008 80.5)",
+          "oklch(58% 0.010 80.5)",
+          "oklch(70% 0.007 80.5)",
+          "oklch(82% 0.004 80.5)",
+          "oklch(95% 0.003 80.5)"
+        ]
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Faded Ink",
+        "canonical": "oklch(39.8% 0.028 81.9)",
+        "tonalRamp": [
+          "oklch(15% 0.007 81.9)",
+          "oklch(25% 0.009 81.9)",
+          "oklch(35% 0.016 81.9)",
+          "oklch(45% 0.022 81.9)",
+          "oklch(58% 0.026 81.9)",
+          "oklch(70% 0.019 81.9)",
+          "oklch(82% 0.011 81.9)",
+          "oklch(95% 0.007 81.9)"
+        ]
+      },
+      "row-hover": {
+        "role": "neutral",
+        "displayName": "Row Hover",
+        "canonical": "oklch(94.4% 0.048 95.5)",
+        "tonalRamp": [
+          "oklch(15% 0.012 95.5)",
+          "oklch(25% 0.016 95.5)",
+          "oklch(35% 0.027 95.5)",
+          "oklch(45% 0.037 95.5)",
+          "oklch(58% 0.045 95.5)",
+          "oklch(70% 0.032 95.5)",
+          "oklch(82% 0.019 95.5)",
+          "oklch(95% 0.012 95.5)"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Rule",
+        "canonical": "oklch(20.6% 0.011 80.5)",
+        "tonalRamp": [
+          "oklch(15% 0.003 80.5)",
+          "oklch(25% 0.004 80.5)",
+          "oklch(35% 0.006 80.5)",
+          "oklch(45% 0.008 80.5)",
+          "oklch(58% 0.010 80.5)",
+          "oklch(70% 0.007 80.5)",
+          "oklch(82% 0.004 80.5)",
+          "oklch(95% 0.003 80.5)"
+        ],
+        "note": "Equals ink in light; bronze in dark."
+      },
+      "focus": {
+        "role": "neutral",
+        "displayName": "Focus",
+        "canonical": "oklch(20.6% 0.011 80.5)",
+        "tonalRamp": [
+          "oklch(15% 0.003 80.5)",
+          "oklch(25% 0.004 80.5)",
+          "oklch(35% 0.006 80.5)",
+          "oklch(45% 0.008 80.5)",
+          "oklch(58% 0.010 80.5)",
+          "oklch(70% 0.007 80.5)",
+          "oklch(82% 0.004 80.5)",
+          "oklch(95% 0.003 80.5)"
+        ],
+        "note": "Ink in light; manila in dark."
+      },
+      "on-stamp": {
+        "role": "secondary",
+        "displayName": "On Stamp",
+        "canonical": "oklch(97.5% 0.019 93.7)",
+        "tonalRamp": [
+          "oklch(15% 0.005 93.7)",
+          "oklch(25% 0.006 93.7)",
+          "oklch(35% 0.011 93.7)",
+          "oklch(45% 0.015 93.7)",
+          "oklch(58% 0.018 93.7)",
+          "oklch(70% 0.013 93.7)",
+          "oklch(82% 0.008 93.7)",
+          "oklch(95% 0.005 93.7)"
+        ]
+      },
+      "manila-dark": {
+        "role": "primary",
+        "displayName": "Umber Label Stock",
+        "theme": "dark",
+        "overrides": "manila",
+        "canonical": "oklch(27.4% 0.025 90.7)",
+        "tonalRamp": [
+          "oklch(15% 0.006 90.7)",
+          "oklch(25% 0.008 90.7)",
+          "oklch(35% 0.014 90.7)",
+          "oklch(45% 0.020 90.7)",
+          "oklch(58% 0.024 90.7)",
+          "oklch(70% 0.017 90.7)",
+          "oklch(82% 0.010 90.7)",
+          "oklch(95% 0.006 90.7)"
+        ]
+      },
+      "manila-deep-dark": {
+        "role": "primary",
+        "displayName": "Deep Umber",
+        "theme": "dark",
+        "overrides": "manila-deep",
+        "canonical": "oklch(32.3% 0.034 90.9)",
+        "tonalRamp": [
+          "oklch(15% 0.009 90.9)",
+          "oklch(25% 0.011 90.9)",
+          "oklch(35% 0.019 90.9)",
+          "oklch(45% 0.026 90.9)",
+          "oklch(58% 0.032 90.9)",
+          "oklch(70% 0.023 90.9)",
+          "oklch(82% 0.014 90.9)",
+          "oklch(95% 0.009 90.9)"
+        ]
+      },
+      "chart-dark": {
+        "role": "neutral",
+        "displayName": "Lamp-black Chart",
+        "theme": "dark",
+        "overrides": "chart",
+        "canonical": "oklch(18.7% 0.010 88.8)",
+        "tonalRamp": [
+          "oklch(15% 0.003 88.8)",
+          "oklch(25% 0.003 88.8)",
+          "oklch(35% 0.006 88.8)",
+          "oklch(45% 0.008 88.8)",
+          "oklch(58% 0.010 88.8)",
+          "oklch(70% 0.007 88.8)",
+          "oklch(82% 0.004 88.8)",
+          "oklch(95% 0.003 88.8)"
+        ]
+      },
+      "field-dark": {
+        "role": "neutral",
+        "displayName": "Dark Field",
+        "theme": "dark",
+        "overrides": "field",
+        "canonical": "oklch(21.9% 0.014 87.6)",
+        "tonalRamp": [
+          "oklch(15% 0.003 87.6)",
+          "oklch(25% 0.005 87.6)",
+          "oklch(35% 0.008 87.6)",
+          "oklch(45% 0.011 87.6)",
+          "oklch(58% 0.013 87.6)",
+          "oklch(70% 0.009 87.6)",
+          "oklch(82% 0.006 87.6)",
+          "oklch(95% 0.003 87.6)"
+        ]
+      },
+      "ink-dark": {
+        "role": "neutral",
+        "displayName": "Cream Ink",
+        "theme": "dark",
+        "overrides": "ink",
+        "canonical": "oklch(92.5% 0.049 93.0)",
+        "tonalRamp": [
+          "oklch(15% 0.012 93.0)",
+          "oklch(25% 0.016 93.0)",
+          "oklch(35% 0.027 93.0)",
+          "oklch(45% 0.038 93.0)",
+          "oklch(58% 0.045 93.0)",
+          "oklch(70% 0.032 93.0)",
+          "oklch(82% 0.019 93.0)",
+          "oklch(95% 0.012 93.0)"
+        ]
+      },
+      "ink-soft-dark": {
+        "role": "neutral",
+        "displayName": "Faded Cream",
+        "theme": "dark",
+        "overrides": "ink-soft",
+        "canonical": "oklch(77.4% 0.055 91.8)",
+        "tonalRamp": [
+          "oklch(15% 0.014 91.8)",
+          "oklch(25% 0.018 91.8)",
+          "oklch(35% 0.030 91.8)",
+          "oklch(45% 0.043 91.8)",
+          "oklch(58% 0.051 91.8)",
+          "oklch(70% 0.037 91.8)",
+          "oklch(82% 0.022 91.8)",
+          "oklch(95% 0.014 91.8)"
+        ]
+      },
+      "rule-dark": {
+        "role": "neutral",
+        "displayName": "Bronze Rule",
+        "theme": "dark",
+        "overrides": "rule",
+        "canonical": "oklch(59.9% 0.058 90.6)",
+        "tonalRamp": [
+          "oklch(15% 0.014 90.6)",
+          "oklch(25% 0.019 90.6)",
+          "oklch(35% 0.032 90.6)",
+          "oklch(45% 0.045 90.6)",
+          "oklch(58% 0.054 90.6)",
+          "oklch(70% 0.038 90.6)",
+          "oklch(82% 0.023 90.6)",
+          "oklch(95% 0.014 90.6)"
+        ]
+      },
+      "stamp-dark": {
+        "role": "secondary",
+        "displayName": "Coral Stamp",
+        "theme": "dark",
+        "overrides": "stamp",
+        "canonical": "oklch(71.2% 0.146 28.8)",
+        "tonalRamp": [
+          "oklch(15% 0.036 28.8)",
+          "oklch(25% 0.049 28.8)",
+          "oklch(35% 0.081 28.8)",
+          "oklch(45% 0.113 28.8)",
+          "oklch(58% 0.136 28.8)",
+          "oklch(70% 0.097 28.8)",
+          "oklch(82% 0.058 28.8)",
+          "oklch(95% 0.036 28.8)"
+        ]
+      },
+      "on-stamp-dark": {
+        "role": "secondary",
+        "displayName": "On Stamp (dark)",
+        "theme": "dark",
+        "overrides": "on-stamp",
+        "canonical": "oklch(18.7% 0.010 88.8)",
+        "tonalRamp": [
+          "oklch(15% 0.003 88.8)",
+          "oklch(25% 0.003 88.8)",
+          "oklch(35% 0.006 88.8)",
+          "oklch(45% 0.008 88.8)",
+          "oklch(58% 0.010 88.8)",
+          "oklch(70% 0.007 88.8)",
+          "oklch(82% 0.004 88.8)",
+          "oklch(95% 0.003 88.8)"
+        ]
+      },
+      "row-hover-dark": {
+        "role": "neutral",
+        "displayName": "Row Hover (dark)",
+        "theme": "dark",
+        "overrides": "row-hover",
+        "canonical": "oklch(23.7% 0.017 86.8)",
+        "tonalRamp": [
+          "oklch(15% 0.004 86.8)",
+          "oklch(25% 0.006 86.8)",
+          "oklch(35% 0.010 86.8)",
+          "oklch(45% 0.014 86.8)",
+          "oklch(58% 0.016 86.8)",
+          "oklch(70% 0.012 86.8)",
+          "oklch(82% 0.007 86.8)",
+          "oklch(95% 0.004 86.8)"
+        ]
+      },
+      "focus-dark": {
+        "role": "neutral",
+        "displayName": "Manila Focus",
+        "theme": "dark",
+        "overrides": "focus",
+        "canonical": "oklch(88.6% 0.102 94.4)",
+        "tonalRamp": [
+          "oklch(15% 0.025 94.4)",
+          "oklch(25% 0.034 94.4)",
+          "oklch(35% 0.056 94.4)",
+          "oklch(45% 0.079 94.4)",
+          "oklch(58% 0.095 94.4)",
+          "oklch(70% 0.068 94.4)",
+          "oklch(82% 0.041 94.4)",
+          "oklch(95% 0.025 94.4)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Site name in the strip."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Page heading for each list."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Device name in the detail dialog header."
+      },
+      "title-product": {
+        "displayName": "Title Product",
+        "purpose": "Product names in the promo box, mixed case."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Table cells and general copy, tabular figures."
+      },
+      "body-lede": {
+        "displayName": "Body Lede",
+        "purpose": "Intro line under the page heading, max 62ch."
+      },
+      "body-strong": {
+        "displayName": "Body Strong",
+        "purpose": "Device name buttons in the table."
+      },
+      "code": {
+        "displayName": "Code",
+        "purpose": "Boxed position codes (AMP, CAB, FX, CAP, PLG)."
+      },
+      "label-control": {
+        "displayName": "Label Control",
+        "purpose": "Tabs, buttons, utility links."
+      },
+      "label-column": {
+        "displayName": "Label Column",
+        "purpose": "Table column heads."
+      },
+      "label-field": {
+        "displayName": "Label Field",
+        "purpose": "Form field labels above a control, and ruled box header bars. Never a kicker above a heading."
+      }
+    },
+    "shadows": [],
+    "borders": [
+      {
+        "name": "frame",
+        "value": "2px solid var(--rule)",
+        "purpose": "Strip bottom rule, dialog frame and dialog header rule."
+      },
+      {
+        "name": "box",
+        "value": "1.5px solid var(--rule)",
+        "purpose": "Code boxes, tabs, controls, buttons, table container, promo box, spec grid (--border)."
+      },
+      {
+        "name": "rule",
+        "value": "1px solid var(--rule)",
+        "purpose": "Row rules, column dividers, spec rows, promo dividers, genre badges."
+      }
+    ],
+    "overlays": [
+      {
+        "name": "modal-scrim",
+        "value": "rgb(26 23 18 / 0.55)",
+        "purpose": "Ink scrim behind the detail dialog."
+      }
+    ],
+    "focus": {
+      "value": "outline: 2px solid var(--focus); outline-offset: 2px",
+      "purpose": "Shared focus ring; inputs use a 1px offset, table sort heads -3px, segmented options -4px."
+    },
+    "motion": [
+      {
+        "name": "surface-hover",
+        "value": "background-color 120ms ease-out",
+        "purpose": "Hover fill on table rows, tabs, promo items and sort heads; only under prefers-reduced-motion: no-preference."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "phone-max",
+        "value": "720px",
+        "purpose": "Static strip, head sticks at 0, tab grid, Based on folds into name cell."
+      },
+      {
+        "name": "dialog-split-min",
+        "value": "760px",
+        "purpose": "Detail dialog splits into 340px image column and content."
+      },
+      {
+        "name": "narrow-max",
+        "value": "980px",
+        "purpose": "Intro stacks, promo goes two-up, extra column hidden."
+      }
+    ],
+    "layout": {
+      "pageMax": "1360px",
+      "gutter": "clamp(16px, 4vw, 56px)",
+      "stickyHead": "top: var(--strip-h) on desktop (measured at runtime); 0 at 720px and below",
+      "themeSwitch": "[data-theme=\"dark\"] on html and body overrides the colour tokens"
+    }
+  },
+  "components": [
+    {
+      "name": "Code Box",
+      "kind": "custom",
+      "refersTo": "code-box",
+      "description": "Signature ruled manila box holding a category code on every row; the brand mark is the inverted variant.",
+      "html": "<span class=\"ds-code\">AMP</span> <span class=\"ds-code\">FX</span> <span class=\"ds-code ds-code-brand\">QC</span>",
+      "css": ".ds-code { display: inline-flex; align-items: center; justify-content: center; min-width: 52px; height: 26px; padding: 0 6px; border: 1.5px solid var(--rule, #1a1712); background: var(--manila, #efd98a); color: var(--ink, #1a1712); font: 700 17px/1 var(--font-label, \"Barlow Condensed\", \"Arial Narrow\", sans-serif); letter-spacing: 0.06em; } .ds-code-brand { min-width: 44px; height: 34px; font-size: 19px; background: var(--ink, #1a1712); color: var(--manila, #efd98a); border-color: var(--ink, #1a1712); }"
+    },
+    {
+      "name": "Category Tabs",
+      "kind": "nav",
+      "refersTo": "tab",
+      "description": "Ruled tab cells sitting on the strip rule; the active tab is the stamp.",
+      "html": "<div class=\"ds-strip\"><nav class=\"ds-tabs\" aria-label=\"Device categories\"><a class=\"ds-tab ds-tab-active\" href=\"#\" aria-current=\"page\">All</a><a class=\"ds-tab\" href=\"#\">Amps</a><a class=\"ds-tab\" href=\"#\">Cabs</a><a class=\"ds-tab\" href=\"#\">CorOS</a></nav></div>",
+      "css": ".ds-strip { background: var(--manila, #efd98a); border-bottom: 2px solid var(--rule, #1a1712); padding: 12px 16px 0; } .ds-tabs { display: flex; margin-bottom: -2px; } .ds-tab { padding: 9px 18px 8px; border: 1.5px solid var(--rule, #1a1712); border-bottom: 2px solid var(--rule, #1a1712); margin-right: -1.5px; background: var(--chart, #fbf7e9); color: var(--ink, #1a1712); font: 600 17px/1 var(--font-label, \"Barlow Condensed\", \"Arial Narrow\", sans-serif); text-transform: uppercase; letter-spacing: 0.06em; text-decoration: none; transition: background-color 120ms ease-out; } .ds-tab:hover { background: var(--field, #fffdf5); } .ds-tab:focus-visible { outline: 2px solid var(--focus, #1a1712); outline-offset: 2px; } .ds-tab-active, .ds-tab-active:hover { background: var(--stamp, #b3261e); color: var(--on-stamp, #fbf7e9); border-bottom-color: var(--stamp, #b3261e); }"
+    },
+    {
+      "name": "Button",
+      "kind": "button",
+      "refersTo": "button",
+      "description": "Default square ruled button on field paper; manila on hover.",
+      "html": "<button type=\"button\" class=\"ds-btn\">Clear filters</button>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; gap: 8px; height: 38px; padding: 0 16px; border: 1.5px solid var(--rule, #1a1712); border-radius: 0; background: var(--field, #fffdf5); color: var(--ink, #1a1712); font: 600 16px/1 var(--font-label, \"Barlow Condensed\", \"Arial Narrow\", sans-serif); text-transform: uppercase; letter-spacing: 0.06em; cursor: pointer; } .ds-btn:hover { background: var(--manila, #efd98a); } .ds-btn:focus-visible { outline: 2px solid var(--focus, #1a1712); outline-offset: 2px; }"
+    },
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Ink-filled button for the main action in the detail dialog.",
+      "html": "<a class=\"ds-btn-primary\" href=\"#\">Official product</a>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; gap: 8px; height: 38px; padding: 0 16px; border: 1.5px solid var(--ink, #1a1712); border-radius: 0; background: var(--ink, #1a1712); color: var(--chart, #fbf7e9); font: 600 16px/1 var(--font-label, \"Barlow Condensed\", \"Arial Narrow\", sans-serif); text-transform: uppercase; letter-spacing: 0.06em; text-decoration: none; } .ds-btn-primary:hover { background: var(--ink-soft, #4f4636); } .ds-btn-primary:focus-visible { outline: 2px solid var(--focus, #1a1712); outline-offset: 2px; }"
+    },
+    {
+      "name": "Search Field",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "40px ruled search input with a field label, leading icon and \"/\" key hint.",
+      "html": "<label class=\"ds-field\"><span class=\"ds-field-label\">Search</span><span class=\"ds-search\"><svg width=\"14\" height=\"14\" viewBox=\"0 0 16 16\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0\"/></svg><input type=\"search\" placeholder=\"Device name or real gear\"><kbd class=\"ds-key\">/</kbd></span></label>",
+      "css": ".ds-field { display: flex; flex-direction: column; gap: 4px; max-width: 420px; } .ds-field-label { font: 600 13px/1 var(--font-label, \"Barlow Condensed\", \"Arial Narrow\", sans-serif); text-transform: uppercase; letter-spacing: 0.1em; color: var(--ink-soft, #4f4636); } .ds-search { position: relative; display: flex; align-items: center; color: var(--ink-soft, #4f4636); } .ds-search svg { position: absolute; left: 12px; } .ds-search input { width: 100%; height: 40px; box-sizing: border-box; padding: 0 38px 0 34px; border: 1.5px solid var(--rule, #1a1712); border-radius: 0; background: var(--field, #fffdf5); color: var(--ink, #1a1712); font: 400 15px/1 var(--font-body, Barlow, \"Helvetica Neue\", Arial, sans-serif); } .ds-search input::placeholder { color: var(--ink-soft, #4f4636); opacity: 1; } .ds-search input:focus { outline: 2px solid var(--focus, #1a1712); outline-offset: 1px; } .ds-key { position: absolute; right: 9px; min-width: 20px; height: 20px; border: 1px solid var(--rule, #1a1712); font: 600 13px/18px var(--font-body, Barlow, \"Helvetica Neue\", Arial, sans-serif); text-align: center; }"
+    },
+    {
+      "name": "Select",
+      "kind": "input",
+      "refersTo": "select-field",
+      "description": "Ruled select with an ink triangle chevron.",
+      "html": "<label class=\"ds-field\"><span class=\"ds-field-label\">CorOS version</span><select class=\"ds-select\"><option>All versions</option><option>4.1.0</option></select></label>",
+      "css": ".ds-field { display: flex; flex-direction: column; gap: 4px; } .ds-field-label { font: 600 13px/1 var(--font-label, \"Barlow Condensed\", \"Arial Narrow\", sans-serif); text-transform: uppercase; letter-spacing: 0.1em; color: var(--ink-soft, #4f4636); } .ds-select { appearance: none; min-width: 150px; height: 40px; padding: 0 34px 0 12px; border: 1.5px solid var(--rule, #1a1712); border-radius: 0; background-color: var(--field, #fffdf5); color: var(--ink, #1a1712); font: 400 15px/1 var(--font-body, Barlow, \"Helvetica Neue\", Arial, sans-serif); background-image: linear-gradient(45deg, transparent 50%, var(--ink, #1a1712) 50%), linear-gradient(135deg, var(--ink, #1a1712) 50%, transparent 50%); background-position: right 16px top 18px, right 11px top 18px; background-size: 5px 5px; background-repeat: no-repeat; cursor: pointer; } .ds-select:focus { outline: 2px solid var(--focus, #1a1712); outline-offset: 1px; }"
+    },
+    {
+      "name": "Segmented Switch",
+      "kind": "chip",
+      "refersTo": "segmented-option",
+      "description": "Ruled two-option switch; the selected option is ink-filled.",
+      "html": "<span class=\"ds-seg\"><label class=\"ds-seg-on\"><input type=\"radio\" name=\"ds-mode\" checked>Added in</label><label><input type=\"radio\" name=\"ds-mode\">Available on</label></span>",
+      "css": ".ds-seg { display: inline-flex; height: 40px; box-sizing: border-box; border: 1.5px solid var(--rule, #1a1712); } .ds-seg label { display: inline-flex; align-items: center; padding: 0 12px; background: var(--field, #fffdf5); color: var(--ink, #1a1712); font: 600 15px/1 var(--font-label, \"Barlow Condensed\", \"Arial Narrow\", sans-serif); text-transform: uppercase; letter-spacing: 0.05em; cursor: pointer; } .ds-seg label + label { border-left: 1.5px solid var(--rule, #1a1712); } .ds-seg .ds-seg-on { background: var(--ink, #1a1712); color: var(--chart, #fbf7e9); } .ds-seg label:focus-within { outline: 2px solid var(--focus, #1a1712); outline-offset: -4px; } .ds-seg input { position: absolute; opacity: 0; pointer-events: none; }"
+    },
+    {
+      "name": "Chart Table",
+      "kind": "custom",
+      "refersTo": "table-head-cell",
+      "description": "Signature ruled chart: manila sort heads, coded rows, newest release stamped red.",
+      "html": "<div class=\"ds-chart\"><table><thead><tr><th><button class=\"ds-sort\">Code <svg width=\"12\" height=\"12\" viewBox=\"0 0 16 16\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M8 15a.5.5 0 0 0 .5-.5V2.707l3.146 3.147a.5.5 0 0 0 .708-.708l-4-4a.5.5 0 0 0-.708 0l-4 4a.5.5 0 1 0 .708.708L7.5 2.707V14.5a.5.5 0 0 0 .5.5\"/></svg></button></th><th><button class=\"ds-sort\">Name</button></th><th><button class=\"ds-sort\">Based on</button></th><th class=\"ds-v\"><button class=\"ds-sort\">CorOS</button></th></tr></thead><tbody><tr><td><span class=\"ds-code\">AMP</span></td><td><button class=\"ds-name\">Brit 2203</button></td><td>Marshall JCM800</td><td class=\"ds-v\">1.0.0</td></tr><tr><td><span class=\"ds-code\">FX</span></td><td><button class=\"ds-name\">Crystal Delay</button></td><td></td><td class=\"ds-v ds-latest\">4.1.0</td></tr></tbody></table></div>",
+      "css": ".ds-chart { border: 1.5px solid var(--rule, #1a1712); background: var(--chart, #fbf7e9); color: var(--ink, #1a1712); font: 400 15px/1.45 var(--font-body, Barlow, \"Helvetica Neue\", Arial, sans-serif); font-variant-numeric: tabular-nums; } .ds-chart table { width: 100%; border-collapse: separate; border-spacing: 0; } .ds-chart th { padding: 0; background: var(--manila, #efd98a); border-bottom: 1.5px solid var(--rule, #1a1712); text-align: left; } .ds-chart th + th, .ds-chart td + td { border-left: 1px solid var(--rule, #1a1712); } .ds-sort { display: flex; align-items: center; gap: 6px; width: 100%; padding: 9px 14px 8px; border: 0; background: none; color: inherit; font: 600 15px/1 var(--font-label, \"Barlow Condensed\", \"Arial Narrow\", sans-serif); text-transform: uppercase; letter-spacing: 0.09em; cursor: pointer; transition: background-color 120ms ease-out; } .ds-sort:hover { background: var(--manila-deep, #e4c867); } .ds-sort:focus-visible { outline: 2px solid var(--focus, #1a1712); outline-offset: -3px; } .ds-chart td { height: 44px; padding: 6px 14px; border-bottom: 1px solid var(--rule, #1a1712); vertical-align: middle; transition: background-color 120ms ease-out; } .ds-chart tbody tr:last-child td { border-bottom: 0; } .ds-chart tbody tr:hover td { background: var(--row-hover, #f6edc9); } .ds-chart .ds-v { text-align: right; font-weight: 600; } .ds-chart th.ds-v .ds-sort { justify-content: flex-end; } .ds-chart .ds-latest { color: var(--stamp, #b3261e); font-weight: 700; } .ds-name { padding: 0; border: 0; background: none; color: inherit; font: 600 16px/1.3 var(--font-body, Barlow, \"Helvetica Neue\", Arial, sans-serif); text-decoration: underline; text-decoration-color: transparent; text-underline-offset: 3px; cursor: pointer; } .ds-name:hover { text-decoration-color: currentColor; } .ds-name:focus-visible { outline: 2px solid var(--focus, #1a1712); outline-offset: 2px; } .ds-code { display: inline-flex; align-items: center; justify-content: center; min-width: 52px; height: 26px; padding: 0 6px; border: 1.5px solid var(--rule, #1a1712); background: var(--manila, #efd98a); font: 700 17px/1 var(--font-label, \"Barlow Condensed\", \"Arial Narrow\", sans-serif); letter-spacing: 0.06em; }"
+    },
+    {
+      "name": "Promo Box",
+      "kind": "card",
+      "refersTo": "promo-item",
+      "description": "Ruled field-paper box with a manila header bar listing the maintainer products.",
+      "html": "<aside class=\"ds-promo\"><h2>From the maintainer</h2><a class=\"ds-promo-item\" href=\"#\"><span class=\"ds-promo-name\">Cortex Presets</span><span class=\"ds-promo-domain\">cortexpresets.com</span><span class=\"ds-promo-text\">Shop Quad Cortex presets, song patches and artist-inspired tones.</span></a><a class=\"ds-promo-item\" href=\"#\"><span class=\"ds-promo-name\">Preset Bridge</span><span class=\"ds-promo-domain\">presetbridge.com</span><span class=\"ds-promo-text\">Automatically share the presets and captures you sell through Cortex Cloud.</span></a></aside>",
+      "css": ".ds-promo { max-width: 460px; border: 1.5px solid var(--rule, #1a1712); background: var(--field, #fffdf5); color: var(--ink, #1a1712); font: 400 15px/1.45 var(--font-body, Barlow, \"Helvetica Neue\", Arial, sans-serif); } .ds-promo h2 { margin: 0; padding: 7px 14px 6px; border-bottom: 1.5px solid var(--rule, #1a1712); background: var(--manila, #efd98a); font: 600 15px/1.2 var(--font-label, \"Barlow Condensed\", \"Arial Narrow\", sans-serif); text-transform: uppercase; letter-spacing: 0.1em; } .ds-promo-item { display: grid; grid-template-columns: auto 1fr; align-items: baseline; gap: 2px 10px; padding: 11px 14px 12px; color: inherit; text-decoration: none; transition: background-color 120ms ease-out; } .ds-promo-item + .ds-promo-item { border-top: 1px solid var(--rule, #1a1712); } .ds-promo-item:hover { background: var(--row-hover, #f6edc9); } .ds-promo-item:hover .ds-promo-name { text-decoration: underline; text-underline-offset: 3px; } .ds-promo-item:focus-visible { outline: 2px solid var(--focus, #1a1712); outline-offset: 2px; } .ds-promo-name { font: 700 21px/1.1 var(--font-label, \"Barlow Condensed\", \"Arial Narrow\", sans-serif); letter-spacing: 0.02em; } .ds-promo-domain { font-size: 13px; color: var(--ink-soft, #4f4636); } .ds-promo-text { grid-column: 1 / -1; font-size: 14.5px; line-height: 1.4; }"
+    },
+    {
+      "name": "Spec Grid",
+      "kind": "custom",
+      "refersTo": "spec-label",
+      "description": "Ruled definition grid in the detail dialog: manila condensed terms beside body values.",
+      "html": "<dl class=\"ds-specs\"><dt>Model</dt><dd>JC-120 Jazz Chorus</dd><dt>Total power</dt><dd>120W stereo</dd><dt>Speakers</dt><dd>2 x 12 inch</dd></dl>",
+      "css": ".ds-specs { display: grid; grid-template-columns: max-content 1fr; margin: 0; border: 1.5px solid var(--rule, #1a1712); background: var(--chart, #fbf7e9); color: var(--ink, #1a1712); font: 400 15px/1.45 var(--font-body, Barlow, \"Helvetica Neue\", Arial, sans-serif); } .ds-specs dt, .ds-specs dd { margin: 0; padding: 7px 12px; border-bottom: 1px solid var(--rule, #1a1712); } .ds-specs dt { border-right: 1px solid var(--rule, #1a1712); background: var(--manila, #efd98a); font: 600 15px/1.3 var(--font-label, \"Barlow Condensed\", \"Arial Narrow\", sans-serif); text-transform: uppercase; letter-spacing: 0.05em; } .ds-specs dt:last-of-type, .ds-specs dd:last-of-type { border-bottom: 0; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Tube Chart",
+    "overview": "The catalogue reads like the tube chart glued inside an amp cabinet: manila label stock, one ink, and ruled boxes that tie a short position code to the real part. Every row is a lookup line: a boxed code (AMP, CAB, FX, CAP, PLG), the Quad Cortex name, the real gear, and the CorOS release it arrived in. The page is a single chart seen at once, with no cards, pills or floating panels.\n\nDensity is high and calm. Rows are 44px, rules are thin, and the condensed face packs headings, tabs and codes into narrow columns so that data gets the width. Depth comes from rule weight and manila fill, never from shadow. The only colour beyond paper and ink is a stamp red that marks where you are and what is newest.\n\nThe dark theme is the same chart under a lamp: a near-black chart ground, umber label stock, cream ink, bronze rules and a softened stamp. It changes values only, never structure.",
+    "keyCharacteristics": [
+      "Manila fills label surfaces only: the header strip, table head, code boxes, box header bars, spec labels and modal header.",
+      "One ink for words and rules in light; bronze rules in dark.",
+      "Stamp red marks only the active tab and the newest CorOS release.",
+      "Barlow Condensed for headings, tabs, codes and controls; Barlow for data and running text.",
+      "Square corners, ruled borders in three weights, no shadows.",
+      "Tabular figures throughout, with versions right-aligned."
+    ],
+    "rules": [
+      {
+        "name": "The Stamp Rule",
+        "body": "Stamp red appears in exactly two places: the active tab and the newest-release version figure. It never marks errors, links, hovers or promotions. Its scarcity is what makes \"you are here\" and \"new in this release\" readable at a glance.",
+        "section": "colors"
+      },
+      {
+        "name": "The Label Stock Rule",
+        "body": "Manila fills only label surfaces (header bars, column heads, codes and spec terms) plus the hover state of default buttons. Running text, table rows and content panels sit on chart or field paper.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Ink Rule",
+        "body": "In light, words, borders and row rules all share the one ink. In dark, the rules soften to bronze and the focus ring turns manila. Text stays one ink in both themes; its only departures are faded ink for secondary text, the stamped newest-release figure, and inverted text on ink or stamp fills.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Widths Rule",
+        "body": "Condensed names and labels things; regular width carries data and prose. A table cell, description or lede is never set in Barlow Condensed, and a tab, code or column head is never set in Barlow.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tabular Figures Rule",
+        "body": "The body sets `font-variant-numeric: tabular-nums`, and version figures are right-aligned, so release numbers stack in a clean column.",
+        "section": "typography"
+      },
+      {
+        "name": "The Ruled, Not Raised Rule",
+        "body": "Separation is a ruled line, not a lift. If a new element needs to stand apart, give it a heavier rule or a manila header bar, never a shadow (soft or hard offset).",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** put a boxed position code on every device row, using the code box (manila, 1.5px ink rule, condensed 700).",
+      "**Do** keep stamp red to the active tab and the newest-release version figure.",
+      "**Do** use manila only to mark label surfaces (header bars, column heads, codes and spec terms) and as the default button's hover fill.",
+      "**Do** separate things with ruled lines in the three fixed weights (2px frame, 1.5px box, 1px rule).",
+      "**Do** hold controls in the toolbar to the shared 40px height so they align on one line.",
+      "**Do** gate background transitions (120ms ease-out) behind `prefers-reduced-motion: no-preference`.",
+      "**Do** give every new app colour a token in `:root` with a matching `[data-theme=\"dark\"]` override."
+    ],
+    "donts": [
+      "**Don't** round corners; every box, control and badge is square.",
+      "**Don't** add box-shadows of any kind, soft or hard offset. Depth is rules and manila fill.",
+      "**Don't** use stamp red for errors, links, hover states or promotional emphasis.",
+      "**Don't** fill table rows, descriptions or content panels with manila.",
+      "**Don't** set data or running text in Barlow Condensed, or tabs and codes in Barlow.",
+      "**Don't** put a small tracked uppercase line above a heading as a kicker. The tracked label style belongs to form field labels, box header bars and the dialog's section headings (Specifications, Perfect for) only.",
+      "**Don't** introduce decorative gradients. The only gradient in the system draws the select chevron's solid triangle.",
+      "**Don't** use pill shapes or tinted category chips for device types. Categories are shown by the boxed code."
+    ]
+  }
+}

@@ -212,13 +212,13 @@ const pageStyles = `    <link rel="preconnect" href="https://fonts.googleapis.co
         .browse-table { overflow-x: auto; margin-top: 24px; border: 1.5px solid #1a1712; background: #fffdf5; }
         .browse-table table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
         .browse-table th { background: #efd98a; font: 600 0.9rem/1 "Barlow Condensed", sans-serif; text-transform: uppercase; letter-spacing: 0.09em; border-bottom: 1.5px solid #1a1712; }
-        .browse-table th, .browse-table td { border-bottom: 1px solid #d9ceaa; padding: 10px 12px; text-align: left; vertical-align: top; }
+        .browse-table th, .browse-table td { border-bottom: 1px solid #1a1712; padding: 10px 12px; text-align: left; vertical-align: top; }
         .static-page figure { margin: 1rem 0; }
         .static-page figcaption span { display: block; }
         .static-page figcaption { font-size: 0.9rem; }
         .static-page img { max-width: min(100%, 320px); height: auto; border: 1.5px solid #1a1712; background: #fffdf5; padding: 12px; }
         .static-page dl { display: grid; grid-template-columns: max-content 1fr; border: 1.5px solid #1a1712; max-width: 560px; }
-        .static-page dt, .static-page dd { margin: 0; padding: 8px 12px; border-bottom: 1px solid #d9ceaa; }
+        .static-page dt, .static-page dd { margin: 0; padding: 8px 12px; border-bottom: 1px solid #1a1712; }
         .static-page dt { background: #efd98a; font: 600 0.95rem/1.3 "Barlow Condensed", sans-serif; text-transform: uppercase; letter-spacing: 0.05em; }
     </style>`;
 

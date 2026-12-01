@@ -554,7 +554,7 @@ h1, h2, h3 {
 
 .chart-table .sort .bi {
     font-size: 12px;
-    opacity: 0.45;
+    opacity: 0.75;
 }
 
 .chart-table th[aria-sort] .sort .bi {

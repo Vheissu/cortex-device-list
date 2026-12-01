@@ -36,7 +36,7 @@
     <main class="app-content">
         <section class="intro">
             <div class="intro-text">
-                <h1>${page.heading}</h1>
+                <h1>${page.pageHeading || page.heading}</h1>
                 <p class="intro-lede">${page.intro}</p>
                 <p class="intro-reference" if.bind="page.reference">
                     <a href.bind="page.reference.url" target="_blank" rel="noopener">${page.reference.label}</a>
